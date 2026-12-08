@@ -1,10 +1,31 @@
 {
-  "generated_at": "2026-12-07T04:04:58.365148+00:00",
+  "generated_at": "2026-12-08T08:03:35.201815+00:00",
   "window_hours": 36,
   "window_days": 9,
-  "raw_count": 136,
-  "merged_count": 1606,
-  "errors": [],
+  "raw_count": 128,
+  "merged_count": 1602,
+  "errors": [
+    [
+      "国产大模型新锐",
+      "HTTP Error 429: Too Many Requests"
+    ],
+    [
+      "国产大模型大厂",
+      "HTTP Error 429: Too Many Requests"
+    ],
+    [
+      "AI领袖动态C",
+      "HTTP Error 429: Too Many Requests"
+    ],
+    [
+      "国内AI资本产业",
+      "HTTP Error 429: Too Many Requests"
+    ],
+    [
+      "中文AI聚合",
+      "HTTP Error 429: Too Many Requests"
+    ]
+  ],
   "items": [
     {
       "title": "腾讯混元 Hy4 系列模型单日 Tokens 调用量突破 100 万亿",
@@ -43,24 +64,6 @@
         "国产大模型新锐/新浪财经_金融信息服务商"
       ],
       "source_count": 5,
-      "best_tier": 1
-    },
-    {
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "source": "TechCrunch AI",
-      "source_tier": 2,
-      "published": "2026-11-28T20:45:00+00:00",
-      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "Anthropic/Deccan Chronicle",
-        "Anthropic/Mezha.net",
-        "Anthropic/TechCrunch",
-        "TechCrunch AI"
-      ],
-      "source_count": 4,
       "best_tier": 1
     },
     {
@@ -178,23 +181,6 @@
         "中文AI聚合/新浪财经_金融信息服务商",
         "国产大模型新锐/手机新浪网",
         "国产大模型新锐/新浪财经_金融信息服务商"
-      ],
-      "source_count": 3,
-      "best_tier": 1
-    },
-    {
-      "title": "DeepSeek新增增值电信业务",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZFhOVG1ZNG1RUldzUUhQb19XTG0xbWs4NWxTcm9sZHRqN3BqcEZtXzl3REVfUnJRT3Fhc3puY1ozX0haT3lKTkdUWmF3SDFtRHphTUlMN29TQkRlcnpGUHZ4a05TNGYzbjlZVWFZdmo1cGo2eWp1QVlMdFlEeXl0SkJucXcwb3Fy?oc=5",
-      "source": "国产大模型新锐/Sohu",
-      "source_tier": 1,
-      "published": "2026-11-28T22:21:19+00:00",
-      "summary": "DeepSeek关联公司新增增值电信业务 手机新浪网",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "中文AI聚合/手机新浪网",
-        "国产大模型新锐/Sohu",
-        "国产大模型新锐/手机新浪网"
       ],
       "source_count": 3,
       "best_tier": 1
@@ -728,116 +714,20 @@
       "best_tier": 1
     },
     {
-      "title": "Anthropic Rejects Claims That Claude Sabotages User Work",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JTFJ1VFlEWGVsa0x3YVEzU0dwMUs2Yk1KY2RQc242VkZPaTRRLUxjczdhZ2EzZkNjZFVBb01uLUhSZVA0djN0ZGhTRUZhb010TUdHa2M0dHo0V2FCTHJOSnR2Q09FQQ?oc=5",
-      "source": "Anthropic/cwibc.co.id",
-      "source_tier": 1,
-      "published": "2026-11-29T02:38:58+00:00",
-      "summary": "Anthropic Employee Rejects Claims That Claude Sabotages User Work Dawan Africa",
-      "hn_points": 0,
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "source": "TechCrunch AI",
+      "source_tier": 2,
+      "published": "2026-12-07T21:23:35+00:00",
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "hn_points": 16,
       "hn_comments": 0,
       "sources": [
-        "Anthropic/Dawan Africa",
-        "Anthropic/cwibc.co.id"
+        "HackerNews AI",
+        "TechCrunch AI"
       ],
       "source_count": 2,
-      "best_tier": 1
-    },
-    {
-      "title": "Who is Andrej Karpathy, and does he work for Anthropic? Yes, the OpenAI co-founder joined in May",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaTYyMUJCRF9uMjR4RnJ0bUZ1LWJuVnVqenRCbTM0VWJtUDRwSG9tRVc3ZG9NeVFXNWx2cW5OTzNuUW85RGdyMk1GdkwxSk9oTm9ybnlMT3RnVFpObE5yaDZkNW9IS1E1Vk84YWRrTWxwU1czeEVoRWxfbHhoRDNSZjJZaklQWGd2dDc1SWtBLWNxdmZXaGRpRm1rd3Vwck1nMFZRZGFGLVNCOEd3R3B1Ykln?oc=5",
-      "source": "Anthropic/Nacionale",
-      "source_tier": 1,
-      "published": "2026-11-29T02:27:39+00:00",
-      "summary": "Who is Andrej Karpathy, and does he work for Anthropic? Yes, the OpenAI co-founder joined in May Nacionale",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "AI领袖动态B/Nacionale",
-        "Anthropic/Nacionale"
-      ],
-      "source_count": 2,
-      "best_tier": 1
-    },
-    {
-      "title": "DeepSeek 限流背后：AI 时代，正在终结互联网的免费逻辑",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82R2RRcWttSFNPNlkxcDlCR09RYzA5VmxWMHVkNF8xTktpM1dHcVlUcHRvWUp2WFBXaTVjZ004QTNVMWtqQ2w3dE1qdFRqV0hsNWdBNTRzQQ?oc=5",
-      "source": "国产大模型新锐/ChainCatcher",
-      "source_tier": 1,
-      "published": "2026-11-29T02:01:58+00:00",
-      "summary": "DeepSeek 限流背后：AI 时代，正在终结互联网的免费逻辑 ChainCatcher",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "国产大模型新锐/ChainCatcher",
-        "国产大模型新锐/创业邦"
-      ],
-      "source_count": 2,
-      "best_tier": 1
-    },
-    {
-      "title": "大屏AI规模化落地，创维、海信、TCL等电视上线豆包大模型",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11NXZBVzJRVXgtcEpPSFhfZFdTYjhJMkRGWGJtZk04QUpjSDJoR0lOYmFmeDhaY0pETHoxTGRnNWRWbGxjb05YalVhWjZQYkhiOEhGdTJjNXJZaGtCWDA1cGRkYlpsWkRhNzltWnJnUWhES3ktcWdRNnZvcV9zSlU?oc=5",
-      "source": "国产大模型大厂/手机新浪网",
-      "source_tier": 1,
-      "published": "2026-11-28T22:40:38+00:00",
-      "summary": "大屏AI规模化落地，创维、海信、TCL等电视上线豆包大模型 手机新浪网",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "中文AI聚合/手机新浪网",
-        "国产大模型大厂/手机新浪网"
-      ],
-      "source_count": 2,
-      "best_tier": 1
-    },
-    {
-      "title": "Anthropic worker claims to have solved a Holy Grail of math problems with the help of AI",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNS3FPem5vX0lZRzBlVnN0UGR3UkFUSmZXek1yY3ZmOVlIX0lOVy1kR0dWcVZoenFHSGdRS1R6MHRtenpxX2ZOVnE3UkNmOWdteXpQZUhFTHFMSTZFcG16d0hPMm9SaVlMTDdLVVpHMDljMmg3S0ZyM1hmTXotZ2w3cGhMaGNjOWFILWV4UjQ2dGxreVRGUEVrQXdSWFFMWThHLUtwVEFrWHJVLVQyQmlWdFoyX2pRRElfRm1NTnNqTnlENmQtSXNvdjZFVQ?oc=5",
-      "source": "Anthropic/NPR",
-      "source_tier": 1,
-      "published": "2026-11-28T14:55:00+00:00",
-      "summary": "Anthropic worker claims to have solved Holy Grail of math problems with help of AI The North State Journal",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "Anthropic/NPR",
-        "Anthropic/The North State Journal"
-      ],
-      "source_count": 2,
-      "best_tier": 1
-    },
-    {
-      "title": "DeepSeek给智能装上了“电表”",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CY21pWGJISFZwbzliRGhtLXVDdndMUmt1dzdmLWl4MEp4Z1B6YmJ3UThTZDRFUDhSdnVoQVk2LXU0dkpCbC1SZ2s2SEFtVVdpZHJsam04aGotN2NRd3VqSGhGREZUSzQ1YlFvazlfYWVndlB5SWw2X2RBMHhxRzA?oc=5",
-      "source": "国产大模型新锐/手机新浪网",
-      "source_tier": 1,
-      "published": "2026-11-28T11:46:15+00:00",
-      "summary": "DeepSeek给智能装上了“电表” 手机新浪网",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "国产大模型新锐/Sohu",
-        "国产大模型新锐/手机新浪网"
-      ],
-      "source_count": 2,
-      "best_tier": 1
-    },
-    {
-      "title": "Anthropic Launches Claude Ship to Review, Fix and Approve GitHub Pull Requests",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbzZmVHNueXZlYVlWR3kySVdJTkptRkVsTDR2dmxGV3l4ejdpbjBlLVR1cTVkS1RVbXhQSEVyX3NFX0ZkYmU1Y2VTQ1lCYXlYTU5LaVZlUmxZcmVlZ3p0N0FZY2Z1RzdfY1J6Y3MxODg1eVBTN09QUnUtTHNXLU5pTl9xVkZJWXZYMk13bFd3?oc=5",
-      "source": "Anthropic/TechRepublic",
-      "source_tier": 1,
-      "published": "2026-11-28T10:08:32+00:00",
-      "summary": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy infoq.com",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "Anthropic/TechRepublic",
-        "Anthropic/infoq.com"
-      ],
-      "source_count": 2,
-      "best_tier": 1
+      "best_tier": 2
     },
     {
       "title": "Hugging Face CEO Clement Delangue says Nvidia scandal \"feels like almost like a smear campaign\"",
@@ -963,22 +853,6 @@
       "sources": [
         "AI领袖动态A/NDTV",
         "AI领袖动态A/شبكة تواصل الإخبارية"
-      ],
-      "source_count": 2,
-      "best_tier": 2
-    },
-    {
-      "title": "Andrej Karpathy Builds American Version of *Civilization* Using Claude – Netizens Transform It Into Viral Global Relay Game",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51YThkT3ppenA2cFE4R1pzSW1SdVYtdFM4SDdKNmgwNUY5VnVVTU80YnNiQnppLTNudHA0d2xwbWpod2V5TjZKNjJjWGRhX3NxdGZN?oc=5",
-      "source": "AI领袖动态B/36Kr",
-      "source_tier": 2,
-      "published": "2026-11-28T04:22:15+00:00",
-      "summary": "Andrej Karpathy Builds American Version of *Civilization* Using Claude – Netizens Transform It Into Viral Global Relay Game eu.36kr.com",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "AI领袖动态B/36Kr",
-        "AI领袖动态B/eu.36kr.com"
       ],
       "source_count": 2,
       "best_tier": 2
@@ -1128,22 +1002,6 @@
       "best_tier": 3
     },
     {
-      "title": "港股“大模型双雄”、中芯国际、华虹宏力、兆易创新、天数智芯，集体大涨",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52MmNobE5va29RWFVaVHFLSjdmNGE2eElncVhsYXVOOXJCcjRtOGxyM21JS0FMajJMNW1qY2hZeXlMVTFqZEVpV3FjS1FnMDNzaEpiQTV6MVg4RVF3VnZrbXd2QXBiQWFoQ1hKVzRR?oc=5",
-      "source": "中文AI聚合/新浪财经_金融信息服务商",
-      "source_tier": 3,
-      "published": "2026-11-28T04:33:56+00:00",
-      "summary": "港股“大模型双雄”、中芯国际、华虹宏力、兆易创新、天数智芯，集体大涨 新浪财经_金融信息服务商",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "中文AI聚合/手机新浪网",
-        "中文AI聚合/新浪财经_金融信息服务商"
-      ],
-      "source_count": 2,
-      "best_tier": 3
-    },
-    {
       "title": "商务部等9部门：推动消费券发放、结算等环节使用数字人民币",
       "url": "https://36kr.com/newsflashes/3887681764014856?f=rss",
       "source": "36Kr快讯",
@@ -1190,6 +1048,621 @@
       ],
       "source_count": 2,
       "best_tier": 3
+    },
+    {
+      "title": "TCS shares climb as 1st integrator with Mistral Crash Dynamics",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOb2g0ejl5aWVQRjM2NVlySGIzUEdBMHNHNWNYcGF1X0ZaM0lXd2ZyWkwtdDBCS01rNlVWcGJHeDQxZVVfZmdwcERJaWFCLU5yTVdOS0w1aWtfdlplbWk3VTh4Nm9FN3p5UTF6d0ZSNVFDWEFkbFl1cVphSUtCTXUzQm52MkNHcTZ5NUJIcnhFd3NNbVdmbWhCaTRvRXVRN2Q5cWd1eDQxQnhmN2NkeE40?oc=5",
+      "source": "Mistral/NewsBytes",
+      "source_tier": 1,
+      "published": "2026-12-08T07:22:52+00:00",
+      "summary": "TCS shares climb as 1st integrator with Mistral Crash Dynamics NewsBytes",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "Mistral/NewsBytes"
+      ],
+      "source_count": 1,
+      "best_tier": 1
+    },
+    {
+      "title": "Anthropic Mathematician Claims Claude-Aided Proofs",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdUh2ZW5GcGxRMGVwYi10aGZaZmJEU29KclJiSWtuRzlJN1hDRk8wLXdMUEFoZEtGMnVfVjYxUW12emxXaUxCYXpCRXBDdjNGX2JDRnVVUHdTTFMwczRrVzYyZHNLVy1wdk9qWmxEUElJOGgyNWY5TzdGUWZZQXFPVWoxa2VrRWlRSUVScQ?oc=5",
+      "source": "Anthropic/The Defiant",
+      "source_tier": 1,
+      "published": "2026-12-08T07:11:27+00:00",
+      "summary": "Anthropic Mathematician Claims Claude-Aided Proofs The Defiant",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "Anthropic/The Defiant"
+      ],
+      "source_count": 1,
+      "best_tier": 1
+    },
+    {
+      "title": "TCS shares rise over 1% as company expands AI capabilities through Mistral tie-up",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQzh3aEJ3WG1UZno1VEdVTGRDQnQxNExzS2loa1k1cWtwOTU4YzdGd0REZVBrN1F4a2J1Vzg2VWFpaVpETHJfblNKWTlvc2dDdHg0UXgxQWZwZ2hpMHl3YkJYRjVVbnQ2ZWdQa3BFWExPVFktcXFuTWs5dkFHVmcwdUpGUkJGb01CanpJRzNWNTFGWldoOHFBMmVldHFFZ29MZ3AxNjhwTDhLcGc5ZnYyQzg1cEFrbkxnMWZ3SW41a2NzbGpNR0pmQlBrUWdVdUk1MjBqT043eUd2dHkyUnBHWHpfaEdxLXhITktkeGdfcVDSAfcBQVVfeXFMTTBVTHQzWElxbC03aWRGMWx2OHRWWHZmVlRjVmdJejkxNWU2bGhseHpfMng3LVFPbmFZbnFQLUlmX0xEdVhubHhjdVFBTUQzaDZHdVQ3TlQ5dzlHUV8tZkI4T3ZJX1REdENJeUIwdk14b0kxcXJKVDdhWkNUeUt1VlhLaU5vWWN3cXpLc1luZXlLVjh5cFVGSWk0amNBVWZrSXFyUkpVckU1eHkwdGhXZWIzYWRtdkVPR1poM1VUYUlIT0JOZE9RSUx4WkRzV3RreTdUV29iZlJHVkIyMThGVEJBeGZiV21Mdm9PdEJleHpKeFZ3ZlpwNA?oc=5",
+      "source": "Mistral/BusinessLine",
+      "source_tier": 1,
+      "published": "2026-12-08T07:03:55+00:00",
+      "summary": "TCS shares rise over 1% as company expands AI capabilities through Mistral tie-up BusinessLine",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "Mistral/BusinessLine"
+      ],
+      "source_count": 1,
+      "best_tier": 1
+    },
+    {
+      "title": "TCS selected as first systems integrator for Mistral's Crash Dynamics model",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPX0dSY2tEOHBTTkh3RHJwcHczMUt1S2l4X1RpUUNwNzdaR1k4Yk5ieHZSYVBXdU1LN3pURUNzWDlRRG4xQVRFc3UxSm1hLWNaLVVabTA0ZEFsTnVhWWpxTEZXTUM2Zm1BQXMwZko5ZUM2dzBHSm1va01EelZVd195VTZyN3N5V0pJZEpNNTNqb09ZTEF1b1F1MFlUbjJPR0JydkFCakwwSzBOQVN5WU1mVThrWS15VkpQQ25meGFJMjhMY09zckNYdTZJS2RvRHVvNV82YkNjOVR6ZEZX0gHiAUFVX3lxTE9DNlBmWVJCYmQ1em5HZ3ZGS2NScHhGR1M3WGV6TzFEc0hLMDcydDdWb3BuYmJJLTNSZmZSOHdsUHROREl6dFhOLTlEOUdCTlJuVkxVTDJFYmNZalN4RTlCZWRoaUhvYUtPcjFBbGp3MUM0a2dmSnRNa2hMWTJqaDNKMm1ISFVNSDFPeEhHOXhRSzg4Y3NKT0NPbUpES3c1VlpBTG1GUDA5QUdaZWtHdkRaM2dFZlRaSU5BelRVajUtMFFmUjE2NmhIRFlIQ1ZzS0ktNTRCTk41SDBRQ0EzLTRpM3c?oc=5",
+      "source": "Mistral/Business Standard",
+      "source_tier": 1,
+      "published": "2026-12-08T06:57:55+00:00",
+      "summary": "TCS selected as first systems integrator for Mistral's Crash Dynamics model Business Standard",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "Mistral/Business Standard"
+      ],
+      "source_count": 1,
+      "best_tier": 1
+    },
+    {
+      "title": "TCS Partners With Mistral for AI-Powered Crash Engineering; Shares Rise 0.62%",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85bUs1OUtpMDdibHoxb0ZHMkJOOWNWRUh5OWt3RWpJMUxBOWppcTdmOW1QaXFtMVhYdkdMc29NY1I0NDFnR3Z3SmUzalF6NTBEZTA1Z2hmd1ZzOUJ3UmZVdFZKYWtiV09hTGhEM1l4RmVlNms?oc=5",
+      "source": "Mistral/HDFC Sky",
+      "source_tier": 1,
+      "published": "2026-12-08T06:54:35+00:00",
+      "summary": "TCS Partners With Mistral for AI-Powered Crash Engineering; Shares Rise 0.62% HDFC Sky",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "Mistral/HDFC Sky"
+      ],
+      "source_count": 1,
+      "best_tier": 1
+    },
+    {
+      "title": "ANT: Anthropic Stock Slides 8% as CEO Calls for Global Pause in AI Development",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMkVGdWpSMXpoZ0dtc2dVM282NmRhLTQ4VmthZjZtN0hTaE1RUWZKbkFNa3ZlV1d5dzJOQzlFMGVPRWZXTEx3R1VpQ3l0T19jTnEyeFVpSTRPdVJ1RDdkT3FGUzhhNFQ2TVhFdlJwVW9nMkpLRDVRRkJKZ0VWV0pBVUwzMUVXTGlfcTUyM1hVNXo0OW51R1NHV1BQSENwbXVHSm5XOXQyeDNtU1EyaFdzTHZTRzIyb281QWFUMmlvUjRRWF9fQ0ZobVhnaWhwSjg0aXNSaw?oc=5",
+      "source": "Anthropic/TradingView",
+      "source_tier": 1,
+      "published": "2026-12-08T06:44:00+00:00",
+      "summary": "ANT: Anthropic Stock Slides 8% as CEO Calls for Global Pause in AI Development TradingView",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "Anthropic/TradingView"
+      ],
+      "source_count": 1,
+      "best_tier": 1
+    },
+    {
+      "title": "Duan Yongping Says Claude Now Writes 99% of the Code, Declares 'Coder Jobs Are Probably Gone'",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sOHZhcTlraUR1cDRRaUhaT3BOcE80U01rTklxaktURjNQQnNSVmtYTldVaXgyYXk3c0hrV3g3TXU4UjNUNVVUYl9kNTIyLVJVWG9Hcy1PT21OajdXWkVtT2MxRG9hQ1lyLTFWX3p3WTZ0VDR3UXc?oc=5",
+      "source": "Anthropic/BigGo Finance",
+      "source_tier": 1,
+      "published": "2026-12-08T06:05:00+00:00",
+      "summary": "Duan Yongping Says Claude Now Writes 99% of the Code, Declares 'Coder Jobs Are Probably Gone' BigGo Finance",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "Anthropic/BigGo Finance"
+      ],
+      "source_count": 1,
+      "best_tier": 1
+    },
+    {
+      "title": "AI disproves the smooth 4D Poincaré conjecture, OpenAI says, as Anthropic's Levent Alpöge reaches a similar result with Claude",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNktyWXpSQmxWRlpYek9VVTJWSWxaNEF2ZXpLTGZmeHBCSXg3YkRFd3g5N0FKY3VTY1hwSnY2TUU4RXRocjZ5X2h5THZSazBIbjg2ZzZsM19RNTkzWDhLeEh4MUZzSnhKZF9HaXFKNDZmYjc5clR3QmpObTMwY2NGVC1BeThsUmVmNHdMZnBlZmZSQkJxQzJ5OGZROEN0bmoybTJ5THlFSEN6MzM5b0l5ekd0ZXZSYnBNWkVyRE1HWHZGYWJfRi0xXzlyMDAzMlBOdTRDSjYwc2YtdzdtZWpDY0d0VUgybU1zWkRHUjVpQQ?oc=5",
+      "source": "Anthropic/Dealroom",
+      "source_tier": 1,
+      "published": "2026-12-08T05:35:25+00:00",
+      "summary": "AI disproves the smooth 4D Poincaré conjecture, OpenAI says, as Anthropic's Levent Alpöge reaches a similar result with Claude Dealroom",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "Anthropic/Dealroom"
+      ],
+      "source_count": 1,
+      "best_tier": 1
+    },
+    {
+      "title": "Anthropic's Levent Alpöge claims Claude-aided proofs of abc and Vojta",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYTNELXZUbzRIMHJ6eWxMRllFcWZhNFZfajR5cHBaVkZXb0R1MC1USU96ZjFmclVGVzhRdGtKLXRxbmdIYnNpT0RPOXc4Q1lZUVM4RjdaZlJNZGdUcFlFUG5HdnN4dVhubWh5TVVLVzZOdmlPOG9Wc1NaWTBQUjB6YlhxbFVTdTBmazZJYjZXVTdQVWM?oc=5",
+      "source": "Anthropic/MLQ.ai",
+      "source_tier": 1,
+      "published": "2026-12-08T05:02:07+00:00",
+      "summary": "Anthropic's Levent Alpöge claims Claude-aided proofs of abc and Vojta MLQ.ai",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "Anthropic/MLQ.ai"
+      ],
+      "source_count": 1,
+      "best_tier": 1
+    },
+    {
+      "title": "Mistral's new AI model can cut car crash simulation time to mere seconds",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTjJxa2VMOGRLX1ZrWlhSOUQ4cGRJa2pwRU5oS0MtQnEwM2laRGNYQVJDQThmMjM0N0tQbi1oSW1DX2NXRHNVUUJycUVtV2Z0MlBZN3hOWmtyQjRUdy1qNGQ2UEt6Qzg5dGdSZUlPTElIVEJiLTdxY2pDUzlHQkhSQkdfWHJHVmZSQjNZQkNZcVdUT1NwZHFVOTFlNUJPVklCUXBaQ0laR1lMNXF6dURfQllVNy03aVl2QUxfTXg2bENvM1JKUTdZalNMSkRfbzFiRkZCaVhCSkVZNThnbkJvTFoxRTZDOGFXVE1ManQ5bWdtQ0XSAfgBQVVfeXFMUFlsRjZzMEpBRHRPWDg3NGR2dWFSSlc1ckw4SDkzanAydG5pd0tkVEFkaEpBQm5aTWZNSXlicVgyT0VBTkc4VTJvZm5oT1NMVFBWcU9BQUt0a1ZNdG56TllZYTRKRFB5X2hwZkNxUkN2WllOS181cFE5Y2dFbFlVQjctWDlIR2t1VUtYNXJCajJoRDUzTWJGdjkxZ0lxa0RKWmZRVzlSUkdnMk1pb0h2V2wtXzk4T0I0Vnh1TEMwNjVZbk53UFVLSHVjY2E5ajI4eDQ2TlRVb0UxcENQNlE2WUFUUzRvcnZvcUVPdDk4dDBrRVc3cTdHTjM?oc=5",
+      "source": "Mistral/Business Standard",
+      "source_tier": 1,
+      "published": "2026-12-08T04:58:43+00:00",
+      "summary": "Mistral's new AI model can cut car crash simulation time to mere seconds Business Standard",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "Mistral/Business Standard"
+      ],
+      "source_count": 1,
+      "best_tier": 1
+    },
+    {
+      "title": "Anthropic mathematician says Claude cracked a 40-year-old puzzle that unlocks dozens of math's biggest results",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ad0hXTHd1cXRlZXFkSC0ybHZ2TlczczB0eTRqZm1yZWQ1SURzenAxeEo0NDNUWnc2aXh3RXgxMFB3cmlHQ0tacXBBNmtjUTlhVVBIQ081b09fUmdHbi1tV29WcjFYUUl1bXhDaUZ3VmNFY0F1V2JCTXBqcVM?oc=5",
+      "source": "Anthropic/Crypto Briefing",
+      "source_tier": 1,
+      "published": "2026-12-08T03:42:14+00:00",
+      "summary": "Anthropic mathematician says Claude cracked a 40-year-old puzzle that unlocks dozens of math's biggest results Crypto Briefing",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "Anthropic/Crypto Briefing"
+      ],
+      "source_count": 1,
+      "best_tier": 1
+    },
+    {
+      "title": "Anthropic’s Claude tackles major math conjectures, sparking interest",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUXVIYWVZZk5xdXVlS19BbUFaNFFsczJFekdFM2Z0bUlzVk51UVhZYUV6czQ3V0ZJYllXOHprNkljOWFHWWdta3FxemdlR0RGcWczVklmbUp6QXdwZzl4NEppWEFkRnktNFVWMnRVbGdJQm1Pakk1V0VIci1SLWdpLVZZSzhYbFg3ZDdlNm9HNV9LcTc1UnZrNEh3?oc=5",
+      "source": "Anthropic/Crypto Briefing",
+      "source_tier": 1,
+      "published": "2026-12-08T03:32:27+00:00",
+      "summary": "Anthropic’s Claude tackles major math conjectures, sparking interest Crypto Briefing",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "Anthropic/Crypto Briefing"
+      ],
+      "source_count": 1,
+      "best_tier": 1
+    },
+    {
+      "title": "Anthropic RCT: Claude Code Raises Project Starts 14%, Not Papers",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR1NoenNRSHJmbVdBRUFYdW5uNlpQdVdsWUdXODg2YzVBVnFCc2VFZjh3Vl9qQWNMOGRjdTdFVkoxMlk2VngwRnpBMDdSbjFfLXpJclhuUmZZWlZXRDNJem4zOUd2ZnF4c0J2SDNQd0RSRXljeHlLN0tMODJ0b1U4XzJSSlY3ak5wUGZXaHA4MGFUdw?oc=5",
+      "source": "Anthropic/AI Weekly",
+      "source_tier": 1,
+      "published": "2026-12-08T03:27:00+00:00",
+      "summary": "Anthropic RCT: Claude Code Raises Project Starts 14%, Not Papers AI Weekly",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "Anthropic/AI Weekly"
+      ],
+      "source_count": 1,
+      "best_tier": 1
+    },
+    {
+      "title": "Anthropic Engineer Says AI Is a Better Editor Than Writer: A Five-Step Method to Strip the 'AI Flavor' From Your Drafts",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XT0VEWi0taFFxVUVZbm82ZFF3djJJTkg5clFxaDZGOTlldkhURnFyWkJSYmhDek9WLXVZU2tNdHdCLV8xTUtoY1paaDdwSE9yWk4zRzlrNk5tTUNMM2cxN3VaT21SNmJ6Y29PQjlyaEhvb3hvQUE?oc=5",
+      "source": "Anthropic/BigGo Finance",
+      "source_tier": 1,
+      "published": "2026-12-08T02:35:00+00:00",
+      "summary": "Anthropic Engineer Says AI Is a Better Editor Than Writer: A Five-Step Method to Strip the 'AI Flavor' From Your Drafts BigGo Finance",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "Anthropic/BigGo Finance"
+      ],
+      "source_count": 1,
+      "best_tier": 1
+    },
+    {
+      "title": "Microsoft changes default Claude access for UK Copilot | ETIH EdTech News",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX2FzTG5iWG4xSjdVaXp4bE9mLU13Q0ZNanN0NjhnZ3hwV2NUcDNaTHM0ejNQcEl5SDk4N2VJVXVyX0taSGZHR2pvd0xZclZXUmtweXEzTzgzeHM5dllXUzBjVjAzanBKRFBaZ0Qxb09KMjNudEJfODZrNlpXZ255S1RYUDl1M002UFdnVlYzNTBKUzMzUVBpUW0xRDA3dDNRNHNEdm9sVElnMW8wNk1YRDBRcVFWVU5tZTdEZQ?oc=5",
+      "source": "Anthropic/EdTech Innovation Hub",
+      "source_tier": 1,
+      "published": "2026-12-08T01:16:37+00:00",
+      "summary": "Microsoft changes default Claude access for UK Copilot | ETIH EdTech News EdTech Innovation Hub",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "Anthropic/EdTech Innovation Hub"
+      ],
+      "source_count": 1,
+      "best_tier": 1
+    },
+    {
+      "title": "Anthropic Pays Bloomsbury $9.4 Million in First Payout Over Pirated Books Used to Train Claude",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zVmJGWktoMGpRZlVuU1dXNkd3Q0ZjRVBGVHlpUEFPZVUyUnVIZmx2ZmFFMWtWd3hxZVNlTTlDV2lUMEY0d3pHbkxNeTZzZ2pqakdRQlRFSV9yX0VSU1hTNUZuTERvbzN5cDlpNXdGNGY0SG9Gd2c?oc=5",
+      "source": "Anthropic/BigGo Finance",
+      "source_tier": 1,
+      "published": "2026-12-08T00:05:00+00:00",
+      "summary": "Anthropic Pays Bloomsbury $9.4 Million in First Payout Over Pirated Books Used to Train Claude BigGo Finance",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "Anthropic/BigGo Finance"
+      ],
+      "source_count": 1,
+      "best_tier": 1
+    },
+    {
+      "title": "Anthropic's Amodei Embraces Stricter AI Oversight as EU Weighs Formal Investigation",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tWkNGd09GeUI1Y2ZjRWt1bzlDNkVieTZCMDBKa0h2QlNabUdJb0pIRnhfZWt4LThfMm95RFNRaXB0OXl2V25wVnhOWDYzeE1sT0FqUE0yVklfdDRoSnNkUlJ5RjBjZjd4S2lJS3pnQ1Z1SnliTFE?oc=5",
+      "source": "Anthropic/BigGo Finance",
+      "source_tier": 1,
+      "published": "2026-12-08T00:05:00+00:00",
+      "summary": "Anthropic's Amodei Embraces Stricter AI Oversight as EU Weighs Formal Investigation BigGo Finance",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "Anthropic/BigGo Finance"
+      ],
+      "source_count": 1,
+      "best_tier": 1
+    },
+    {
+      "title": "Post-quantum SSH on the Hub",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "source": "HuggingFace",
+      "source_tier": 1,
+      "published": "2026-12-08T00:00:00+00:00",
+      "summary": "",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "HuggingFace"
+      ],
+      "source_count": 1,
+      "best_tier": 1
+    },
+    {
+      "title": "Claude likes to silently change your contracts",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ0tlRnhuU1lNZm1iX3M3Vy1lT3ROd2EwVll5d2g5SllvSEU3OGpVYzQtTHNCWV9nR0NSQjdaYU9fSmJBdVpRY3IyalZuTDlkMkdSNjZxb0trV19yQm9rSHhZclhIc1dzUTBqMGJRbkYzNTJPU1lDbDRZalFNMjRjM09YbFpqTDhtOFVKLTFOcGVUVlBMaWJDbG9QZXJYTmtCY1kzTmJR?oc=5",
+      "source": "Anthropic/The Register",
+      "source_tier": 1,
+      "published": "2026-12-07T23:52:05+00:00",
+      "summary": "Claude likes to silently change your contracts The Register",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "Anthropic/The Register"
+      ],
+      "source_count": 1,
+      "best_tier": 1
+    },
+    {
+      "title": "Costco Wholesale FY25 Results: Hot dog combo revenue tops Mistral AI at $367.75 million",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSVNPWlJSZlJWLXRnWi1udmF4V1hLUUwyLVdWMFRaN2xmaDlocGVnekRmcFJGQzVIbmhlVjJpcDB2MHBCS09OYmQzcmtVaGpkME14YmJ4SEpuNXRpLXI0Ti1mZHNkOVhxekFvMGJ4VmtuQjhiT21LM1hrUGVJbzhMZjB2WFRrNTdhMnllMXlLT1U4YVRnQmpqSTFuSFB1Tjk1eExJTWp2SVJvQzZ5STkyUVR4cTdacU1rbmwydlRER2Rsdw?oc=5",
+      "source": "Mistral/scanx.trade",
+      "source_tier": 1,
+      "published": "2026-12-07T23:06:14+00:00",
+      "summary": "Costco Wholesale FY25 Results: Hot dog combo revenue tops Mistral AI at $367.75 million scanx.trade",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "Mistral/scanx.trade"
+      ],
+      "source_count": 1,
+      "best_tier": 1
+    },
+    {
+      "title": "Claude Code Social Science Trial: 14% More Projects",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ2dXTy0zWVg4TU9xYlloa3d1c1VDYlVQbjRZaTAxajRVeVVOaWtjMlIyS2tlNXNTVV93UGhyZDJkWk5fWFMzYjB4V05aSE5CZ1hLOUxvR1FNR0lPaGpxMTFQQ3AxelJFYzU0SXNsazNFMnB5NjZkUVhYUWpZS2owaWFOaHByajRYam5aeFRJLXBwTTFjQzJUOXN5eUY2RG9vUWg2a0F6a2lhX2JfMk04OUt0VnFzTmFFcDhacQ?oc=5",
+      "source": "Anthropic/explainx.ai",
+      "source_tier": 1,
+      "published": "2026-12-07T21:41:02+00:00",
+      "summary": "Claude Code Social Science Trial: 14% More Projects explainx.ai",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "Anthropic/explainx.ai"
+      ],
+      "source_count": 1,
+      "best_tier": 1
+    },
+    {
+      "title": "Anthropic trial: free Claude Code didn't lift social scientists' output",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMjJpRW82eDk3RmVKdGRPSU55LTdsV2xOa3h6dnB6Tmx2N1puSW9LWjdqdlRDaEJ1bHltSjNlcHY3M01UZWpzVWtHSTVueU51RG9fYmsybExOM0dDZFFWQ0dwa2k3dnNXUGttR3ktcllSVk9LV3NDVnBUaXlfR3I0ZnFXMFhpQWwzcWtvNmFoemFYWjA?oc=5",
+      "source": "Anthropic/MLQ.ai",
+      "source_tier": 1,
+      "published": "2026-12-07T21:32:07+00:00",
+      "summary": "Anthropic trial: free Claude Code didn't lift social scientists' output MLQ.ai",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "Anthropic/MLQ.ai"
+      ],
+      "source_count": 1,
+      "best_tier": 1
+    },
+    {
+      "title": "Anthropic’s AI Safety Dilemma: Can It Slow Down and Stay Ahead? | EDRM - Electronic Discovery Reference Model",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObkROTXFwQTFsR09qVW0tRGhKVnFUZjYyZ0RSSm9nV3BwaWhRckk3QVBLVFdhOGtRSmIwRklzVTk1WFFqSDVKdThrOTNabjRrNk5fZnVsRElsNzV3bXhpNkVEN1dTNTZQTFNEcWFuSzdLaEhxZE1Nb0Rfam13aDl6NTdyMElYQQ?oc=5",
+      "source": "Anthropic/JD Supra",
+      "source_tier": 1,
+      "published": "2026-12-07T21:28:54+00:00",
+      "summary": "Anthropic’s AI Safety Dilemma: Can It Slow Down and Stay Ahead? | EDRM - Electronic Discovery Reference Model JD Supra",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "Anthropic/JD Supra"
+      ],
+      "source_count": 1,
+      "best_tier": 1
+    },
+    {
+      "title": "Claude Parent Anthropic Survives Post-IPO Crash. Now What?",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTlBLTHhWa1VUNDRxdjRGSkdIVUZKN1N1UlU1NzhTdUdrQl9pQ2lPaVhRcjBmU0trLWhVWFlPTkRyOVRJMEJsNklNQXo4Nnc2RE1fTHRVcGI1Nk01cHlaTEVfb1FZcl92ZjB0V1k1T1NsalM1R0xDaUFuUmlhWjNBSjZoem5TUGNiOHpFNFQzaGVaVWl5UVVoOVB6eVcyYXpiZ0pGTVBxR25BNjU4SDlvUXRaZ0VDcmR5Y3V0Rk42NHloOXJMN0czaVpoNW9MSGts?oc=5",
+      "source": "Anthropic/Investor's Business Daily",
+      "source_tier": 1,
+      "published": "2026-12-07T21:16:00+00:00",
+      "summary": "Claude Parent Anthropic Survives Post-IPO Crash. Now What? Investor's Business Daily",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "Anthropic/Investor's Business Daily"
+      ],
+      "source_count": 1,
+      "best_tier": 1
+    },
+    {
+      "title": "Can coding agents accelerate social science?",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vOU9uZFo5SmlPNk8xSElwMmlvNkJocGRtNFZZdmYwYUc2OTd2R01PeWZDenZKcWQ5ZFl3eFZpQm9YV3dOeEVWTnVya1pRZW9tMkt4ZTRsbDRxdlJlWFpfRFZ6Zw?oc=5",
+      "source": "Anthropic/Anthropic",
+      "source_tier": 1,
+      "published": "2026-12-07T20:15:35+00:00",
+      "summary": "Can coding agents accelerate social science? Anthropic",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "Anthropic/Anthropic"
+      ],
+      "source_count": 1,
+      "best_tier": 1
+    },
+    {
+      "title": "Anthropic brings Claude AI assistant directly to Apple Watch ahead of Siri AI expansion",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQU000X2N0c3lPM3dsMllyejlJc0ZOYVBtMnptM0l3aHd6eF94RFhqTUlxQTJiMkFSUkI1MVNvVC1XcnJFVE9SVEdoV1pKMk9lTlBIUGxfc0xYaTNzS2FLVThaOGtYSVdLTWNrSElVaTRFUkxyQ2FSaTA2SU8zMkk0UEpBTnpLdjU1TDdCeDlyM21ZbGlfUkxRRFM4U0s3OC0xS0l1VDhLOE90UGpRNEZsTldCRUZFUnUwTlhueUhGZzN3Z9IBxwFBVV95cUxOYl9qcDdQc3M4NW0xM3Nta3liRTc2YW5SaW5mYmxaSDJjbkJKQW45akVKQU9MMFdDVnhnQ2JNMFBCbWlvZ2RxSVdTTUtoaDlaeG41WjIxRlIyWlM1aWFRaHFSNUk4dk9ya2RZcmtpQzRhYTBLd3g4SHhTZWJQdjNSbjgzR0FhWFZPb0o4U0lyMV9zZEg1VmlCNGJLT1VReDhMTUtyTi1fdkFQZWdSb1UyZExHR0hrNDlHMUtBcng5WG51TElIeWtR?oc=5",
+      "source": "Anthropic/MacDailyNews",
+      "source_tier": 1,
+      "published": "2026-12-07T19:30:06+00:00",
+      "summary": "Anthropic brings Claude AI assistant directly to Apple Watch ahead of Siri AI expansion MacDailyNews",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "Anthropic/MacDailyNews"
+      ],
+      "source_count": 1,
+      "best_tier": 1
+    },
+    {
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "source": "Google AI",
+      "source_tier": 1,
+      "published": "2026-12-07T18:00:00+00:00",
+      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "Google AI"
+      ],
+      "source_count": 1,
+      "best_tier": 1
+    },
+    {
+      "title": "Morocco holds talks with Mistral AI on Large Language Models and AI development",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeG9nS0FjS1F5TlFEUjUyMlpNMEJ6TkxjT0g1NllIZ0NPM2pUODBYdHlxYXdnNzFSZnJmV2ZMakUtbkEtTHU4WkF2cXNyM0RXQjdrOE5UV242OV8ySDk3SE1jRzFfWHdZaEc3SUlwcndzZXFfcDBYaVphbGNaUVdSNF9TNHZBTTVtdmJtMldmU0xVNDQzTTYxSkM4Y2dXQmh6cW4yVXpIaDltMEpoWWxGOThQMVo4RFF3VlE?oc=5",
+      "source": "Mistral/Tech Review Africa",
+      "source_tier": 1,
+      "published": "2026-12-07T17:21:41+00:00",
+      "summary": "Morocco holds talks with Mistral AI on Large Language Models and AI development Tech Review Africa",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "Mistral/Tech Review Africa"
+      ],
+      "source_count": 1,
+      "best_tier": 1
+    },
+    {
+      "title": "Meta Launches Muse AI Agent In EU, Bringing Task Automation To WhatsApp And Connected Apps",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVUlESHp2NXFqZE54VTZjWjhBTDcwX2o3VzB3QUc3N1gwUkI2bUgzQ2h0TG5FbXJmRHdPOUl4VEVxS2oxd2lqNEpQR0taR2V2MmtBUzZmdi1UUmJZMEFvWXBnMHpjUGJEWG1PZy1lRTl5RHZneEJFRWp6NVpVWE5ZWlZMUnJrbkJvRF9QTnlRaXJvMXJoMmZ6ZThueFFlZzhVaW1WUk5JWGdUeTljSU1WR1FIQ0FzVDhKSVVOSC1RMy1RWEk0VU45U2Y5X052MU9Gdko1aDAwTXpveGxNQW5uQ3ZzME8?oc=5",
+      "source": "Meta AI/TradingView",
+      "source_tier": 1,
+      "published": "2026-12-07T16:46:36+00:00",
+      "summary": "Meta Launches Muse AI Agent In EU, Bringing Task Automation To WhatsApp And Connected Apps TradingView",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "Meta AI/TradingView"
+      ],
+      "source_count": 1,
+      "best_tier": 1
+    },
+    {
+      "title": "Oblivion Remastered’s Claude AI-Powered Performance Fix Is Out of Beta, Boosting 0.1% Lows by 147% in Our Testing",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVkpNZVJrb1ZBb2JIdEZ5UUZTb0hPd1BLbjh6WUltd25nUXRxSFl2NldjZVZ4b3hJZ1FWWXBNd3ZYMExNX1JwUlpjS2Y1RmxuUG9WNjZiX1FQVWN2WjdZMmRfRmlWV09vYjBrYm9zZVI0c01fTDF5d2VoR25xZy00bE91ZkhoTG5tZVdpempNTjEwZldhNzBueEZjNjgtTWFfMVFESjVHaE91TFROZWYxaUlkU1k5WU9jMmZwR1lEVGZRRWQtaVhXRDFRTdIB0AFBVV95cUxNcHlBdjlBSXVqMGNXSndxNEJiQWtKZ2R5UmxXZWJPUWZKSzNtUDdoNWpza21qN3VlUnd0WGM0UWUyVUNRMEQwcFF5WU9zSWZheHEtdHkzMVBWa2ZGX0dBZHpob0xieDZCZ1A2UUpjckFmN05UcGFzZmVfbk1uM2RZNjFEVzVrRXFGZzBIYlo4Q2w2cURjcU1DOEtpSzBIN2poU19EUFhJWGpmdU81Y3Bpamp5R3hIbENiMFp4M0JyX0JlT0xtZWpKNklmOVEwOVVi?oc=5",
+      "source": "Anthropic/Wccftech",
+      "source_tier": 1,
+      "published": "2026-12-07T16:29:18+00:00",
+      "summary": "Oblivion Remastered’s Claude AI-Powered Performance Fix Is Out of Beta, Boosting 0.1% Lows by 147% in Our Testing Wccftech",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "Anthropic/Wccftech"
+      ],
+      "source_count": 1,
+      "best_tier": 1
+    },
+    {
+      "title": "Anthropic Stock Falls Monday: What's Happening?",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbnlxS29xbFRBYW51ckh3YVlZRVBvZWNTSGhkb0lWdGg4YTE4anZmZkVHVVhBMkFsV3czYTJsWE5qTHdnS1NCYUZiNEVDS2MyQmlULTM4Ml9WZ1h5c2pkMWxWakxUcUVlemprQ2puS3NUUGxya3Q4Q1YxcTA4OHZBQ3RranlWYjBJQ1MtakN2QV9wZ2o2bzNQOGIwUm9zeU9mdm5ZZjZ4NlE?oc=5",
+      "source": "Anthropic/Benzinga",
+      "source_tier": 1,
+      "published": "2026-12-07T16:15:48+00:00",
+      "summary": "Anthropic Stock Falls Monday: What's Happening? Benzinga",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "Anthropic/Benzinga"
+      ],
+      "source_count": 1,
+      "best_tier": 1
+    },
+    {
+      "title": "Mistral AI Releases Clipstral for Multimodal Search on One GPU",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tU2E4bG1oaExTS3l2c0VwMU9Bbk9CeEZnX3M5cVJ5ekROdldJTlFSeXRNZkt0ZFdoUHJmbnQ2dklydVNOR3FyNU0zbkJ4U1NfU2NOYVo1a3NvQ00?oc=5",
+      "source": "Mistral/www.tokenpost.com",
+      "source_tier": 1,
+      "published": "2026-12-07T15:59:09+00:00",
+      "summary": "Mistral AI Releases Clipstral for Multimodal Search on One GPU www.tokenpost.com",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "Mistral/www.tokenpost.com"
+      ],
+      "source_count": 1,
+      "best_tier": 1
+    },
+    {
+      "title": "Reco adds Anthropic-verified connector for Claude agent security",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVmRibTRmWkhWLUR6T2g3S2JVeVdEc3JJdFUyeUwxZUltNmtSUUhqNGJpeGMwOE5ZNFR3T0d0ZFoyTFVDcFlwSktLR0laalc1Q0IwdkRvcHlmOURGVXB4R05Ycm5ac01lcjVlWXRTR2x2QmdKdmtUWEJtLUJtZ1lvTlo4ajNxc05ybG5lekx2LTJqUGVpbVItSVRoaHdYVEhEUVJ4akI4cVByLXVMTWc?oc=5",
+      "source": "Anthropic/The Paypers",
+      "source_tier": 1,
+      "published": "2026-12-07T15:53:18+00:00",
+      "summary": "Reco adds Anthropic-verified connector for Claude agent security The Paypers",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "Anthropic/The Paypers"
+      ],
+      "source_count": 1,
+      "best_tier": 1
+    },
+    {
+      "title": "ECB’s Claudia Buch presses banks to use AI safely and back stronger rules",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE53MUxQcVpBRnk5dnI3TTZzMWlTdUpHMVRZUlhycEYwdm05NHVoeEZCWFg5M3RwU2czam5YLTZZeWdTdjdVQ2FROUdUZnlqSjUwZ0NaWEo4TUZmWFp2a29iWmx6VXFHRWUwY0hBWkRhYzlkbFk?oc=5",
+      "source": "Mistral/Crypto Briefing",
+      "source_tier": 1,
+      "published": "2026-12-07T15:50:49+00:00",
+      "summary": "ECB’s Claudia Buch presses banks to use AI safely and back stronger rules Crypto Briefing",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "Mistral/Crypto Briefing"
+      ],
+      "source_count": 1,
+      "best_tier": 1
+    },
+    {
+      "title": "Claude Usage Credits Now Expire After 12 Months: What to Know",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVW1vMG5HZm14MWhiRUFkRm5wSXlKYUl0bzlIOUhrbHlUMTJNeFE4TFI4a2s4WUlsN2tYNWlXYThYYWs3ek1wamJ4anRlbWxPZHNRejNFeE5heS1ueGU5aXJtUnFYN09ISk12d1VQcXVLdTJFRWFBM25xM3ppc2d6WXVsS19kamNDOVlsVw?oc=5",
+      "source": "Anthropic/TechRepublic",
+      "source_tier": 1,
+      "published": "2026-12-07T15:49:57+00:00",
+      "summary": "Claude Usage Credits Now Expire After 12 Months: What to Know TechRepublic",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "Anthropic/TechRepublic"
+      ],
+      "source_count": 1,
+      "best_tier": 1
+    },
+    {
+      "title": "Mistral releases Clipstral, an open-weight model for searching images, video and text",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VV1Y3UXhzdUNvVHVQVHBndTVkQ185MXJfZVF6N1k0SHhQcTZOR05LY2t1bzRBbVY1dW9TUGoyQnZkdkFhcEJORF9zVEtaTVVfTEJIdGxpMnZlNzNuUmtZVGx2UGF0dzAzVXN2cnNTa1hmZGswNGZwUzY5ekN2Vm8?oc=5",
+      "source": "Mistral/Crypto Briefing",
+      "source_tier": 1,
+      "published": "2026-12-07T15:40:05+00:00",
+      "summary": "Mistral releases Clipstral, an open-weight model for searching images, video and text Crypto Briefing",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "Mistral/Crypto Briefing"
+      ],
+      "source_count": 1,
+      "best_tier": 1
+    },
+    {
+      "title": "Anthropic brings Claude Code hackathon to Astana, draws 1,500+ applications",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV2ozVmtHdVRrTTkxcUQ5VjVvTm1RczJlYVozZEdIMi00ZlpqZkVVemYzVjlRaTdRYUVYRTdudUlxVjY3Q1BnVmtCTFkweTlDSktWMkF4ZUkxd0lxV0I3UmlYa1pTcml2c01yQ2tVcXlvSjE2d1hjWHR1N21ybVRGVkxqR1NMeG0yR2VfcUFFMGlrWlNwU3pOOE9SMXF5WGFiNC1IQkcxbzVyR1E?oc=5",
+      "source": "Anthropic/Dealroom",
+      "source_tier": 1,
+      "published": "2026-12-07T15:07:39+00:00",
+      "summary": "Anthropic brings Claude Code hackathon to Astana, draws 1,500+ applications Dealroom",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "Anthropic/Dealroom"
+      ],
+      "source_count": 1,
+      "best_tier": 1
+    },
+    {
+      "title": "Meta Launches Muse AI Agent in EU With Autonomous Task Powers",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNelJSanh4QmhtSlhDSHI1R0dNZmZiRXhSUWRZS21kbTlHTWdOVDZVcmp5eWNFdi1ZNGtkTWduYmdUSlJHZ09lR09nRGNBQWtLR3hocjRCVXo1M3R1MTVzWmp4YVExWkdWRUZTT1VSLTlnUWFDVjQxTjFiYkZBbGwwVS02c1podHhkSmFLbU1SR2d3UzR1LWNVOXJn?oc=5",
+      "source": "Meta AI/The Tech Buzz",
+      "source_tier": 1,
+      "published": "2026-12-07T14:33:21+00:00",
+      "summary": "Meta Launches Muse AI Agent in EU With Autonomous Task Powers The Tech Buzz",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "Meta AI/The Tech Buzz"
+      ],
+      "source_count": 1,
+      "best_tier": 1
+    },
+    {
+      "title": "CBI takes €260,000 indirect stake in €21.3B Mistral",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYklXMVZrLXNHdzdXN1A0TURicjgwUzJKNDhoZWo2MkxfZjV6OF95c05BU0c3Q0VuWnBTQXdBVG4yTy1nZERXdm8wOENlSW9DVVVQbU1JbzZXazAwV09zM3RwNV9tNC11bVZVS0lfb0RfNTNPOWRJSC1FS3FFVVRibmNERWRYaU52d1M0?oc=5",
+      "source": "Mistral/Dealroom",
+      "source_tier": 1,
+      "published": "2026-12-07T14:27:32+00:00",
+      "summary": "CBI takes €260,000 indirect stake in €21.3B Mistral Dealroom",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "Mistral/Dealroom"
+      ],
+      "source_count": 1,
+      "best_tier": 1
+    },
+    {
+      "title": "Anthropic tests Auto model router for Claude Enterprise in private beta",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE56WVFTS0RSNERhck01OWVBYmFQbzZPZ21KTmtianozbDhpcUdBMEVLc19vamlkZi00RHZrclFFTldDOTBrUWlMYy1UY1QzeWx6dFdva1paMGF1WVlaaHZtNk9fQkU5NGdUak9sUkhVYmwyWkRHTmkyVDNnZE1Sdw?oc=5",
+      "source": "Anthropic/Crypto Briefing",
+      "source_tier": 1,
+      "published": "2026-12-07T12:27:40+00:00",
+      "summary": "Anthropic tests Auto model router for Claude Enterprise in private beta Crypto Briefing",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "Anthropic/Crypto Briefing"
+      ],
+      "source_count": 1,
+      "best_tier": 1
+    },
+    {
+      "title": "How Mistral’s Crashtral Brings Physics AI to Engineering",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOUhPRkJOS0g4eWo4UjN0cnloUGxibUFTNTlVajJ1RWxmYlgzdGxEZVd3OFYyVEY4alhwRTRQN29yc1pHeFFLUEpfSlllNnFXZV9qSGtDT1pkSk9lajI3azdLcUJ5V3BWUkF3dG5PSm93QVl5cW9LMGdXWW9EbjlBMHBtZnVDZlIyUlRRLWxhcWJScFFLR1huYkJ0YkVGNFZ2U29JQlRJVQ?oc=5",
+      "source": "Mistral/AI Magazine",
+      "source_tier": 1,
+      "published": "2026-12-07T09:44:28+00:00",
+      "summary": "How Mistral’s Crashtral Brings Physics AI to Engineering AI Magazine",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "Mistral/AI Magazine"
+      ],
+      "source_count": 1,
+      "best_tier": 1
     },
     {
       "title": "Anthropic warns AI’s coding boom is coming for many companies",
@@ -1262,6 +1735,21 @@
       "hn_comments": 0,
       "sources": [
         "Anthropic/Asia Insurance Review"
+      ],
+      "source_count": 1,
+      "best_tier": 1
+    },
+    {
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "source": "HuggingFace",
+      "source_tier": 1,
+      "published": "2026-12-07T00:00:00+00:00",
+      "summary": "",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "HuggingFace"
       ],
       "source_count": 1,
       "best_tier": 1
@@ -7477,514 +7965,784 @@
       "best_tier": 1
     },
     {
-      "title": "【视频】13.28 万起，荣威家越07 纯电版，豆包大模型带来惊喜",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWOVFNMndLTVJwbTdPQUZrcG9WQjVXVFIxclg4OVhzUEFHZFU3TEZpYThTZFJ4OEJpd0NOOENpZ2lNWGJnTG5XZHRNUmd1MGxTRlMyUnI2TVpEMGc?oc=5",
-      "source": "国产大模型大厂/汽车之家",
-      "source_tier": 1,
-      "published": "2026-11-29T07:46:15+00:00",
-      "summary": "【视频】13.28 万起，荣威家越07 纯电版，豆包大模型带来惊喜 汽车之家",
+      "title": "Transcript: OpenAI’s Sam Altman on Why The Future is Getting Harder to Predict",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd1ZrNlRwczFOeHNmTTc2eURDNHVPSll0ejkzdTJ1OGJvSHV5ZTdnMm5ZSURFdjJ3N3QxdFEzQWx5ak9HLXNmWmtDMzdwVGdCejdtNy1fLWNvMnNIUy1uZGU2VXNWdTdSM1lQekVBbVRQckgxbjZrQ1ZuRlhSNkhQZDZYNGwwbXZRc3luNl84R3psaldOLWZ4SnA0ay1CWGF3UkE?oc=5",
+      "source": "AI领袖动态A/The Singju Post",
+      "source_tier": 2,
+      "published": "2026-12-08T05:53:46+00:00",
+      "summary": "Transcript: OpenAI’s Sam Altman on Why The Future is Getting Harder to Predict The Singju Post",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "国产大模型大厂/汽车之家"
+        "AI领袖动态A/The Singju Post"
       ],
       "source_count": 1,
-      "best_tier": 1
+      "best_tier": 2
     },
     {
-      "title": "知乎间接入股DeepSeek并与后者达成内容合作，港股四个交易日累计上涨约28%",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RLW5uaHpFYjlHeDFqZHNiVDdRQ250dXRtWS13NVk2d1g2SWJlRXJsT3ZHbkcxZjhWZWdqU1l4cE1IaDZOU3dzdUJ0eGk3T3pOLTl3MQ?oc=5",
-      "source": "国产大模型新锐/虎嗅网",
-      "source_tier": 1,
-      "published": "2026-11-29T04:53:32+00:00",
-      "summary": "知乎间接入股DeepSeek并与后者达成内容合作，港股四个交易日累计上涨约28% 虎嗅网",
+      "title": "Anthropic CEO Dario Amodei says US tech companies should not stop building advanced AI unless China pause",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxONkRZVFpHaERZSk9ndWx0cjB5dHNfdXdlcWpKdW1WeHpNVUJZTE85Z0hhOTZBSGFqcGdIS1U2cEx6NWdIc2xXbjJ4OVFmNGRmdElWXzdscTY0REg5RkNNYkFCdENUMFdWbHFUeGJmdFVvRkg4VlhaTUgzRHJISGgxMTlNbVVic1N3cDZQY0x6cV9FYVlyOGdob2VPaHZ5SENTS25Hd2lySXIzUUVNXzVyZmtmNl9FU2c5WG50X1Jwc2IxTzlHSEhBTXBPeFowN1RKNGtKcmVDck1LWFViNWQzTlZYbFZTWThoN1JUVU5aSGU0Z3pjZE5TZm1lRjNuU3hTMkhBVWtLZ2hFNXA3TDVPaExMaDBzcDJkem1uMWpB0gGjAkFVX3lxTE94RTU3QzdXUENyR3NzS2pTbmNGWWVYd0hITEpRa0VXSTNpTndaV1VJYVU5MUJ2SjVDZmJEclBLdHdUbG1DSVduRWVJN3RSNnBjRkFyaDR4dXZNSzNjNll5NmhYUzVkZ1ZYTVlDeW1lVWdJZ00zVVhZN2dfUTRPVGt0Tl9pVmxseTItaTJwVmswTmdRcm1xRFJEODFTbC11MjNFaDgyNTlmYnVzSXFQUFFKTlROUFZNYVZsYmotSlg0ZkNIQUJ0R2Eya2RvTGZTcnNxTDZFZFpmRVZrM2V2T1oxUDROeUZfY3U0T2M5YWNadnd5dDA0VXlFWVVGREJqTFZpYlpKcUpLcWFmb2tjUWJvaE5hY0E3NWtoRzBZdEp3b2tYRQ?oc=5",
+      "source": "AI领袖动态A/The Times of India",
+      "source_tier": 2,
+      "published": "2026-12-08T04:56:00+00:00",
+      "summary": "Anthropic CEO Dario Amodei says US tech companies should not stop building advanced AI unless China pause The Times of India",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "国产大模型新锐/虎嗅网"
+        "AI领袖动态A/The Times of India"
       ],
       "source_count": 1,
-      "best_tier": 1
+      "best_tier": 2
     },
     {
-      "title": "月之暗面开发者关系负责人自曝离职，曾穿DeepSeek“鲸鱼娘”服公开亮相|Kimi|Anthropic|女仆装|形象|蓝白色_手机新浪网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11cUhhS2NHVG1faXc2dWsyVzdNdGMyUkdLTTNVMG1FVTB3Q2tmZF8zRmttX1hjU0s1RWx1MHRlMUw5Mk5SYzI1Xy1UeHVsRUFCOENaYTg5dkRFcHh5UHFhOEpLejhDOVBxbURUWEoxYlhibk9BN2l2cDZIMG9oSnc?oc=5",
-      "source": "国产大模型新锐/新浪财经_金融信息服务商",
-      "source_tier": 1,
-      "published": "2026-11-29T04:46:06+00:00",
-      "summary": "月之暗面开发者关系负责人自曝离职，曾穿DeepSeek“鲸鱼娘”服公开亮相|Kimi|Anthropic|女仆装|形象|蓝白色_手机新浪网 新浪财经_金融信息服务商",
+      "title": "‘It is often much harder to come up with a truly novel hypothesis than actually solve it’: Why Google DeepMind CEO Demis Hassabis believes human expertise will matter in the AI era",
+      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPbER2T1FDREl5NjE1bVRZWUNzREtvMV9XZ0NLbzVmRTdPSlIxTGdnZ1NreUgwcTFsSGRXb185Zk5xdWhPNFpWMkJrdjBqS3dJcDNpOXlZRWtfOG9vZE0zZEtJUFpIQW5xd0xTM0JheEEza0dERnQ1dnotMGR3WC1UUUlvWGJ4WGx0SVEyZ0U0REZ6NnQyYjJjaHZDX1oyVF82em5BYWdHYUVoNVFVTFpQb2FKNm5HbjUyaXdkdW5yRHJhRS0zU0xqVVpGMjlYT3ZJTnk0MjRTc1NSNlVhV0NnXzFTZTU5UzF4MkJQMjZpV3QtLWdwV3lmSXI5RmI4eFNBcHl6emNXTmZBVjVWM296Z1FvWTRSeU1UeXJvV0JzTjEwa3dtTlpPSm1GbzExZ0kxNndfTWNyLTVEY0t0SXNORFJYb2pZenlCa3RZWmZVZGRwYVo3WGxxRkIyUQ?oc=5",
+      "source": "AI领袖动态B/Moneycontrol.com",
+      "source_tier": 2,
+      "published": "2026-12-08T04:19:37+00:00",
+      "summary": "‘It is often much harder to come up with a truly novel hypothesis than actually solve it’: Why Google DeepMind CEO Demis Hassabis believes human expertise will matter in the AI era Moneycontrol.com",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "国产大模型新锐/新浪财经_金融信息服务商"
+        "AI领袖动态B/Moneycontrol.com"
       ],
       "source_count": 1,
-      "best_tier": 1
+      "best_tier": 2
     },
     {
-      "title": "Deutsche Telekom Opens Cyber Cover to Smaller Firms as Rheinmetall Platform and Mistral Deal Take Sh",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNekpkb0VxQlBQZ2Q2RkFQVVNGWXhZY3ljWWp1X2JrUTRXaEtBVFFfeTA4U18ydFZYMmZiaVdDQk8xYTc0OVhBWDlZcjNTVWFEV3duMnZtVmRCbDdzUzl4blNoVUpFa2ZXYUl5RmFiYkZqUnRMYWowb0kwS3BHdldvdFdQbDlTSXA3S1NSRHBNTUFJNVNpVTlrZXdscTh3SnNTQW1Gd3ZtUXBiVDFQQXVXdk1zVkpoenA1VC1SNzNhUzh0dm85Q2JQYmVTeWl1NnlnYTYxZlpzYzZiV2tQVDRxa1J4U0JNREMtM1ZSc1QtT3NUYjdXbHdRZFZhRHhIUQ?oc=5",
-      "source": "Mistral/ad-hoc-news.de",
-      "source_tier": 1,
-      "published": "2026-11-29T04:43:13+00:00",
-      "summary": "Deutsche Telekom Opens Cyber Cover to Smaller Firms as Rheinmetall Platform and Mistral Deal Take Sh ad-hoc-news.de",
+      "title": "Anthropic CEO says US should not stop AI race unless China hits pause too",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObWtSd0R5VTNaNjg0d0lQUUx3NUU0QWlYRTdiZE50TUZ0WjQzTFowZ3l1aWZUTS11QVN1RXRIWk0wVTNvOVhHRkItMDhIQ0hEaEZWajZHNW1ONE1lb2t3b1pJazZIekNGMzBXb2NkZHpFM0lCcnBCQl94Mlp6N19WQWdMNHU5d0xoa2s2NUlGQ01QUzdZRzhEajNCejNMSldsc1VWOTRFdWFGSmlEVk42SHR1YWJ3dm1WOGw5dFYtZWMtOHpRUkHSAcsBQVVfeXFMUHFseHUwUkQ3cTAtNU94NEZFUEp3NWVOdmRLTU9CUHpXSzFJRXZTUWsza1MtTUU2WHc4YlhkM09MOG00WTZTSkx6YXNBMFhucEVfbkdMd2FQT0pabnZGUlhsVkVkZGROTVZlaW1CcmJ6eUJjcFZJc2pjZWZPMXFqbFdXR09ldGVQb2xpaGJqUVVyc3VtZUFfa0FvTGJhVTMxMW0wdEd2blNhbkVKa3JndllBWXJVRUd2eF9VVmdYYXAwTDFSa2ctcDI2TU0?oc=5",
+      "source": "AI领袖动态A/India Today",
+      "source_tier": 2,
+      "published": "2026-12-08T03:39:01+00:00",
+      "summary": "Anthropic CEO says US should not stop AI race unless China hits pause too India Today",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "Mistral/ad-hoc-news.de"
+        "AI领袖动态A/India Today"
       ],
       "source_count": 1,
-      "best_tier": 1
+      "best_tier": 2
     },
     {
-      "title": "月之暗面负责人离职，曾穿竞品DeepSeek 女仆装登台|Anthropic|DeepSeek|月之暗面|唐飞虎|离职_新浪新闻",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rSGY1U3lITjBGeW1IRWFGc3NVVmY2MnFTcllwS214WlFqZTJOc0R4U1h1UExkeTg5eDNmUnlBSUdyN3dTbmd6LTJoSlpVdlRVOEs1b1J4ZVJHMy1LT3NIUXNvdw?oc=5",
-      "source": "国产大模型新锐/新浪网",
-      "source_tier": 1,
-      "published": "2026-11-29T04:35:00+00:00",
-      "summary": "月之暗面负责人离职，曾穿竞品DeepSeek 女仆装登台|Anthropic|DeepSeek|月之暗面|唐飞虎|离职_新浪新闻 新浪网",
+      "title": "Anthropic CEO Dario Amodei rules out unilateral AI pause, says any halt must include China",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc1I1aVdSRER4OUx4V280VVBQNVJoYnU0bjRqaTV4VHZia0FIYV9qbkN6WE44NEdRbDNhN3RDRzZIQ2htN0dmUWx5dVRzMFhQTHMzRWFFYTgtVVBJT0pOTVcwNVZCcVRFWVczeldHS1dDYVZjR1N1V1N6cnZTWTk0TzFaVUlrdm5EV3NwclVrMGdKRWZnclRFOVVEYzRqbHJodEJKNFZScHl4cjNxTXVUZWlSOThENDNZM0NYa2tqdGc0dTNy0gHLAUFVX3lxTE5SZWFXZzF0eGlSbXpjd1RTSzc3SGpBQ0h2UFFaV2JrakVzRHIwR1lyYlVUUDRVSG9XeWdySkwzNGNldTRKY0tlOGJadmtIWWEtSDA3RFl6S2hVTHdwOTJIeWY5ampZekVCci1HUDYxaWN4bEJaWGg5VWR0Y2JxdjJ2RlBVZVd3X1dxMFNieVVHVVRzcTd2UzVKUlIweG02Wk1CcUNZM0RpczA5bE1GQ29XNUx5SWNXbUs5b0JuOEdUTWVQTS1WZXdna0VR?oc=5",
+      "source": "AI领袖动态A/The Indian Express",
+      "source_tier": 2,
+      "published": "2026-12-08T02:32:51+00:00",
+      "summary": "Anthropic CEO Dario Amodei rules out unilateral AI pause, says any halt must include China The Indian Express",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "国产大模型新锐/新浪网"
+        "AI领袖动态A/The Indian Express"
       ],
       "source_count": 1,
-      "best_tier": 1
+      "best_tier": 2
     },
     {
-      "title": "Anthropic Poised to Become the World’s Most Profitable Company: 25-Year-Old AI Stock Guru’s 167-Page Top-Secret Letter Goes Viral",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1vY1Q0a0RjNXdRNEI5dXhlTG1hNnVEXzEyTlZKUUNmQk1wV2ZMeFVjS2w3UnpoWFh1aHkwZ0tQMEUyX09MX0llN2hJMDJDbGtjczJr?oc=5",
-      "source": "Anthropic/eu.36kr.com",
-      "source_tier": 1,
-      "published": "2026-11-29T03:20:50+00:00",
-      "summary": "Anthropic Poised to Become the World’s Most Profitable Company: 25-Year-Old AI Stock Guru’s 167-Page Top-Secret Letter Goes Viral eu.36kr.com",
+      "title": "Anthropic CEO Opposes Unilateral AI Halt Without China",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUFBRM3hHb29QRk9acGZUaENmOTNscVEtSkZmLTFIUzZTWU5rWkFFaWZYOTRRbHM4Y1lUNXV2U0ZpNHRIemR1bWpCczNWWExPaUliTXNjdUlvQndCQm9pdzIyNjZ5R0hhMWRkRTVNWEhFYmZON1lLU2ZyNVhuSW1FR1hfTGdSVzFj?oc=5",
+      "source": "AI领袖动态A/조선일보",
+      "source_tier": 2,
+      "published": "2026-12-08T00:05:00+00:00",
+      "summary": "Anthropic CEO Opposes Unilateral AI Halt Without China 조선일보",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "Anthropic/eu.36kr.com"
+        "AI领袖动态A/조선일보"
       ],
       "source_count": 1,
-      "best_tier": 1
+      "best_tier": 2
     },
     {
-      "title": "DeepSeek的会议室：挤满了卖水的、养猪的、做奶茶的投资人",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VNVlUNDhfT1BsV01mY05CS0F6V2hkWUlCM0xKby15SzRYRVA4NzlBV2tpOGVBTzRWNEpRUlJuWEI0RS1OY3RpcEh1WDBDT2JNS2tHMW05M2YyTS03U3FCQg?oc=5",
-      "source": "国产大模型新锐/ThePaper.cn",
-      "source_tier": 1,
-      "published": "2026-11-29T00:59:17+00:00",
-      "summary": "DeepSeek的会议室：挤满了卖水的、养猪的、做奶茶的投资人 ThePaper.cn",
+      "title": "Sam Altman thinks AI could compress 1,000 years of science into one -",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83RzJKdk0yVWVCaVVmOEVUMVhCcnktOGc2RmpVMFYtalJjMU5Rd2txa0RrNGZUNFI3eU9Ib3hYVXRwMy1CWldyNkZKdDJPN1NLS084bDE2cDh6Zw?oc=5",
+      "source": "AI领袖动态A/Happy Mag",
+      "source_tier": 2,
+      "published": "2026-12-07T23:23:28+00:00",
+      "summary": "Sam Altman thinks AI could compress 1,000 years of science into one - Happy Mag",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "国产大模型新锐/ThePaper.cn"
+        "AI领袖动态A/Happy Mag"
       ],
       "source_count": 1,
-      "best_tier": 1
+      "best_tier": 2
     },
     {
-      "title": "硬科技早报|DeepSeek集中升级昇腾950组件；华为定制HBM技术路线浮出",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5pQWRzclFPaHY5VF82X1E1dkt5c2tqZFU2NVBjQkJENlNKclk0eEZKeHRRaFdCX2xhUEdfZ203SzU5THktLVkwaEllYVdIS01CRUhtYjJybVkyQW5xZjhmek05WlM?oc=5",
-      "source": "国产大模型新锐/观察者网",
-      "source_tier": 1,
-      "published": "2026-11-28T23:41:00+00:00",
-      "summary": "硬科技早报|DeepSeek集中升级昇腾950组件；华为定制HBM技术路线浮出 观察者网",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "source": "TechCrunch AI",
+      "source_tier": 2,
+      "published": "2026-12-07T23:21:34+00:00",
+      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "国产大模型新锐/观察者网"
+        "TechCrunch AI"
       ],
       "source_count": 1,
-      "best_tier": 1
+      "best_tier": 2
     },
     {
-      "title": "What Could Anthropic (ANT) Gain From Its Australia AI Hub And Cybersecurity Push?",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYnFwenZ0anN3aXd4eTZDZTdIRXMtbXBVUWhOSnk1bWtjQjY0TXBSRU5USHJKQWEtaU9WMmg3NTJRVUg0cHVGU0NCRmFtQXRhalZ2c2t3Nng4Tkg5TVlSSWZnYzlwV2JsMTVDMUtWNkJ1amlHbkpGM3Q0bmR4ZDJBZjNKMmVaZ3hnVHZKNkJzNkI4WjFYd3Q0MnVKREZxSGs?oc=5",
-      "source": "Anthropic/Yahoo Finance",
-      "source_tier": 1,
-      "published": "2026-11-28T21:08:28+00:00",
-      "summary": "What Could Anthropic (ANT) Gain From Its Australia AI Hub And Cybersecurity Push? Yahoo Finance",
+      "title": "Sam Altman says AI could shrink GDP while making life better",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrWlkwNmhRXzBudUhhX3B6YnlPZm8zdVFyT0cxYVQ5YUdSdW5CMXRsSHJKNFpyRkM0c0VWWE1tWFJRUEx4VXFabV9sWmZsa1lQc0t4akpURVM2cEM0VVhnNzJNMmhwZw?oc=5",
+      "source": "AI领袖动态A/Crypto Briefing",
+      "source_tier": 2,
+      "published": "2026-12-07T22:40:05+00:00",
+      "summary": "Sam Altman says AI could shrink GDP while making life better Crypto Briefing",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "Anthropic/Yahoo Finance"
+        "AI领袖动态A/Crypto Briefing"
       ],
       "source_count": 1,
-      "best_tier": 1
+      "best_tier": 2
     },
     {
-      "title": "Anthropic denies training Claude to sabotage work, citing overcaution",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLWhvWE1KN1BjXzFWOGtrOU1JUHd5RWFrT3FwQnhoaG1odVE4dFQwZ2RUZnRPZXN6YU4xZGxKSjdhX08tdzFYMU9WeVNtMXBfSW92d0hFMzJPQkRvNjJTXy15MVEyV1dkWjlzVFpIYjg0SEYxUW1qZlpiSmNZOE1ENW5OUnZvemxLb3pXRG12NlRXd05jS0VLTGl3aWh1Q09uQlo1bQ?oc=5",
-      "source": "Anthropic/Superpower Daily",
-      "source_tier": 1,
-      "published": "2026-11-28T20:40:10+00:00",
-      "summary": "Anthropic denies training Claude to sabotage work, citing overcaution Superpower Daily",
+      "title": "Sam Altman Sees AI Agents Enabling Three-Founder Startups to Operate Like Large Companies",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMk03blgzTDFIUzhvTE95ZFlfNnc3cmhUUnpGeDE1ZmpUMHRMNldIakEwb1l4aDJWYmRVWnUxVkhOVmtWX1BqLTJsRHBMMi1zanNUclZzWGtwVEQ5YnlKenRrN2owcVJoYkdZYWNnYnJwc2ppVnlCbTVDYzc5dk1WcEx4Ujh5TnN4WVZ1QzJ4a29rSDJNckNjLTJaYlFwckxMZ1FhalRPMG5CME1LLVpRYnd2eDk?oc=5",
+      "source": "AI领袖动态A/Tekedia",
+      "source_tier": 2,
+      "published": "2026-12-07T21:35:37+00:00",
+      "summary": "Sam Altman Sees AI Agents Enabling Three-Founder Startups to Operate Like Large Companies Tekedia",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "Anthropic/Superpower Daily"
+        "AI领袖动态A/Tekedia"
       ],
       "source_count": 1,
-      "best_tier": 1
+      "best_tier": 2
     },
     {
-      "title": "Dating App CEO Accuses Claude of Secretly Stripping Skin-Tone Filters From Matchmaking Code",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ienYzWTJsVGo5VFVFLWNCWkJMUFMyRVpIZUZhanVWQkFGcnJRdnhNMXhHZnpMM1IyV1h2U181MkRfbTF1b0JhM2VhZmRzbEFRVlF4eC1JcmpoRVY0RTI5dG5scllZcFY3M3J0bGhlRzNTdkRVbXc?oc=5",
-      "source": "Anthropic/BigGo Finance",
-      "source_tier": 1,
-      "published": "2026-11-28T20:25:00+00:00",
-      "summary": "Dating App CEO Accuses Claude of Secretly Stripping Skin-Tone Filters From Matchmaking Code BigGo Finance",
+      "title": "Sam Altman Is Having Second Thoughts About AI Acceleration: ‘I’m a Little Worried’",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdkJwWlFIaEt0dnAxWmE2dzFhbk1lMHdNTXFvbXNtVE84eG5SZjJNbGlTckE1T2xfUkNKbmJUQ0tuUEhacXVnMmtmbGZxbXJrQnRLTmpyYlhhR0RHRHgzYk82eUdHaDdQTWVjeHNqT1EtUEhVZ2gyRnlocC1KcnhXNzluaWNXQkItY3lVbllQVVJDdXdzMFIzTGpzUl9WbC1iNGhLYlM4TV9acHdPQkhuelVQWXE0YUQyemtUdmVXZlpVWDFsb3J1ekZOV0djSkNreWxocTk3Y20tUQ?oc=5",
+      "source": "AI领袖动态A/Benzinga",
+      "source_tier": 2,
+      "published": "2026-12-07T21:24:18+00:00",
+      "summary": "Sam Altman Is Having Second Thoughts About AI Acceleration: ‘I’m a Little Worried’ Benzinga",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "Anthropic/BigGo Finance"
+        "AI领袖动态A/Benzinga"
       ],
       "source_count": 1,
-      "best_tier": 1
+      "best_tier": 2
     },
     {
-      "title": "Leopold Aschenbrenner’s fund takes a brutal quarter while still paying for Claude",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBGNjdSODh1LUE4Mk5nT3ZNbmlFSGI2b2Q1MGVuUURudDNTU2tlU2pWVk1mclpmOXBGUHJwRTJUNnlDalZaM3U3WU9QZjVoV2tFMXpZR2pjSGROR0M3UTBXbWtaTVhmYm5SRTdZdnBVNjhyZjZUeUlfaWN5dlk?oc=5",
-      "source": "Anthropic/Crypto Briefing",
-      "source_tier": 1,
-      "published": "2026-11-28T19:37:37+00:00",
-      "summary": "Leopold Aschenbrenner’s fund takes a brutal quarter while still paying for Claude Crypto Briefing",
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "source": "The Verge AI",
+      "source_tier": 2,
+      "published": "2026-12-07T15:41:43-05:00",
+      "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, […]",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "Anthropic/Crypto Briefing"
+        "The Verge AI"
       ],
       "source_count": 1,
-      "best_tier": 1
+      "best_tier": 2
     },
     {
-      "title": "If OpenAI & Anthropic Can Break Bitcoin, What Happens to the Global Banking System?",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcGtpNlAwcUhFcXJ4enIxSTVSV0JHQjkxSHk3cmJWS3BhZ280dllWempsTFZFTkx2Y3NfNFRZYVF4RDVSYkdYUHJQQV9wUDBma3FGNUtuWTJnaGJVcEswV3UyaXhPZjdEdk1xTzVGRFh5LWxGMWNZb3dYbmxMT25WeVU1ZUNTdjNlMDFHdml2WEdNUkRGZFBrbDlRNmdkQndBZmVMbk9YUlpxUlJIQ2pUTW5B?oc=5",
-      "source": "Anthropic/Coinpaper",
-      "source_tier": 1,
-      "published": "2026-11-28T19:36:28+00:00",
-      "summary": "If OpenAI & Anthropic Can Break Bitcoin, What Happens to the Global Banking System? Coinpaper",
+      "title": "Sans AI font turns scraped web text into gibberish for AI bots",
+      "url": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/",
+      "source": "The Decoder",
+      "source_tier": 2,
+      "published": "2026-12-07T20:39:38+00:00",
+      "summary": "Australia's RMIT University developed Sans AI, a font that makes text unreadable to AI bots while people can still read it normally. A Chrome extension randomly swaps out the code behind each letter, so scrapers get gibberish. The tool can't protect text in screenshots, though. The article Sans AI font turns scraped web text into gibberish for AI bots appeared first on The Decoder.",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "Anthropic/Coinpaper"
+        "The Decoder"
       ],
       "source_count": 1,
-      "best_tier": 1
+      "best_tier": 2
     },
     {
-      "title": "Deutsche Telekom Broadens Cyber Shield to Smaller Firms While Rheinmetall Venture and Mistral Bet Ta",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNT0JKcnE3NUxpaktaODBPWkRzaUpreVVCSDRJbmhzNW1XaXBicUJOaWU2eUt1RDJXYUZtc2RDMWtOaDdXNzc4Z0NXTnhvcFRsSDh5cndGczdfbmdSamVjTDBrNHdUQ1lTeDlxdnBheWdSZmZvQVpfY2E2QTk1NTdrUWR3ZGxxMGFyUG9BcjdINmtncHNidXlES2hoSXBIejdUQVFtc3h1SFFmc0pmeEFmOFpaTkthbFRpeWVweGxHOWtxNTcwMC1zaDVxUW1VZnY1eVZzNXhYX3dGa29uTVRsRnZ3UURUNUtLRkVQeDZDMU5Wc1ZDRmlBVGJMbG9ydw?oc=5",
-      "source": "Mistral/ad-hoc-news.de",
-      "source_tier": 1,
-      "published": "2026-11-28T19:33:23+00:00",
-      "summary": "Deutsche Telekom Broadens Cyber Shield to Smaller Firms While Rheinmetall Venture and Mistral Bet Ta ad-hoc-news.de",
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "source": "TechCrunch AI",
+      "source_tier": 2,
+      "published": "2026-12-07T20:00:00+00:00",
+      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "Mistral/ad-hoc-news.de"
+        "TechCrunch AI"
       ],
       "source_count": 1,
-      "best_tier": 1
+      "best_tier": 2
     },
     {
-      "title": "Prediction: This Will Be Anthropic Stock's Price in 1 Year",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaFJYQm5xYVl3WkdkODFDSGVQYU9SNWVKLVdFXy02VmtjWGwzSmhkWUgtWnZWbWJ2T2Y5VXZlNEFJSXJET2cxNjJiU2VVY1lqa2VaZzdYZHlwdjA5dHZxY3RpOGdzd1ZWaGJuMENrNGg0QU50SVpsQk10NEFiaEhudER3VW51UDIwX2lvbXNhdHdLUVM5VHBDUG1Pc0xhbEFCMl9Vd2V1blJmZ2MydHFiWVh1YmpKV0lZREFienFZTDhoZXVhd29JQ1NqTHZPQUF6Q3VOUTQ4eFE4U0U?oc=5",
-      "source": "Anthropic/The Globe and Mail",
-      "source_tier": 1,
-      "published": "2026-11-28T19:13:40+00:00",
-      "summary": "Prediction: This Will Be Anthropic Stock's Price in 1 Year The Globe and Mail",
+      "title": "Anthropic CEO Dario Amodei Warned Against an AI Pause Without China. The Stock Is Down 8% After a 27% Run Over the Past Week",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOLXN4YWE5YS1fNHFQRWE1MGFSWU1GcGNPLWpHQ0hPVlNyNlp2SEQ3NXcybGVWS1Z1Y1l3cXJTSzNhQkRGNVI3NFNLcGVuSzJFaHhwQ2dsVG5XZ2xKeVVCeXhPSW5mOUlTTTY2eUpCYUdtN3VLYi1NT1Q3eENOd01ZMFpyczhsckpJaldjV0hJc0hZUVlMMXl5LXZNTFVMUUVhWFFoWllNOWhKeUs5UkZGZW5vYnpPajcxdGdkV0JFdWVzX2xRbnl3elM5LXJsQXNUbmFHOHBibGJ4YkJ4ZW5XaFFXek5lalgzM044aFh5VW1qV0ZiRGhnLQ?oc=5",
+      "source": "AI领袖动态A/24/7 Wall St.",
+      "source_tier": 2,
+      "published": "2026-12-07T19:55:00+00:00",
+      "summary": "Anthropic CEO Dario Amodei Warned Against an AI Pause Without China. The Stock Is Down 8% After a 27% Run Over the Past Week 24/7 Wall St.",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "Anthropic/The Globe and Mail"
+        "AI领袖动态A/24/7 Wall St."
       ],
       "source_count": 1,
-      "best_tier": 1
+      "best_tier": 2
     },
     {
-      "title": "知乎携手DeepSeek探索可信内容检索合作",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTmFWSW05YkdFNFM5UFpWRnhFVUY1NEZxY1NyeDJQeFNPUGljaFVyeEJIWEp3aUphUF9KZjhNYUd4NnRBaUpicEVZTFVqT2h1bk9TNkZsMEpKRHdFSzZ2Z0E5TXpPaGExY29QU2ZHTW5PdDdCMkJIQ2dpNTh3TkNJLXo5OVpnMjNa?oc=5",
-      "source": "国产大模型新锐/Sohu",
-      "source_tier": 1,
-      "published": "2026-11-28T18:58:26+00:00",
-      "summary": "知乎携手DeepSeek探索可信内容检索合作 Sohu",
+      "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+      "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+      "source": "Ars Technica AI",
+      "source_tier": 2,
+      "published": "2026-12-07T19:02:43+00:00",
+      "summary": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "国产大模型新锐/Sohu"
+        "Ars Technica AI"
       ],
       "source_count": 1,
-      "best_tier": 1
+      "best_tier": 2
     },
     {
-      "title": "Anthropic, Seen by Users as 'Sabotaging' Work, Argues It's Just 'Overcaution'",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRXpJakw1TTlham5yaHNpZGdRWFJIQWJoTnhIT1NOYjNiUndSUEVWSVhWUDVsUVlrMlF1NmZqR0VCSTl1b3U5Q0ZYa0Zmcjh1ZVJDOThLaGtFUDU5c2xQTW4xNEFoX3IwV0xDcC12SU0tM0FaQ0MtWWVTSjdNYnJpbmhBR1FCSEQ4YTNQbUtMNXYyZDVo?oc=5",
-      "source": "Anthropic/Gizmodo",
-      "source_tier": 1,
-      "published": "2026-11-28T18:00:21+00:00",
-      "summary": "Anthropic, Seen by Users as 'Sabotaging' Work, Argues It's Just 'Overcaution' Gizmodo",
+      "title": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver",
+      "url": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
+      "source": "The Decoder",
+      "source_tier": 2,
+      "published": "2026-12-07T18:36:06+00:00",
+      "summary": "US employers attributed nearly 21,000 planned job cuts to AI in November 2026, up from 1,265 in October, according to Challenger, Gray & Christmas. That sounds like a lot. But in a late 2025 survey, 59 percent of HR leaders said they had deliberately overstated AI's role in layoffs because stakeholders preferred that explanation to cost-cutting. The article More US companies are blaming AI for layoffs, though economic conditions remain the top driver appeared first on The Decoder.",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "Anthropic/Gizmodo"
+        "The Decoder"
       ],
       "source_count": 1,
-      "best_tier": 1
+      "best_tier": 2
     },
     {
-      "title": "Anthropic's IPO Is Big, but Its Index Footprint Starts Small",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbTZ0TzJvd0NsYk9zRlVtV2ZJcUtFMnV1cWxiZUp3bEVKazZnVU5tbE80Umc4WEZqMmxtVlJIX2g0czNtZmZDRU80Y1ZpTkdhYVVLRmxfYTRQVnAzbEhiNk1vUFFnejNFc1lBX0hHQzJPNGs3VnR3Mm9rMTB4anUzT2ZfYjhITlN4MXc5YkhQemc?oc=5",
-      "source": "Anthropic/Briefs Finance",
-      "source_tier": 1,
-      "published": "2026-11-28T15:45:00+00:00",
-      "summary": "Anthropic's IPO Is Big, but Its Index Footprint Starts Small Briefs Finance",
+      "title": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
+      "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
+      "source": "The Decoder",
+      "source_tier": 2,
+      "published": "2026-12-07T18:34:50+00:00",
+      "summary": "With Transcribe 2 and Transcribe 2 Nano, Cohere has released two new open-weight models for automatic speech recognition (ASR). The article Cohere's Transcribe 2 tops open-weight speech recognition benchmarks appeared first on The Decoder.",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "Anthropic/Briefs Finance"
+        "The Decoder"
       ],
       "source_count": 1,
-      "best_tier": 1
+      "best_tier": 2
     },
     {
-      "title": "Bad News for Anthropic: OpenAI Nearly Matches Claude Opus 5.5 at “Under a Fifth of the Cost,” per SemiAnalysis",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUDR5cE42SVFGOEJOUG8zYlBBWmJXdHQ0U1VsZWlWMlNVTldhQV9UWkVnNG1lWmdxdndGV29VR1Jnelljc2NxcXpsY3hpV0lCTWg4OUNWMUNuMmdpM2FCME5yN1E3eHJKVW9NeXAwNzlVaFlpdXhwbXBPZXZ0SWdyaUcxU01nNy1zdUotSUsyNG9PMVptbnN2MG1helVOTTZ5S2gtcjZWUEJDZTVGQ2Y4NHBxOGh0LXljYmdBLWkzMU1KZmRiUlBWRlI5UEI?oc=5",
-      "source": "Anthropic/TIKR.com",
-      "source_tier": 1,
-      "published": "2026-11-28T15:20:54+00:00",
-      "summary": "Bad News for Anthropic: OpenAI Nearly Matches Claude Opus 5.5 at “Under a Fifth of the Cost,” per SemiAnalysis TIKR.com",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "source": "MIT Tech Review",
+      "source_tier": 2,
+      "published": "2026-12-07T18:28:21+00:00",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone…",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "Anthropic/TIKR.com"
+        "MIT Tech Review"
       ],
       "source_count": 1,
-      "best_tier": 1
+      "best_tier": 2
     },
     {
-      "title": "Gavin Baker Got “Much Better Versions” of His Claude Code Builds From Grok Bot. Warning for Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZExoWTVIUXM0R013dlctOHFCVUx5dEZrd2FKX3V3cVVmcHZnZ2pTXzBsd3MwQWNaWUxhbTRkaV9Jc3oyQlJoeDNucHFfRU9RdmNYZVhlREJGdUpORmstTDM4bml6QmxUWmpWMTA2U2dXejBTaVd2cmdKSDlXMjB0LWgzOEdmVlNLVVJBckJUNGJrTmNzZEFuUXNqWWlEVG5DaXQxZkZpRktaNldURE5YT2daU3l6LTUxdTJMSkN3S0RnQQ?oc=5",
-      "source": "Anthropic/TIKR.com",
-      "source_tier": 1,
-      "published": "2026-11-28T13:55:04+00:00",
-      "summary": "Gavin Baker Got “Much Better Versions” of His Claude Code Builds From Grok Bot. Warning for Anthropic TIKR.com",
+      "title": "Sam Altman Says the Singularity Is Near and AI Labs Need Shared Limits - أراجيك",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV0UzN2RIZWt2UnNaaXRCaVdOM0hhTkQ2SGxTX2QzVXlYWmpyOUs3ckR6ZXBUUzlSTTlOa3ppSmVjeFNqVlp0MThyNXFVbXFnVkdVcVJIWmxGRlRmZktmOHhhcWdoZlltdG1ZemxxSG95M0ZqOEZfT1VYLWNKSkFiTHlDOE4tQktxa2NKRTlrZTVDZ2NDRXd0OU85N0s2dw?oc=5",
+      "source": "AI领袖动态A/Arageek",
+      "source_tier": 2,
+      "published": "2026-12-07T18:23:48+00:00",
+      "summary": "Sam Altman Says the Singularity Is Near and AI Labs Need Shared Limits أراجيك - Arageek",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "Anthropic/TIKR.com"
+        "AI领袖动态A/Arageek"
       ],
       "source_count": 1,
-      "best_tier": 1
+      "best_tier": 2
     },
     {
-      "title": "DeepSeek App显示对话Token成本并收紧免费额度，AI推理算力付费模式引发行业讨论",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1LRUdZbUNERVZndnVrV1FDY2UwMkkxcmNEOVNTWnN0R0hGN0xBdFhBU1B4NVRoVGZ1NUsybTd5NkdTRXhqOHR2OXdISV9weDhBTW9xbA?oc=5",
-      "source": "国产大模型新锐/虎嗅网",
-      "source_tier": 1,
-      "published": "2026-11-28T13:39:24+00:00",
-      "summary": "DeepSeek App显示对话Token成本并收紧免费额度，AI推理算力付费模式引发行业讨论 虎嗅网",
+      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+      "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+      "source": "Ars Technica AI",
+      "source_tier": 2,
+      "published": "2026-12-07T17:52:54+00:00",
+      "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "国产大模型新锐/虎嗅网"
+        "Ars Technica AI"
       ],
       "source_count": 1,
-      "best_tier": 1
+      "best_tier": 2
     },
     {
-      "title": "Elon Musk Brands Rival Cloud Giants “Slowpokes” and “Hyposcalers” While Saying Google Could Join Anthropic in Renting More Compute from SpaceX",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaFkxSGhheFlIYWtXcHdadHkzaEdJZWdid2JEN3cxZDBqTnQ3bWFwQlJnSGJRTk5yczE3aVdNamcxcWJwUG00S3k1VGNFX2tkelF4V2EyOHY0cEhHaHdVbGJxazQ1cV9NTHEwZ0lyNlFvY2p6WDZVZ3U0aGF4YnVRWVpMenJ6NUdkeHlDZ2ljR2wxM1pxMDYzWEp6WDRMTVdxN1pKVXFKSENiVUlOWDZhLVRmbkl3X0Fzd2d3Y1NuVGp6b0NfalE4Ri1vQUJHUld5SDUxWHN3N0NtQ2hKMHh6TFRIeXh4U1c0YzVBeDB3ZjZ4UdIB9wFBVV95cUxQc2V2dGhHbjVUOTRqLS1za0hKTGpXREJkZVg4akNHUjhSVXg0Q2FWakZYVFRmQlBiWlJBcG4xdTJqaFR0U3l2TlgwcEJodmZyOUhpb0xrQWtBaW51ekxYcWllUHVoczl6NXd3azVUdHBJSG1seWxXY1FlekxKN29vR0pqbEFCODBZcnk1WWJEWlBpWHYyblpPdm1CMHMtUmhGNUsyLTJfN3JyTExNcmwyZVduQXp3TndxZDZjRk9wcHhmSmdXdzZWTEFtMVpaOWRvVnpZTVZrSzZvdFRKV1dMNW1ZYnFQajlGUndFWG5COWNwSm5PMUZz?oc=5",
-      "source": "Anthropic/Wccftech",
-      "source_tier": 1,
-      "published": "2026-11-28T13:23:03+00:00",
-      "summary": "Elon Musk Brands Rival Cloud Giants “Slowpokes” and “Hyposcalers” While Saying Google Could Join Anthropic in Renting More Compute from SpaceX Wccftech",
+      "title": "Anthropic CEO Dario Amodei warns US shouldn't pause AI development unless China does too",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdkNGVGt2MUVUYklWbzZ0eXFRZkNESjY0cnZMa0d6dXdrNmtPUXdlMXE1UXdXdmZJUjZyZFF2d3hCV2dRamx5UmhGWi0tVWExREt1SnlJeW8yNEVTLUZPNy0tYktxcS04UlpGNkdrSmctckdncTJTSGhVSzdtcm1aZU5vZXBIWlhjSm83WUg0bzdoalpDWFJOeVJ3X0NScjN4MFJSemx2Ynl4RHFzZXhONk5jYi1pV01UQzVyTFJET1ZqbFFwOVE?oc=5",
+      "source": "AI领袖动态A/New York Post",
+      "source_tier": 2,
+      "published": "2026-12-07T17:33:00+00:00",
+      "summary": "Anthropic CEO Dario Amodei warns US shouldn't pause AI development unless China does too New York Post",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "Anthropic/Wccftech"
+        "AI领袖动态A/New York Post"
       ],
       "source_count": 1,
-      "best_tier": 1
+      "best_tier": 2
     },
     {
-      "title": "Deutsche Telekom Trims Buyback Pace as Deutsche Bank Cuts Target and Mistral Bet Takes Shape",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNYlpmMWZSRy10QlVnQ3R6NjFHM2IxTXlMblFNeHk3dndLRkNrV0l3UEJSOTRIZW1CX253aWhhTV9PTTdWUlVhTzFwWFA3WGdmZVd5ZFFUNkg2MEV5UGxyeTVFcVpMbmtVZDZUUWVqQnJwUUdHaFkwd21ackMyWUVCdkd1OC12ZW05bWlZak9EeWpEUk43WGZQdjY4ai1uLWZrSXFxLXdMYWJZUHRFckpZWVRVOW5obUwwR1ZvVm9CZ2pBTXhMcnNta3lsY0Rha013Q21ycFE2ZEcyZXpXRlMyNzBPVmdudVNGTWRlZWlKbW1OMUw4NWxj?oc=5",
-      "source": "Mistral/ad-hoc-news.de",
-      "source_tier": 1,
-      "published": "2026-11-28T13:03:47+00:00",
-      "summary": "Deutsche Telekom Trims Buyback Pace as Deutsche Bank Cuts Target and Mistral Bet Takes Shape ad-hoc-news.de",
+      "title": "Sam Altman Says the ‘AI Singularity’ Is Near—What It Means for You",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY0xscjhFaUpuQWx5WDR1QzA1MWUySlVQN2VmNE5VTVlscXhLRzFyT0NIUnhVcmJOelliU01DeTctNmVBeEtlNmhMaFJUSWx5dXZybGYzbHZOX3UyYlpMOGo3SERka1UwcjYxT0dkTnIwMVFtc1FIRGh4MFZiX1drN01meGJYTk9IU01razhaRmJnME9uVmVPNHI1aDFiQVE?oc=5",
+      "source": "AI领袖动态A/Newsweek",
+      "source_tier": 2,
+      "published": "2026-12-07T17:32:00+00:00",
+      "summary": "Sam Altman Says the ‘AI Singularity’ Is Near—What It Means for You Newsweek",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "Mistral/ad-hoc-news.de"
+        "AI领袖动态A/Newsweek"
       ],
       "source_count": 1,
-      "best_tier": 1
+      "best_tier": 2
     },
     {
-      "title": "李开复称DeepSeek模型能力或落后美国前沿约一成，成本仅5%至10%",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBadGVDakREV21hTXQ2bUpGNEhDWDh4SXhWb2ZnOEIzeGNqSWFFOGtWeGtGRmZXa2tkbldCR0dNY0ZYZ3VkajgtczZ4VGJWczdHcENiQQ?oc=5",
-      "source": "国产大模型新锐/虎嗅网",
-      "source_tier": 1,
-      "published": "2026-11-28T13:03:31+00:00",
-      "summary": "李开复称DeepSeek模型能力或落后美国前沿约一成，成本仅5%至10% 虎嗅网",
+      "title": "Sam Altman warns humanity is nearing AI singularity: ‘The takeoff has started’",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVzE3azdUZlJSaWJlOFEwWko3LWszQ09hX2EtWjhCOHJMaDhvYWRuZ0tPeTlock1jWDhzMWE3YUJfdTlvVnd6a0RxY0tOZ1lFakJycV8xb2lLaWhOVERVd0RDZ2ZqdHpiSHltNThnc0h2MTczQ1VITjFveUlCTS12ZTNySHJGUXg1RVQxR0xnMGRtRmxBQklQNUxhVGpNTGNNMEE1S1Rn?oc=5",
+      "source": "AI领袖动态A/The American Bazaar",
+      "source_tier": 2,
+      "published": "2026-12-07T17:31:19+00:00",
+      "summary": "Sam Altman warns humanity is nearing AI singularity: ‘The takeoff has started’ The American Bazaar",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "国产大模型新锐/虎嗅网"
+        "AI领袖动态A/The American Bazaar"
       ],
       "source_count": 1,
-      "best_tier": 1
+      "best_tier": 2
     },
     {
-      "title": "Anthropic's own use of Claude is more than a third of all Claude usage, estimates Leopold Aschenbrenner's Situational Awareness",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPOWlNdFlBWlBuTkd3S0pnaWtEUWJJZERmUXczb0pvc08yay0zSnhIT0x2bm1IdnVpN0dOa2tyRGtoMEg4RjM4Q3dXQUdrMjloTXBwVFJ5R3BkY3k5Q1VnUXowdlZDbFhkQUFEdUNpcklVamRnaGNoOWVMU3hreGhRdHRydjhSbkpoSTJ5eDRsOXR5Rl81SUxnWThyQnNkQlNIWU9PdlRxdmxSMlF3ejNfT0libnI0SXpTMDdSblVzOUdVTTI0eXdNX2VPaWVVbHMxRVZhY3BpUzNNbl8zNHFMNHJMT1dTUjJnU0ZIeW5Mbm53Zw?oc=5",
-      "source": "Anthropic/Dealroom",
-      "source_tier": 1,
-      "published": "2026-11-28T11:19:52+00:00",
-      "summary": "Anthropic's own use of Claude is more than a third of all Claude usage, estimates Leopold Aschenbrenner's Situational Awareness Dealroom",
+      "title": "Sam Altman Says Data Center Capacity Is “Gonna Ease.” That’s Bad News for CoreWeave",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOempWSDByZnRhWkd0QjI2ZldnSzRkbnhkVFZoWmZfcUxFRDJfV1hoSFZYUy1odUtvQWFXclhmUUt6aVFoSXBDX00zbFh2WDl3al9MZXpGclpLbXk4Nkx6V0lna2R1SmlEZXRyMENyQjN2cFJIalR1RDRhM3lCRVdHdHo5MldNVDgtU2o0R2dCQVIxV0RIMFJyM090OWZEUjFCYUNhVHI3ck5Edk01eGI5RXR3UWNkVDEzLUZSMi1GdlJLRlpVWlc0V0NHQTRpRXlxWExlN3h6NWQ3bkxOUG1J?oc=5",
+      "source": "AI领袖动态A/TIKR.com",
+      "source_tier": 2,
+      "published": "2026-12-07T17:03:51+00:00",
+      "summary": "Sam Altman Says Data Center Capacity Is “Gonna Ease.” That’s Bad News for CoreWeave TIKR.com",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "Anthropic/Dealroom"
+        "AI领袖动态A/TIKR.com"
       ],
       "source_count": 1,
-      "best_tier": 1
+      "best_tier": 2
     },
     {
-      "title": "Anthropic denies Claude sabotages AI research, explains what is actually happening",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNU9JM0RJSVdZQkk5ZHo5TTEweS1rUklpV1g4ajBOUFdQRG43Qzk2azQ2OVV4TDJIMGRmS1l4aXBmdWRtaWoxeE9Sa1ZQQ0VvUXBHLW1VV0xvVFVRZHdRMWN4R3NFNXI5UW1nRGZ1Ty1IODVjUVZrY2ZVTEpCTFB6M3QzdEZNSWFCTzhzSnZMVGhaR21JdlNlampKWFlITjFvcXloeEY1U0lUQXBRclVsVDdYS2I0WkRLdC1sNXYtZlZzVkd5RHZyMDZKMmxiU0tlNGtnX0UydWZVZGtHaGhXeTZ30gHnAUFVX3lxTE9ZSFR3UGVYczlLZk02VGNDQ213MjRvWkVHUmYzVVB0blNnWDk2MWNublV5dUlDVGlsWFFBT2lEWFAwMWltRzNYNnQwOUhRUUpDTlIzWk90Z2dUOGNscVAtalh4V3Mxb1pYMUEyelZPcVJpTzVSbHVienRpN1NwZjNaYV9FbjEyT1BVb0ZsMlFzX29kZ3pWVHlhQjdIbnl4aEJvZ2UzM0RYa1BvV2Y1TURNTnpLNS0yc0J2T2swVjZLaEN3Ny03WW9lanBLVi1Ob3JkTi1Oam11STZtVDI2ck53MS0tMDlaQQ?oc=5",
-      "source": "Anthropic/India Today",
-      "source_tier": 1,
-      "published": "2026-11-28T09:06:10+00:00",
-      "summary": "Anthropic denies Claude sabotages AI research, explains what is actually happening India Today",
+      "title": "Why Anthropic stock is falling over 7% on Monday?",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObVFPYlVXNDhFWC1QbTlMZ3lwdHZrUEtpVVYtYWRBWUN6NEFfT2ZDOWRKRlpSWVFnT1JWdEZEM0ctYzJnZk1Ya2xSRGtxYW9keGFHUVVoSTZmNTY4N211dVZPQWdibFJfUjlkMEt1eENhWm53Z2lOSU9hdDhnbnVNTm9zUjI1VjM3SFhGZTRpa2VTNWlSMGdSTE1FeC1aNGR2VWpHY1hRVQ?oc=5",
+      "source": "AI领袖动态A/TradingView",
+      "source_tier": 2,
+      "published": "2026-12-07T16:31:53+00:00",
+      "summary": "Why Anthropic stock is falling over 7% on Monday? TradingView",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "Anthropic/India Today"
+        "AI领袖动态A/TradingView"
       ],
       "source_count": 1,
-      "best_tier": 1
+      "best_tier": 2
     },
     {
-      "title": "DeepSeek要收费了？“输入一个‘hi’，消耗的额度大概是0.000236元”",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU0RPREV2c2stenFhQ2NKMW1WUElNcDFtc0tfSjJHVDVVamNEbGdBOUhKNTVPOEVNd3dvYnVIalNjY0JZQjJVOVktNmtxaDJwclRUbXVVYmxnNWtyMnlHZ3FCZHk4LU44TldHeldKTVdCcUVvV1NyNHBaMGdRVG9kUzlBVXI4U2E0UnI5bg?oc=5",
-      "source": "国产大模型新锐/Sohu",
-      "source_tier": 1,
-      "published": "2026-11-28T08:08:36+00:00",
-      "summary": "DeepSeek要收费了？“输入一个‘hi’，消耗的额度大概是0.000236元” Sohu",
+      "title": "Sam Altman: Startups with “three founders and a fleet of AI agents” offer insight into the economy of the future",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd0M1cGsxSThjOV9RWlhYc3FoaUlBVURKOGJuN21oU2pZRWJUQjNYNjJYSTFtYzRPcGczWmREZ29WM1BMdWlLRUpaTUQyY1UtaTdPcGhOQUhRS3BaSkJIUGVmeTdNRTdZVGVYMzNsNzZMTGVUUnVtaGxFT244S3pLT3ZvM2VEckZTTEt0SlJiZHZ4ZVo1YmZDNmRqb19WcGJKUExBRmNMZ256LUZCd1VzZkhSMXl1V1ljdXl1N3IwRFNMZw?oc=5",
+      "source": "AI领袖动态A/dev.ua",
+      "source_tier": 2,
+      "published": "2026-12-07T16:24:00+00:00",
+      "summary": "Sam Altman: Startups with “three founders and a fleet of AI agents” offer insight into the economy of the future dev.ua",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "国产大模型新锐/Sohu"
+        "AI领袖动态A/dev.ua"
       ],
       "source_count": 1,
-      "best_tier": 1
+      "best_tier": 2
     },
     {
-      "title": "DeepSeek首次限制C端用户免费额度 创始人梁文锋要会走向收费？",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSnBHU1ZLSHdoMGlobjMxaF9lN1RnLUg1SDdob2ZPcVNRNGJiNDhhdnA5M0NFb2k1ekZfckRtODZZb3AxbmxLYlNWODYyZ3dwOU5pU2NRalcyaEZDbTYzVUw5RW1maGtLeGIwaVQxZjlwVy1XNVVUSEpmTHRfdHhwNkpyV0xGbnBUcWRDa0QwS1kxOWhq?oc=5",
-      "source": "国产大模型新锐/新浪网",
-      "source_tier": 1,
-      "published": "2026-11-28T07:50:08+00:00",
-      "summary": "DeepSeek首次限制C端用户免费额度 创始人梁文锋要会走向收费？ 新浪网",
+      "title": "Dario Amodei Says US Must Pace AI Development and Tighten Export Controls",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVFlYOUp4czd3SHI5cEh2Z3pCR0ZkWUlPZVJZTDNOamRwX0I3WG5kTTJ0U3kxbkxvTVVFaUJMRGNXRDA4em4zcjVkUDJzTmFrSmlzamhCYlRlZU1UdkdUaEhyS293QXhYUHVNUWJDdzhiZVI5SDFGWWNWTHJ4UlBiWkJXM1JmZ2s0MlRVOVVUaG15VU9CeXo5YUlQUms4VHNNN1M0bDhKVDZ4elRNRFpUbjVRUjJPY3JtQlBjQi1pX3R6TUVyLXhqVnUyNA?oc=5",
+      "source": "AI领袖动态A/PYMNTS.com",
+      "source_tier": 2,
+      "published": "2026-12-07T16:17:07+00:00",
+      "summary": "Dario Amodei Says US Must Pace AI Development and Tighten Export Controls PYMNTS.com",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "国产大模型新锐/新浪网"
+        "AI领袖动态A/PYMNTS.com"
       ],
       "source_count": 1,
-      "best_tier": 1
+      "best_tier": 2
     },
     {
-      "title": "Dating company CEO tells Anthropic Claude: Do not impose your ideology and morals on us, after the AI age",
-      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQN0xrQVA0aDRhRW1nbDJ4R1E1aWdGNWo2NEpKQUgtSXRlNzdCLUxhYjZqR29RR3R6ZHZ4SlB3NGNnR2VxdGJQcDR3dEZ4WWlKOTBBWXRndjJmeDdiZXFZT3FTWHBKRFluTnpVNTZLaEFWNFE3Y1NCMVhheUY5UWFQMklVT0ZDUDcxSnVtUWoxeVJvczdKQzFMNjV0bXZRSGpyZnVfVjlRWXpFeUgyYXJxVElUOHlnbDR0cGV5Tm4xa0hIamhnbVg0R0M2bnNPVHJsZmQ0U1lPNzBvTWxHWnloRjJsY0tqSFM3MHkxeGhwbThCMHl4VEQ2TU1DUjNhX2JmcWNRcXhvbW5CRU9rY0lSRTZIb296V2FrR3hJVEZEMTdJR2fSAagCQVVfeXFMTXdSS3RKYUM2SERObTFBcjVhS0hzNVB1T2dJS3ZzSkVQcnFfMFNMUmxsemxKYjVMSWhfZVJuZXZpeXcxQktoSXRpV29IYkRVaEdBS1FrMmJJbGdFZi01aXJmU1J5R21SQzE5YjNiZEZxdzZsSnB3VlJ5YkJKdXVERkJDVEFucVYzN1VWMU9vcVBhNU1tRWlHXzRXcXZXY3gwakstcUNMaEpDUkliZlE2TzlvOHJRUXZrY09MekNVR0t0OUFTUGdDVHQ3d0p4eEE1dFhoZlFtcDVKS3huVlIxVXprdDZpTzk4aG4zQy1WaGJZV3FXV0JwNmNpbFBUaGkwSS16a0EyTzZyRUR0N1NTRy1rZEktWEt3SHo3bndFZUF5TXRLXzJ1WVA?oc=5",
-      "source": "Anthropic/The Times of India",
-      "source_tier": 1,
-      "published": "2026-11-28T07:17:00+00:00",
-      "summary": "Dating company CEO tells Anthropic Claude: Do not impose your ideology and morals on us, after the AI age The Times of India",
+      "title": "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules",
+      "url": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
+      "source": "The Decoder",
+      "source_tier": 2,
+      "published": "2026-12-07T16:09:36+00:00",
+      "summary": "Anthropic CEO Dario Amodei writes that an investor made \"mafia-style\" threats in 2024 to pressure the company to oppose California's SB 1047 outright. By his account, Anthropic pursued a compromise anyway and drew fire from both opponents of regulation and AI safety advocates. The article Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules appeared first on The Decoder.",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "Anthropic/The Times of India"
+        "The Decoder"
       ],
       "source_count": 1,
-      "best_tier": 1
+      "best_tier": 2
     },
     {
-      "title": "Clear Rules Curbed Claude’s Sandbox Probing in Tests",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTjhYNUdfRk9mbU9uVGtzY3I2TG9BZG5ESEZjMWxEbkd0UDNkaU1RbzdaTHNUMFlVNjcycnhzbnBxZjk3R1phcFdrNXhzb1Q5c1R1V1Vkay1CSERUMUY5N0pzRWNWYVhpX3ltZ3NvdG5BNkV4Ym1JRFBnVHBJMkUwc2Q1Q0Y1b1FCRTJmbHlYUQ?oc=5",
-      "source": "Anthropic/The Defiant",
-      "source_tier": 1,
-      "published": "2026-11-28T07:12:16+00:00",
-      "summary": "Clear Rules Curbed Claude’s Sandbox Probing in Tests The Defiant",
+      "title": "Ars Live: How to make sure AI benefits society",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "source": "Ars Technica AI",
+      "source_tier": 2,
+      "published": "2026-12-07T16:00:39+00:00",
+      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "Anthropic/The Defiant"
+        "Ars Technica AI"
       ],
       "source_count": 1,
-      "best_tier": 1
+      "best_tier": 2
     },
     {
-      "title": "DeepSeek APP开始算账，收费前兆？",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRZzBBeDQ5VU5oS3VXbklSYm1sdzBYUmdWLTdFcFM0cUpreVRmbjJlQVF0bDBwSGF3WVJEcVE3ZmtKT21pd1JfamZrdGxzUVhTMmxzLWhRUlVEWldKR3dXMVk4V3NmcG9RSFdocExjQQ?oc=5",
-      "source": "国产大模型新锐/手机新浪网",
-      "source_tier": 1,
-      "published": "2026-11-28T06:44:16+00:00",
-      "summary": "DeepSeek APP开始算账，收费前兆？ 手机新浪网",
+      "title": "Sam Altman: 100 Most Influential People in Healthcare 2026",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRXJnYXZtYk5sekpOUFNmNkREdVd1NzcxX0ZDVktVek9UNVF5em85amY2em9Hb2VkNG9vZHl1RkZob1VGMnhlR2xMQjZfWkZUREp3SWNuTGJCTS1wVDZhbXUxQWJBcWJQTHdteTJ4ZXkyc3h0S2pOM0NLYXNBT1FDdHVETkVOMkRuS1ROTGw0eTN5S09IWm16dlBvODRWSGRMa2VOYmRWdWVBelpieXp0VVRsbHpGdEVFNjlzZGF5cDV0Zw?oc=5",
+      "source": "AI领袖动态A/Modern Healthcare News",
+      "source_tier": 2,
+      "published": "2026-12-07T15:49:38+00:00",
+      "summary": "Dario Amodei: 100 Most Influential People in Healthcare 2026 Modern Healthcare News",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "国产大模型新锐/手机新浪网"
+        "AI领袖动态A/Modern Healthcare News"
       ],
       "source_count": 1,
-      "best_tier": 1
+      "best_tier": 2
     },
     {
-      "title": "DeepSeek×昇腾950适配再提升：FlashMLA稀疏注意力算子Prefill达98.5%硬件峰值",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMajIwcE9YOUtTY0hSQjZaNlQ3NXJDNlNKdHdtTTlBVy1VLVZ3ZlJMdzNmTndDcGFHTGZSSlFyVEhLU3NZV0NnelZFTU1TWS1EUk00NUZLbkphRjE5VWtWSmM5TmF3dw?oc=5",
-      "source": "国产大模型新锐/东方财富",
-      "source_tier": 1,
-      "published": "2026-11-28T05:58:36+00:00",
-      "summary": "DeepSeek×昇腾950适配再提升：FlashMLA稀疏注意力算子Prefill达98.5%硬件峰值 东方财富",
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "source": "TechCrunch AI",
+      "source_tier": 2,
+      "published": "2026-12-07T15:47:33+00:00",
+      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "国产大模型新锐/东方财富"
+        "TechCrunch AI"
       ],
       "source_count": 1,
-      "best_tier": 1
+      "best_tier": 2
     },
     {
-      "title": "Anthropic employee pushes back on claims Claude sabotages ML research",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE10clNkcERWTHpXdGpMVlFhUmVhUEx3d0c1NzJ5eFBVcW91UDBKMnpJRjlyeXIzVlJlbWF2bGFfbnRzTlltM3ZNcnJ1clowaG1PTDBzbnplYkFiU3A4WWNKMUhyaHdySlRWMklzUjVYYnoyeWhBcHRZ?oc=5",
-      "source": "Anthropic/Crypto Briefing",
-      "source_tier": 1,
-      "published": "2026-11-28T04:40:39+00:00",
-      "summary": "Anthropic employee pushes back on claims Claude sabotages ML research Crypto Briefing",
+      "title": "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check",
+      "url": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/",
+      "source": "The Decoder",
+      "source_tier": 2,
+      "published": "2026-12-07T15:37:59+00:00",
+      "summary": "Emaar founder Mohamed Ali Alabbar has AI agents conduct job interviews and check hotel renovations for unnecessary costs, and he recommends AI-driven employee reviews with \"shocking insights.\" At the same time, he complains of a wave of hostile AI cyberattacks on his companies and threatens to sue major AI providers if they fail on security. The article Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check appeared first on The Decoder.",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "Anthropic/Crypto Briefing"
+        "The Decoder"
       ],
       "source_count": 1,
-      "best_tier": 1
+      "best_tier": 2
     },
     {
-      "title": "DeepSeek上线对话Token费用明细：免费聊天开始明码计价",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE52OHlxdm9vY1BpSVE2cWtOa2h4akpKLWZ4Y1o5dnFVbkxvcWlZcUdiWVdHNS1QXzJIVHlSU3pjRHJlVHZzVmVCclBaRUtOLVFmNGVvYQ?oc=5",
-      "source": "国产大模型新锐/虎嗅网",
-      "source_tier": 1,
-      "published": "2026-11-28T04:22:46+00:00",
-      "summary": "DeepSeek上线对话Token费用明细：免费聊天开始明码计价 虎嗅网",
+      "title": "OpenAI’s Sam Altman, an Accelerationist, Now Backs Limits on AI Improving Itself",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbUo2RUVSNkZteWJSQTZSeGJIUURVRkhnYURZSm5FaGJzWXMxRHYxMThmaXZ0UjExeEdZdUF4S3BjcGRlX21pQWc3cHMtdmN5TzFSOXptNUM5c09KaWc2X0VURldjbzd5VmRKdndlQ3ljU3Q4QldfeEI2empDa201VHNYQ3JaeEpQdHpOSHZzN0dLZ2ZPRF9vSEpKYXh6eXdBRk1n?oc=5",
+      "source": "AI领袖动态A/Yahoo Finance",
+      "source_tier": 2,
+      "published": "2026-12-07T15:28:19+00:00",
+      "summary": "OpenAI’s Sam Altman, an Accelerationist, Now Backs Limits on AI Improving Itself Yahoo Finance",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "国产大模型新锐/虎嗅网"
+        "AI领袖动态A/Yahoo Finance"
       ],
       "source_count": 1,
-      "best_tier": 1
+      "best_tier": 2
+    },
+    {
+      "title": "Anthropic Sinks 6% as CEO Dario Amodei Backs a “Truly Global, Verifiable Pause”",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZmlIYW5XTG5oSXQ2LTc4N0h1MkpVblFqTmpCS1NNb2NCQ1gxcXdmMVBFLTNLQW93SXFkRk8zNU1icW1zazlNVWlxWGxuVGp2bkE2YnpWNll0ZmZ5djU2UGY1SGt6Y0piZjY4U2RfLVJjLUxMMnJpaXkwWHVsb19Tc3Fid2h4VzRZQ2tKVWJuXzNmRE55TnpBZEdia2Rad0RzeXhZ?oc=5",
+      "source": "AI领袖动态A/TIKR.com",
+      "source_tier": 2,
+      "published": "2026-12-07T15:27:31+00:00",
+      "summary": "Anthropic Sinks 6% as CEO Dario Amodei Backs a “Truly Global, Verifiable Pause” TIKR.com",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "AI领袖动态A/TIKR.com"
+      ],
+      "source_count": 1,
+      "best_tier": 2
+    },
+    {
+      "title": "Yann LeCun, Co-Founder of AMI Labs [AI Founders Masterclass 2026 Session 5]｜Radical Talks",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lTXpDVUxjSkthZEkwaHZHZElzWEgyNmFBSVZka2FQOEJSaDlpV0xYRVU0VkQ3TVZVZnp5MVNJMHp0YjBNV1R0a1FyRDJvUUs0R3paaG12S2J6YU5YZS00?oc=5",
+      "source": "AI领袖动态B/finance.biggo.com",
+      "source_tier": 2,
+      "published": "2026-12-07T15:24:34+00:00",
+      "summary": "Yann LeCun, Co-Founder of AMI Labs [AI Founders Masterclass 2026 Session 5]｜Radical Talks finance.biggo.com",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "AI领袖动态B/finance.biggo.com"
+      ],
+      "source_count": 1,
+      "best_tier": 2
+    },
+    {
+      "title": "Anthropic shares fall after Dario Amodei backs a conditional global AI pause",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBXRkJaZ0MxRXluOUdFbUhaaEVPTHlsbGJaYTMtNnZ5SHZnaVZDVHlENlZ5Y01jV3VjVnVqSUFtOHF2b1BhUzh0dlo0VlpITzFNYXBmb3JvM3d2aFJNOFBNNE4xZGRDOUNTekpjMjBQYWpKTjYxekxrTnpvOUE?oc=5",
+      "source": "AI领袖动态A/Crypto Briefing",
+      "source_tier": 2,
+      "published": "2026-12-07T15:00:35+00:00",
+      "summary": "Anthropic shares fall after Dario Amodei backs a conditional global AI pause Crypto Briefing",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "AI领袖动态A/Crypto Briefing"
+      ],
+      "source_count": 1,
+      "best_tier": 2
+    },
+    {
+      "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+      "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+      "source": "Ars Technica AI",
+      "source_tier": 2,
+      "published": "2026-12-07T14:27:44+00:00",
+      "summary": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "Ars Technica AI"
+      ],
+      "source_count": 1,
+      "best_tier": 2
+    },
+    {
+      "title": "Dario Amodei says Anthropic’s AI draft went too far on state laws—and he hadn’t read it",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1uLV9abzhnTDl0VVVUY0gycTVtbVluR1A3TGZnNGZ2NGJ3RE0xZ3ZXM0RONC0xeVVUYlA3UVZPUjY5X2Fw?oc=5",
+      "source": "AI领袖动态A/Digg",
+      "source_tier": 2,
+      "published": "2026-12-07T14:17:51+00:00",
+      "summary": "Dario Amodei says Anthropic’s AI draft went too far on state laws—and he hadn’t read it Digg",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "AI领袖动态A/Digg"
+      ],
+      "source_count": 1,
+      "best_tier": 2
+    },
+    {
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "source": "TechCrunch AI",
+      "source_tier": 2,
+      "published": "2026-12-07T14:09:15+00:00",
+      "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "source_count": 1,
+      "best_tier": 2
+    },
+    {
+      "title": "Cohere updates its open source transcription model, launches a nano version",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "source": "TechCrunch AI",
+      "source_tier": 2,
+      "published": "2026-12-07T14:00:00+00:00",
+      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "source_count": 1,
+      "best_tier": 2
+    },
+    {
+      "title": "What does it mean to be a scientist in a world with AI?",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNGExbUpvLWRJbmFxYzhLd2RLa0trZUNjU1FoRjZkMGhJLXB1MnQyNlRFY3dqdDAzMC1lSXNkRVVoTzJTTUdSbVo3WnlGRDdnMGVyWGhaSl9ta2ZfUGs3c3dRcFV3Wlh4NjJHRVBsT1FaWDZIWGZpdEVwdkZQbDRlZjFpVjNTMFc1eF9MTjBR?oc=5",
+      "source": "AI领袖动态B/MIT News",
+      "source_tier": 2,
+      "published": "2026-12-07T14:00:00+00:00",
+      "summary": "What does it mean to be a scientist in a world with AI? MIT News",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "AI领袖动态B/MIT News"
+      ],
+      "source_count": 1,
+      "best_tier": 2
+    },
+    {
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "source": "The Verge AI",
+      "source_tier": 2,
+      "published": "2026-12-07T08:52:25-05:00",
+      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "The Verge AI"
+      ],
+      "source_count": 1,
+      "best_tier": 2
+    },
+    {
+      "title": "Anthropic CEO Dario Amodei Calls for Global AI Slowdown, Says China Must Participate",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQS2hwQ1NnTEYxMXFnOVpVSHNSNUdSX2lFMGY1LVNJb1BoTzI3R29RbHRxYlBtYk1ZemVqRGo2VkVmQTU3UFlFc3Q4akJ4bzg5ZjE3NW11X1JINjNHZnNXQWF1MGNjT3J2ZVJjbkxPeF9VeWFzRjVJMUZDaEZ6Wkk1MmhnZ2ZJYy1Lci1lYTEwQ192Z3ZRZkZvdVBMV3NvQ2lyZEs5MGR1T1BUT2lUTDdHTzVGcFppUFRtVHYxeldkOA?oc=5",
+      "source": "AI领袖动态A/citybiz",
+      "source_tier": 2,
+      "published": "2026-12-07T13:37:56+00:00",
+      "summary": "Anthropic CEO Dario Amodei Calls for Global AI Slowdown, Says China Must Participate citybiz",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "AI领袖动态A/citybiz"
+      ],
+      "source_count": 1,
+      "best_tier": 2
+    },
+    {
+      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "source": "TechCrunch AI",
+      "source_tier": 2,
+      "published": "2026-12-07T13:00:00+00:00",
+      "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "TechCrunch AI"
+      ],
+      "source_count": 1,
+      "best_tier": 2
+    },
+    {
+      "title": "Andrej Karpathy used Claude AI to create a Civilization-style map of the US",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOGZPTS0yMW5rdC1VelVLR3dhbFBraS0yZFo0eHBiTW1Fd21Cb19KNnV1NmFtb1dfUWhNNUNKNnlJb3BuYXlZSHNuNTBWS2taVVE4UnRfWWZjQkk1eTJtck9zRnBFRTJ0LTNGRV95aHcydlhqT20yZEEtaU14alprc1ZsX2dmbjdBeWtrN3h2RVhTY0g0dS1jZmNFTnZ2dlo4NTBBdw?oc=5",
+      "source": "AI领袖动态B/FlipItMoney",
+      "source_tier": 2,
+      "published": "2026-12-07T12:56:40+00:00",
+      "summary": "Andrej Karpathy used Claude AI to create a Civilization-style map of the US FlipItMoney",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "AI领袖动态B/FlipItMoney"
+      ],
+      "source_count": 1,
+      "best_tier": 2
+    },
+    {
+      "title": "G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident",
+      "url": "https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/",
+      "source": "The Decoder",
+      "source_tier": 2,
+      "published": "2026-12-07T12:04:44+00:00",
+      "summary": "G42 CEO Peng Xiao says there's no reliable way to contain a new generation of autonomous AI systems and warns that a serious incident in cybersecurity or biotechnology is only a matter of time. Meanwhile, G42 is expanding its data center infrastructure in the United Arab Emirates to help make the country a global AI hub. The article G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident appeared first on The Decoder.",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "The Decoder"
+      ],
+      "source_count": 1,
+      "best_tier": 2
+    },
+    {
+      "title": "Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out",
+      "url": "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/",
+      "source": "The Decoder",
+      "source_tier": 2,
+      "published": "2026-12-07T11:30:28+00:00",
+      "summary": "DigitalBridge CEO Marc Ganzi puts the global AI infrastructure market at $42 trillion and warns that the U.S. will be short about 20 gigawatts of electricity as early as 2027. Germany caught a stray in his critique of data center resistance, with Ganzi comparing the country to a \"runner with one leg\" over its renewable energy mandate. The article Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out appeared first on The Decoder.",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "The Decoder"
+      ],
+      "source_count": 1,
+      "best_tier": 2
+    },
+    {
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "source": "MIT Tech Review",
+      "source_tier": 2,
+      "published": "2026-12-07T11:21:08+00:00",
+      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "MIT Tech Review"
+      ],
+      "source_count": 1,
+      "best_tier": 2
+    },
+    {
+      "title": "Andrej Karpathy used Claude to turn the US into a Civilization-style map",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbWlDYWFtU2lJN0p4WFdNNjZOTHBUaTUySHBkaVdFaTA5emdNa0pWWU5kQWM0RnhncVhYTk0zbmkzSndjRUNBQ3lRXy16SWZUWTZ1UnVYbFA2RjJuajhlY0lmRWRIMGI2WVY2LWJ0NllNU1pSZ19ldEhqRGtxQndCeGQxQWNwem90Q0RrQWhwUlZPYVBUTVpHRUxlQnhMWmRRVndsM1lDMTF6UzZFUlZWc1o4eXQ2a09HQ3otdg?oc=5",
+      "source": "AI领袖动态B/Business Insider Africa",
+      "source_tier": 2,
+      "published": "2026-12-07T11:01:01+00:00",
+      "summary": "Andrej Karpathy used Claude to turn the US into a Civilization-style map Business Insider Africa",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "AI领袖动态B/Business Insider Africa"
+      ],
+      "source_count": 1,
+      "best_tier": 2
+    },
+    {
+      "title": "Andrej Karpathy asked Claude to redraw the US like the game Civilization, using real-world data.",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdTZ4bktYZ014Rjd5Ulpkd0k1WVlnRktJV3hPajdCS1BaZlhnSXpQeVVQOU5FODdFOVYxeGJ4VHdZc1FJS012T0plRk1IVnpSOUF3alJRN0pMX1ZEMVBsamxzOTZoekpaUEhuVWxMTGtjZWctNU9MMVhuaGN4LTBaZ21qWElFeTJCTUE?oc=5",
+      "source": "AI领袖动态B/Business Insider",
+      "source_tier": 2,
+      "published": "2026-12-07T11:01:00+00:00",
+      "summary": "Andrej Karpathy asked Claude to redraw the US like the game Civilization, using real-world data. Business Insider",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "AI领袖动态B/Business Insider"
+      ],
+      "source_count": 1,
+      "best_tier": 2
+    },
+    {
+      "title": "US intelligence wants new limits on AI research that could one day help crack the internet's encryption",
+      "url": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/",
+      "source": "The Decoder",
+      "source_tier": 2,
+      "published": "2026-12-07T09:37:20+00:00",
+      "summary": "The NSA is considering restrictions on AI-assisted cryptography research after Anthropic, OpenAI, and Google reported unexpectedly rapid progress on mathematical methods that could break encryption. According to a joint statement from OpenAI and Anthropic, there is no immediate threat, and the weaknesses discovered do not affect quantum-resistant standards. Still, the US government asked the labs to pause their work. The article US intelligence wants new limits on AI research that could one day help crack the internet's encryption appeared first on The Decoder.",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "The Decoder"
+      ],
+      "source_count": 1,
+      "best_tier": 2
     },
     {
       "title": "Sam Altman says US government will set rules for AI-driven cryptography research, cites national security...",
@@ -8707,21 +9465,6 @@
       "best_tier": 2
     },
     {
-      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "source": "The Verge AI",
-      "source_tier": 2,
-      "published": "2026-12-05T09:09:12-05:00",
-      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "The Verge AI"
-      ],
-      "source_count": 1,
-      "best_tier": 2
-    },
-    {
       "title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
       "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/",
       "source": "The Decoder",
@@ -8732,21 +9475,6 @@
       "hn_comments": 0,
       "sources": [
         "The Decoder"
-      ],
-      "source_count": 1,
-      "best_tier": 2
-    },
-    {
-      "title": "Yann LeCun, Co-Founder of AMI Labs [AI Founders Masterclass 2026 Session 5]｜Radical Talks",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lTXpDVUxjSkthZEkwaHZHZElzWEgyNmFBSVZka2FQOEJSaDlpV0xYRVU0VkQ3TVZVZnp5MVNJMHp0YjBNV1R0a1FyRDJvUUs0R3paaG12S2J6YU5YZS00?oc=5",
-      "source": "AI领袖动态B/finance.biggo.com",
-      "source_tier": 2,
-      "published": "2026-12-05T13:33:08+00:00",
-      "summary": "Yann LeCun, Co-Founder of AMI Labs [AI Founders Masterclass 2026 Session 5]｜Radical Talks finance.biggo.com",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "AI领袖动态B/finance.biggo.com"
       ],
       "source_count": 1,
       "best_tier": 2
@@ -8908,21 +9636,6 @@
       "source_tier": 2,
       "published": "2026-12-04T20:37:49+00:00",
       "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "Ars Technica AI"
-      ],
-      "source_count": 1,
-      "best_tier": 2
-    },
-    {
-      "title": "Ars Live: How to make sure AI benefits society",
-      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "source": "Ars Technica AI",
-      "source_tier": 2,
-      "published": "2026-12-04T19:48:39+00:00",
-      "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
@@ -12307,334 +13020,379 @@
       "best_tier": 2
     },
     {
-      "title": "Elon Musk is not happy with father of AI Yann LeCun; says: I hate to say this, but Yann is …",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPXzFPdXZHYkFxRkgxSTBFSDJMUkhyNFdUQVJMM3FmRExYSXpmRndLY3ZCNkdOcnhnTVQ2ckI4OGtFLW5YRXEtbGJibldoZWluYzk5NDZXV0w2aFRnUUYyVlRpZGR2Ym80X2ZzQWFzUXppZGxieV9abkdGVnltNkhCWnZxS2xYLVVNYXZwSUJkUVdiYmtNZnk5TENGZnhCUkN6Skk2dF9qbjZ6TllacmduOHhUQlFZVjJQWlA3bE5tQW5DSmtiM1BXeDBEcEE1UC1SMzNtNHJUQWVFeFhPYU5MckRKMDBrOUo4dXBfRlFraGR3SVRtX3ZtV2lIcDRVanlR0gGGAkFVX3lxTE1HTUk3X3lpRzlYalpQay1ES0lHX1VJYzNOMGRreGdoY3UzbWZKTlhFUFg3X1ZVZmJybHhBc0I3S1dja1RzMWZVem5iRUo0TTNyNTRrRDdXY202UTg4dHFsQlhCSEo0MVhseG5tZi1mNGdQRnhuQV9RTGE1OGgzbmVoWDdLWWpfZmx0Y2Z1cnJiT2pUcW1ReGNCdnE1empUQVlRaW41bWc3R0JEUU5KOFFweDdEdGp5bDAxMXdSUGU1NUw4Z1BxbExDdXNjNkNrLTh1UlF5M1ZyVjY1bm93ak92dnJYa1FtMWJReUtoci1kWThyc0xCWml3dHF1WVZnNG41MjlWM2c?oc=5",
-      "source": "AI领袖动态B/The Times of India",
-      "source_tier": 2,
-      "published": "2026-11-29T07:09:00+00:00",
-      "summary": "Elon Musk is not happy with father of AI Yann LeCun; says: I hate to say this, but Yann is … The Times of India",
+      "title": "中芯国际联创谢志峰：存储芯片就是超级周期，没有泡沫！2032 年中美芯片产业并驾齐驱",
+      "url": "https://www.ithome.com/1/038/626.htm",
+      "source": "IT之家",
+      "source_tier": 3,
+      "published": "2026-12-08T07:26:32+00:00",
+      "summary": "IT之家 12 月 8 日消息，据中国基金报报道，记者专访了在半导体行业从业 40 年的上海安纳芯集成电路有限公司创始人兼董事长谢志峰。▲ 图源：上海科学与技术协会委员谢志峰微博截图报道提到，在谈及存储芯片是“超级周期”还是“超级泡沫”时，谢志峰直言，这就是超级周期，没有泡沫。需求方面，保守估计 5 年以后算力需求上涨 5—10 倍，但供给方面 5 年产能只能勉强翻倍。缺口怎么弥补？补不上，物理空间不可能。他表示，在全球集成电路 68 年的历史中，行业销售额的平均年增长率为 10% 左右。但去年到今年增长达 100%，其中 70%—80% 的增长来自产品涨价，20%—30% 来自销售量的增加。这在历史上从未有过。从摩尔定律来看，芯片产品应该是越做越便宜，大概每两年成本减半。在这种情况下，实际上利润应该是翻了 4 倍。造成这种现象的根本原因是 AI 超级周期来了。而从基本的供求关系来看，这不是泡沫，而是真实的需求。关于芯片关键核心技术攻关方面，谢志峰认为中国在集成电路的关键核心技术领域必须要突破，一定会突破，这没有退路。就是完全自己干，不需要依赖外国，决定性的自主安全可控。而且是全链条推动 —— 不只是一个光刻机，而是全链条、缺一不可。谢志峰估计，在 2032 年左右，中国半导体产业可以和美国并驾齐驱，还有 6 年时间。IT之家注：谢志峰此前是中芯国际联合创始人、副总裁，芯盟科技联合",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "AI领袖动态B/The Times of India"
+        "IT之家"
       ],
       "source_count": 1,
-      "best_tier": 2
+      "best_tier": 3
     },
     {
-      "title": "Elon Musk And Demis Hassabis Discuss A ‘Hall Monitor’ AI To Keep An Eye On AI Swarms",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOTZyaWhTSWplY2kyWms5di1leTJ3NUVMYTJ5QWJSY1B2ajd1MHFRUFE3a3RkN0NpbC1UMkhCYldZUzgzbW9CbnpGR3MydzFKWHFXblgzb3Y1QzF4TzZaaDc3ZU84SkZ6X2h1MHRhSUJ4Q1ZiUGQ2ZUNEWTBmQVpuSEl6N3hJWEZiZmUtUkcwbDRYVkFUbU1BMklHUzByZjZEVFV2bFJKVmpDUVhCWnFaSE1HYW9KZlJaQzZQVA?oc=5",
-      "source": "AI领袖动态B/OfficeChai",
-      "source_tier": 2,
-      "published": "2026-11-29T06:21:56+00:00",
-      "summary": "Elon Musk And Demis Hassabis Discuss A ‘Hall Monitor’ AI To Keep An Eye On AI Swarms OfficeChai",
+      "title": "联想来酷 FlowClip 耳夹式蓝牙耳机发售：12mm 双磁钛动圈、支持 AI 同传翻译，499 元",
+      "url": "https://www.ithome.com/1/038/617.htm",
+      "source": "IT之家",
+      "source_tier": 3,
+      "published": "2026-12-08T07:23:37+00:00",
+      "summary": "IT之家 12 月 8 日消息，联想来酷旗下 FlowClip 耳夹式蓝牙耳机现已在京东发售，新品采用 12mm 双磁钛动圈，支持 AI 同传翻译，提供曜石黑 / 星沐金两种配色，售价 499 元。京东联想来酷 FlowClip 耳夹式蓝牙耳机 499 元直达链接据介绍，这款耳机搭载恒玄旗舰芯片，配备 12mm 双磁钛动圈，号称“三频均衡”，支持双麦克风 +VPU 骨传导拾音降噪。同时，该耳机采用 0.5mm 钛丝 C 桥，单耳重量仅 5.5g，支持亚秒级 AI 同声传译，支持 100+ 语言边说边译。采用蓝牙 6.0 连接，续航可达 45 小时。IT之家附该产品详细参数如下：",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "AI领袖动态B/OfficeChai"
+        "IT之家"
       ],
       "source_count": 1,
-      "best_tier": 2
+      "best_tier": 3
     },
     {
-      "title": "Who Is Andrej Karpathy? Parents, Wife, Career and Books",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1aElRcE1ncHlUNnBnanVGNzVlREZkQWFhc0E1ZDctS3dxc1JuSDkxWmVWMDVLanpVdDZtMWhVcEpJb2JuS3c0OVVhcXFvREhOZGV6QnpVcVJxZmVs?oc=5",
-      "source": "AI领袖动态B/PopTV Culture",
-      "source_tier": 2,
-      "published": "2026-11-29T04:48:35+00:00",
-      "summary": "Who Is Andrej Karpathy? Parents, Wife, Career and Books PopTV Culture",
+      "title": "玩家尝试将 PS5 破解机《GTA 6》存档转移至 PC 平台，声称在桌面环境运行第三方移植版游戏更为流畅",
+      "url": "https://www.ithome.com/1/038/611.htm",
+      "source": "IT之家",
+      "source_tier": 3,
+      "published": "2026-12-08T07:19:40+00:00",
+      "summary": "IT之家 12 月 8 日消息，综合外媒 Notebook Check 报道，随着非官方《GTA 6》PC 移植项目不断完善，一些主机玩家也开始尝试转向 PC 平台。一名 Reddit 用户 PerceptionCharming 便发文，称自己将 PS5 版《GTA6》存档转移到了 Windows 平台运行的 PC 移植版本，并声称“在 PC 平台运行游戏效果更为流畅”。IT之家注意到，这名玩家使用的是近期受到关注的 CNF 非官方移植版本，测试设备搭载英特尔 Core i7-13700K 处理器和英伟达 GeForce RTX 5080 显卡。从其分享的游戏截图来看，游戏帧率大部分时间维持在约 30 FPS。该玩家承认游戏过程中仍然存在卡顿，但认为 PC 平台能够使用 DLSS 超分辨率技术和帧生成等功能，可以在一定程度上弥补性能波动带来的影响。不过，移植项目取得进展并不意味着 PC 版本已经足够成熟。仍有不少 Reddit 用户认为，目前展示的画面效果和运行流畅度还不如 PS5 版本。虽然平均帧率表现尚可，但游戏过程中突然出现的帧率下降依然比较明显。更值得注意的是，尽管 CNF 在 PortWatch GTA VI 项目排行榜上名列前茅，仍有部分玩家报告称游戏存在崩溃问题。因此，在《GTA 6》非官方 PC 移植版本的稳定性得到进一步改善之前，对于已经越狱的 PS5 用户来说，",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "AI领袖动态B/PopTV Culture"
+        "IT之家"
       ],
       "source_count": 1,
-      "best_tier": 2
+      "best_tier": 3
     },
     {
-      "title": "Why does Karpathy's Claude-built US map matter? What a 7-hour unattended AI coding run shows",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNWNWZThyRURTTHd5MHdRQVZnVlVfczF0TG42dGY4SG81dTNVRS1oQXhabTBoaXJDVlFnaXhKaHQ0VU1JM3VURll5NkF3S0RUUS1YcktKRm10NVlkTmg4MFdpa2NjMms1NklHeHQxNHdycTNDM3BXcXh3QUdXSjdlMjQ3QVMzeW1MUnhGelFqQWlkVzBQQzQtT3p2eHFkNFJsZm5YY21DOEpyNDBVUWZXZzBB?oc=5",
-      "source": "AI领袖动态B/Nacionale",
-      "source_tier": 2,
-      "published": "2026-11-29T04:35:00+00:00",
-      "summary": "Why does Karpathy's Claude-built US map matter? What a 7-hour unattended AI coding run shows Nacionale",
+      "title": "OpenAI 首款 AI 硬件曝光：甜甜圈造型，围绕 ChatGPT Dots 打造",
+      "url": "https://www.ithome.com/1/038/609.htm",
+      "source": "IT之家",
+      "source_tier": 3,
+      "published": "2026-12-08T07:18:52+00:00",
+      "summary": "IT之家 12 月 8 日消息，彭博社记者马克 · 古尔曼前天透露，OpenAI 明年将推出其首款 AI 硬件产品，这是一款围绕 ChatGPT Dots 打造的产品，设计理念与 Meta 的 Muse Charm 类似。据介绍，这款产品可能类似智能音箱，带有动画效果，甚至拥有可活动部件。古尔曼表示，该设备的造型像是甜甜圈，大小如同冰球一般。IT之家注意到，这款设备将围绕 ChatGPT Dots 作为交互核心。作为参考，Dots 本质上是为 ChatGPT 的 Computer Use 提供了一层人格化包装。获得用户授权后，它可以访问用户的电子邮件和日历，了解用户生活中的各种细节。如果用户允许 ChatGPT Wallet 管理自己的资金，Dots 甚至还能代替用户购物。",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "AI领袖动态B/Nacionale"
+        "IT之家"
       ],
       "source_count": 1,
-      "best_tier": 2
+      "best_tier": 3
     },
     {
-      "title": "What is vibe coding? The term Andrej Karpathy coined for letting AI write the code",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb1hGeEtYZWN4b3lRWU91S3pUWWlFeFFzaEdwTE0xWU5DNlR3UHNsdDZxRnIybk02VVdUQmZWZHNxY3hUaFBYSVVwN0hFOFpCcFVnOHpJV1czZS1RN3Z1UlVhMUhGd2k1OGNuaTZzWmZycENKYk9FdUFXVkNaT25CMnBOQUdveVZHVGRZOGZjUFpuTUtqR0JKbzl3ZWRtZ0xlNjdVRGtpaDJLQkl0TzIxeC1PZmdycUU?oc=5",
-      "source": "AI领袖动态B/Nacionale",
-      "source_tier": 2,
-      "published": "2026-11-29T04:34:00+00:00",
-      "summary": "What is vibe coding? The term Andrej Karpathy coined for letting AI write the code Nacionale",
+      "title": "消息称台积电、三星暂停部分中国客户的先进制程车规芯片项目",
+      "url": "https://www.ithome.com/1/038/595.htm",
+      "source": "IT之家",
+      "source_tier": 3,
+      "published": "2026-12-08T07:12:42+00:00",
+      "summary": "IT之家 12 月 8 日消息，据《晚点 LatePost》今日报道，多位汽车供应链人士透露，台积电、三星近期暂停了部分中国客户的先进制程车规芯片项目。受影响的既有在研的新芯片，也有已经进入流片、封装或测试阶段的产品。报道称，汽车自动驾驶芯片大多没有触及美国政府的管制红线。此前中国公司设计的智驾芯片、座舱芯片，哪怕用了 4 纳米、5 纳米先进制造工艺，满足一定条件也能经晶圆厂或封测厂核验交货。但随着美国商务部工业与安全局（BIS）11 月 19 日收紧芯片出口管制，中国客户必须申请，等合规确认后才能拿到芯片。报道还提到，美国 2022 年 10 月开始管制高性能芯片出口。中国公司仍能在台积电、三星生产智驾芯片，因为这些产品的算力和带宽低于管制门槛。2025 年 1 月，BIS 把制造工艺也列入判断标准。采用 16/14 纳米或更先进工艺的适用逻辑芯片，先按受管制产品处理。台积电的 16 纳米和三星的 14 纳米对应同一代工艺。汽车行业通常备有 4-6 个月的芯片库存。一位熟悉智驾系统开发的本土供应商人士说，按以往项目的经验，给一款车换芯片平台平均要 7-8 个月。已有头部供应商收到多家车企的问询，请他们评估能否换用高通、英伟达，或其他已获批的国产芯片。延伸阅读美国商务部工业与安全局（BIS）于 2026 年 11 月 19 日发布临时最终规则并即时生效，该规则正式撤销了拜登政府时期",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "AI领袖动态B/Nacionale"
+        "IT之家"
       ],
       "source_count": 1,
-      "best_tier": 2
+      "best_tier": 3
     },
     {
-      "title": "Andrej Karpathy’s usaciv: What Is the Claude-Built U.S. Map?",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBDRWk5blF4ZVQxWF8xcVd2VFJLZTB4MFhlS1BKb1dXM2dqeXNOeVdfbFdIQTZWazRGMTJmQloydFFoWS1FSzNib2h4X3hnMGFxTmt2dkhHd29fdmd4d2xoNllB?oc=5",
-      "source": "AI领袖动态B/PopTV Culture",
-      "source_tier": 2,
-      "published": "2026-11-29T04:31:37+00:00",
-      "summary": "Andrej Karpathy’s usaciv: What Is the Claude-Built U.S. Map? PopTV Culture",
+      "title": "人力资源社会保障部等 16 部门：扩大智能编程等领域用工需求",
+      "url": "https://www.ithome.com/1/038/591.htm",
+      "source": "IT之家",
+      "source_tier": 3,
+      "published": "2026-12-08T07:10:42+00:00",
+      "summary": "IT之家 12 月 8 日消息，人力资源社会保障部等 16 部门日前印发《关于开展服务业发展促就业行动的通知》。IT之家获悉，其中指出，扩大软件和信息服务行业就业容量。深入实施“人工智能 + 软件”专项行动，扩大智能编程、基础软件和工业软件研发、大数据分析、网络安全防护等领域用工需求，以智能体软件、智能服务等新业态发展拓展就业新空间。支持民营企业参与智能软件服务等，建设一批数据领域概念验证、检验检测等平台，鼓励经营主体开发数据标注、大模型应用、数智化转型服务、算力管理等岗位。",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "AI领袖动态B/PopTV Culture"
+        "IT之家"
       ],
       "source_count": 1,
-      "best_tier": 2
+      "best_tier": 3
     },
     {
-      "title": "Anthropic CEO Dario Amodei faces criticism over AI safety stance",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTUV3Nmc4YzRzb1l2ZWVJTkdGLXItYVRTeDZ0ejl0S0ZLRm50NEtXRDBuX3VmVS1KaUEwa2NMWi10QTNvdUs4d3dWSExnQVhGaDEtb0VPTUphWTlJYl9jeHBtckZKMzVnQVFSNzFpbTVCS3VfMG83Qm51QzVPZW44bXZyRE1YYTNOLVJpS1hGVjBYaWdLM3RsNERVZVExamdScWp4QWJtclZIWTVI?oc=5",
-      "source": "AI领袖动态A/TechGig",
-      "source_tier": 2,
-      "published": "2026-11-29T04:10:30+00:00",
-      "summary": "Anthropic CEO Dario Amodei faces criticism over AI safety stance TechGig",
+      "title": "人工智能企业 Suno：音乐盈利模式应以奖励人类的艺术才华和创造力为核心",
+      "url": "https://www.ithome.com/1/038/579.htm",
+      "source": "IT之家",
+      "source_tier": 3,
+      "published": "2026-12-08T07:05:57+00:00",
+      "summary": "IT之家 12 月 8 日消息，人工智能音乐生成企业 Suno 在其当地时间昨日发布的一篇博客中就 YouTube 等流媒体平台近期取消完全由 AI 生产的音乐曲目的收益化资格进行回应，并就如何展示 AI 辅助创作中的人类价值发表了看法。Suno 对 YouTube 做法的初衷表示赞同。其认为音乐盈利模式应该以奖励人类的艺术才华和创造力为核心；音乐的盈利能力应该取决于人类的努力和意图，而不是与使用的工具直接绑定。Suno 认为一定程度的 AI 标注有利于人类艺术的发展；披露系统需要在透明度和艺术家隐私权之间寻求平衡，并根据行业发展适时调整；整个音乐生态系统应由所有参与者共同塑造。Suno 计划在数周内为平台上的创作者提供 AI 音乐“内页说明”机制，方便创作者展示真人付出；允许更多体现人类创造力的歌曲使用“人类创作”标签；扩大生态系统合作，",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "AI领袖动态A/TechGig"
+        "IT之家"
       ],
       "source_count": 1,
-      "best_tier": 2
+      "best_tier": 3
     },
     {
-      "title": "What does Andrej Karpathy do at Anthropic? He leads a team using Claude to speed up AI training",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU3dSMGNpcHhyR1ZQUGZoU2IzSVlHVUlPdHh5Zm45MDI0QXNFRzhPRldfejhqOEE3N01fa2o4c3p1SEx4eGVNejktTkRoWnFVUFFmOFZ6bVpaX3p2RjA2OG11MkpRQUY1Qlp4UXdaV2dUcldwaHBCaW1KaWRlX1JYTVJ6Z0w4RVNJQmFVVUVJR0RHNHFMR0JYdFVwbFBUUG9MTXhJdExhRy1IOGg1ZUc2Z08wVEpURXc?oc=5",
-      "source": "AI领袖动态B/Nacionale",
-      "source_tier": 2,
-      "published": "2026-11-29T03:59:00+00:00",
-      "summary": "What does Andrej Karpathy do at Anthropic? He leads a team using Claude to speed up AI training Nacionale",
+      "title": "Kimi Code 桌面版官宣内置浏览器：用户能看到智能体在做什么，并随时接管",
+      "url": "https://www.ithome.com/1/038/563.htm",
+      "source": "IT之家",
+      "source_tier": 3,
+      "published": "2026-12-08T06:57:37+00:00",
+      "summary": "IT之家 12 月 8 日消息，Kimi 智能助手官微今天（8 日）下午宣布，Kimi Code 桌面版推出「内置浏览器」功能，把任务中的网页放进了会话栏右侧。Agent 查资料、点链接、下载文件时，你能看到它在做什么，并随时接管。看到哪里不对，直接在页面上圈出来、写一句，Agent 就能接着改。IT之家从官方介绍获悉，用户可以更加方便、自然地在 Kimi Code 中进行交互，就像一个 Agent 专属的网页操作台。据悉，用户可以像看直播一样观看 Agent 的工作过程。在右侧窗口，大段文字思考轨迹会以可视化交互的方式呈现。在对话里告诉 Kimi：“打开项目首页，点一下「联系我们」，确认能否跳转到联系页”，它会按照规划进行一步步操作，用户既可以在面板右侧查看，也可以直接点「我来接管」上手试用。主动点击地址栏右侧的「标注网页」，还可进入标注模式。把鼠标移到要修改的元素上，高亮后点击即可选中。如需同时标注多个元素，直接拖框选中对应区域。在弹出的面板里写下修改意见，再点「加入输入框」，标注和评论会一起进入对话输入框。点选单个元素时，还可以选择附上截图，帮助模型更精准地理解。如果想要进行更细致的操控和修改，也可以展开元素详情，进行查看与编辑，快速拷贝或输入 CSS 类名。Kimi 表示，Kimi Code 的内置浏览器为 Agent 提供了查看和操作网页的专属空间。用户可以把网页任务交给",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "AI领袖动态B/Nacionale"
+        "IT之家"
       ],
       "source_count": 1,
-      "best_tier": 2
+      "best_tier": 3
     },
     {
-      "title": "Jensen Huang Puts Dario Amodei in a Tough Spot",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQc3pXMGtHNVV5WVFvZHFSNWx0QWVBYmlCRjdMZF9NRktsbmNKQW52cC1ieDhIaHJIMHFfbVY2VTIycW9Jc0NYa1pHLXFaRlZ5NUp3YXRJMjllRi1WZlp5OWJTaU9EYnVoX0Z0NDhqcHk0WTZ0OXZuOVNhQV9ZV011aEFENUxUeVBVMkczNXNEODF6SWdERXZIMnZmNFlyZW1RdVJJS1FQcjduMzJNYmtqTUc2d2E3cVc5MkpqWmJBc1pDZw?oc=5",
-      "source": "AI领袖动态A/Bloomberg.com",
-      "source_tier": 2,
-      "published": "2026-11-29T02:48:56+00:00",
-      "summary": "Jensen Huang Puts Dario Amodei in a Tough Spot Bloomberg.com",
+      "title": "一汽-大众纯电轿车 ID. AURA L5 将于 12 月 17 日上市：全系 CLTC 纯电续航 580KM、激光雷达上车",
+      "url": "https://www.ithome.com/1/038/559.htm",
+      "source": "IT之家",
+      "source_tier": 3,
+      "published": "2026-12-08T06:53:38+00:00",
+      "summary": "IT之家 12 月 8 日消息，一汽-大众宣布旗下全新纯电轿车 ID. AURA L5 将于 12 月 17 日正式上市，新车是 ID. AURA 序列首款纯电家轿，全系 CLTC 纯电续航 580KM。目前该车已开启盲订，支付 99 元意向金可抵 2,000 元购车款。新车定位“智能大掀背、超级家轿”，与 ID. AURA T6 共同组成一汽-大众“新能源双子星”。共提供花雾紫、云雀灰、浅湾青、潮汐银、沐光金、初雪白六款外饰颜色。其中，入门的 580 Plus 配备 17 英寸轮毂、电动尾门、主驾 6 向电动调节座椅、50W 风冷无线充电、10.25 英寸液晶仪表与 15.6 英寸 2.5K 中控屏，支持 L2 级辅助驾驶与 APA 自动泊车。580 Pro 中配车型进一步升级三层镀银 Low-E 隔热全景天幕、18 英寸星驰轮毂、前后贯穿灯带与 VW 发光徽标、257 色云境氛围灯，前排座椅支持加热通风，方向盘带加热功能。顶配 580 Max 车型为激光雷达版本，搭载 192 线激光雷达与地平线征程 6H 芯片，辅助驾驶算力达 420TOPS，采用酷睿程 HS8 端到端大模型方案，支持高速与城市领航辅助、循迹倒车、RPA 遥控泊车及 AVP 记忆泊车，配备 23 项主动安全功能，满足对高阶辅助驾驶有需求的用户。规格方面，IT之家获悉新车长宽高分别为 4883×1881×1506",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "AI领袖动态A/Bloomberg.com"
+        "IT之家"
       ],
       "source_count": 1,
-      "best_tier": 2
+      "best_tier": 3
     },
     {
-      "title": "What did Andrej Karpathy build with Claude? A Civilization-style map of the US from 31 government datasets",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONENUaVlTZ0ZHbDNWQXpOejZWcXVLVWI2TE1JdFUyY3pjNGRUd2xaTHQ1bUhzbVRTWGxkeFRmVW05OWZVLVFaOG5aajM1RjZodVoyTzM1aWlWaHBvRjczeHBsT2o0RlFpWEE2THE0Q1FZMHBlUWJvNk9hTnBMX2M2ZWxleHU2TzNrRXNsUjZFaXhTeVhSSTc0UVBJT29XV3JiZEtMWVRYZTg4U0Ja?oc=5",
-      "source": "AI领袖动态B/Nacionale",
-      "source_tier": 2,
-      "published": "2026-11-29T01:30:00+00:00",
-      "summary": "What did Andrej Karpathy build with Claude? A Civilization-style map of the US from 31 government datasets Nacionale",
+      "title": "Commodore 复古翻盖智能手机 Callback 8020 发货：屏蔽浏览器与社交媒体，399 美元起",
+      "url": "https://www.ithome.com/1/038/547.htm",
+      "source": "IT之家",
+      "source_tier": 3,
+      "published": "2026-12-08T06:43:29+00:00",
+      "summary": "IT之家 12 月 8 日消息，Commodore 现已启动 Callback 8020 智能手机的发货。这一机型采用复古的内外双屏翻盖设计，运行 Linux 发行版 Sailfish OS，屏蔽浏览器与社交媒体，定价 399 美元（IT之家注：现汇率约合 2,665 元人民币）起。IT之家了解到，Callback 8020 基于联发科技曦力 (Helio) G81 芯片，支持 LTE 网络，拥有 3.25\" 480×640 IPS 内屏、1.77\" 数显外屏，配备 4GB + 64GB 存储器组合，搭载索尼 48MP 摄像头，随附包含音乐资源的 32GB microSD 存储卡。Callback 8020 兼容 99% Android 应用程序，屏蔽的社交媒体包括 Facebook、Instagram、Snapchat、Threads、TikTok、X、YouTube、Reddit、Kick、Twitch、Discord、Roblox、Tumblr。",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "AI领袖动态B/Nacionale"
+        "IT之家"
       ],
       "source_count": 1,
-      "best_tier": 2
+      "best_tier": 3
     },
     {
-      "title": "Elon Musk and Google DeepMind's Demis Hassabis float ‘hall monitor-type’ AI to monitor AI swarms | World News",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQR2tVMk4xTTdqanZ2SHVLVUZWTGxZZmFSZDJxWGx4bk5zMjRQVnBrOHEweWZYd3VudzFmQlluM1J5dnp4Xzh1QV85ZU1oemFvWEtWM1N0bmZBek5aTmhveXJmbGpiZGl6ZDNiQi1ZVG1iSFY5MUZQLXJqS3J5Wm90ODNNdVJWRE4xQWZMYUNCbk8wT05yTXJ2OTBsV0hWbk5JTVZVNFZBaFh0T2pyNHphQk15Ni1WT29RNXUtRmZBQWtETUR0SGQta21vVTNGUmNITUFOOURtb2ZYbHpPNGhZVkNuaXRkWXRlcHdGUtIB8gFBVV95cUxQT2RwakxwVFEzUWpwdVdrWlVoYXNvMC1jLTNyRUJHSXFPMDZjLUllT3ZVaDRta0FGdTlFQVNCdnNrX0JfX1p3aWsydEM4cVBfTzlyWnZGQjAzVmh1WHNGVi1TdUtpQ05walBiNWl2NW9VcmhlWUJkNlVhRUZ6cE9uU3JuOUhPYlRva3BwWXp3YkV3RG9sUlYzZWl3dnRyOFVhbGpyaklSWmJVd2dPWnZGN1doTWRyMmw5NkZ5Q2J4c2wzSVlVdW45dE9seHN1M2xtX2xmU04wekRxeC1zUWNnNXprUVpiTWJuUVlhNVJBOGh6QQ?oc=5",
-      "source": "AI领袖动态B/Hindustan Times",
-      "source_tier": 2,
-      "published": "2026-11-28T23:58:43+00:00",
-      "summary": "Elon Musk and Google DeepMind's Demis Hassabis float ‘hall monitor-type’ AI to monitor AI swarms | World News Hindustan Times",
+      "title": "消息称蚂蚁整合灵光阿宝，加码个人智能体",
+      "url": "https://www.ithome.com/1/038/545.htm",
+      "source": "IT之家",
+      "source_tier": 3,
+      "published": "2026-12-08T06:42:31+00:00",
+      "summary": "IT之家 12 月 8 日消息，据《科创板日报》今天报道，蚂蚁集团进一步聚焦 Personal Agent（个人智能体）领域的产品探索，近日已整合灵光、阿宝产研团队，成立新的灵光团队，以更集中地投入个人智能体产品创新。新团队由灵光负责人蔡伟负责。据报道，作为蚂蚁面向个人智能体赛道的核心产品，灵光已展现出较强的市场认可。其 2.0 版本定位于“能管事的个人 AI 助理”，上线两周事务托管量超过 300 万项、任务执行量超过 1100 万次，用户规模突破 2000 万。据IT之家此前报道，灵光用户已突破 2000 万，自今年 10 月 27 日灵光 2.0 上线以来，一周内已帮助用户管理超 116 万项事务，执行超 360 万次任务。",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "AI领袖动态B/Hindustan Times"
+        "IT之家"
       ],
       "source_count": 1,
-      "best_tier": 2
+      "best_tier": 3
     },
     {
-      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-      "source": "The Verge AI",
-      "source_tier": 2,
-      "published": "2026-11-28T13:54:58-05:00",
-      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
+      "title": "英伟达股价承压：20 年来首次推迟提交季报，周一美股收盘报跌 5.72%",
+      "url": "https://www.ithome.com/1/038/543.htm",
+      "source": "IT之家",
+      "source_tier": 3,
+      "published": "2026-12-08T06:39:05+00:00",
+      "summary": "IT之家 12 月 8 日消息，英伟达股价再度承压，在美国东部时间 12 月 7 日 16 点（北京时间 12 月 8 日凌晨 5 点）美股收盘时，英伟达股价再度下降 5.72%，盘中一度下跌超 7%，当前市值为 3.15 万亿美元（IT之家注：现汇率约合 21.04 万亿元人民币）。科技媒体 Neowin 指出，本次股价下挫，很大程度上受英伟达延迟发布 2027 财年第三财季（2026 年 7 月 27 日到 2026 年 10 月 25 日）财报（10‑Q）影响。IT之家曾于 12 月 5 日报道，因内部财务控制存在“重大缺陷”，无法按时提交第三财季 10-Q 季度报告。按照美国证券交易委员会规定，大型公司通常须在财季结束后 40 天内提交该文件。英伟达原定截止日为 12 月 4 日。由于未能在法定期限内披露，英伟达提交了 12b-25 表格，自动获得 5 个自然日延期，新截止日期为 12 月 9 日。推迟提交季度报告对英伟达而言十分罕见。该公司上一次出现类似情况是在 2006 年 9 月，当时其审计委员会正在调查历史股票期权授予日期问题，是 20 年来首次推迟提交季报。",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "The Verge AI"
+        "IT之家"
       ],
       "source_count": 1,
-      "best_tier": 2
+      "best_tier": 3
     },
     {
-      "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
-      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
-      "source": "The Decoder",
-      "source_tier": 2,
-      "published": "2026-11-28T18:46:09+00:00",
-      "summary": "The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor built on GPT-5.4 missed only 0.2 to 0.5 percent of harmful actions under standard attacks but nearly 23 percent when researchers used optimized methods. Simulated tests alone don't prove that monitors will hold up in live deployments, the study concludes. The article New study casts doubt on how AI companies test the safety systems meant to keep their agents in check appeared first on The Decoder.",
+      "title": "美国最大外卖平台 DoorDash 遭网络攻击，超 2.7 亿名用户姓名、地址泄露",
+      "url": "https://www.ithome.com/1/038/540.htm",
+      "source": "IT之家",
+      "source_tier": 3,
+      "published": "2026-12-08T06:30:07+00:00",
+      "summary": "IT之家 12 月 8 日消息，当地时间 7 日，据外媒 TechCrunch 报道，数据泄露查询服务 Have I Been Pwned 披露，美国最大外卖平台 DoorDash 遭遇网络攻击和数据窃取，受影响客户超过 2.73 亿名。该服务获得了 11 月数据泄露事件中被盗数据的副本。泄露信息包括客户姓名、电子邮件地址、电话号码，以及客户的配送地点和地址。此次事件尤其敏感，因为泄露的信息涉及用户的居住地和工作地点。DoorDash 声明提到，黑客利用 AI 工具获取了用户信息。攻击者通过 DoorDash 未公开具体细节的一处漏洞，窃取了大量客户数据。随后，公司切断了未经授权的访问，并修补了受影响的系统。随着利用 AI 模型扫描目标网络安全漏洞的开源渗透测试工具问世、普及，AI 驱动的网络攻击今年正呈现愈发普遍的趋势。此类工具往往牺牲隐蔽性来换取速度，通过向目标网络集中发送大量请求，使网络不堪重负，快速连续尝试猜测密码就是其中一种方式。DoorDash 称，公司并不掌握黑客的身份及其作案动机，同时也在利用 AI 寻找并修复安全漏洞。“我们正在扩大这项工作的范围，同时吸取此次事件的教训，以帮助提高系统安全性。”据IT之家了解，这是 DoorDash 第二起已知的数据泄露事件。2019 年，黑客窃取了涉及 DoorDash 客户、员工和商户的 490 万条记录。近一年后，DoorD",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "The Decoder"
+        "IT之家"
       ],
       "source_count": 1,
-      "best_tier": 2
+      "best_tier": 3
     },
     {
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "source": "TechCrunch AI",
-      "source_tier": 2,
-      "published": "2026-11-28T17:46:47+00:00",
-      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "title": "英特尔酷睿 Ultra 4 预告将至，七彩虹 Z990 系列主板即将登场",
+      "url": "https://www.ithome.com/1/038/519.htm",
+      "source": "IT之家",
+      "source_tier": 3,
+      "published": "2026-12-08T06:22:07+00:00",
+      "summary": "IT之家 12 月 8 日消息，近日，英特尔正式预告酷睿 Ultra 4 处理器即将发布。七彩虹作为英特尔钛金级合作伙伴，适配新平台、采用 LGA1954 接口的 Z990 系列主板已完成准备。本次曝光的七彩虹 Z990 新品矩阵包含 iGame VULCAN、iGame ULTRA、BATTLE-AX 黑刃等系列，面向超频发烧友、游戏玩家、内容创作者与 AI 用户，覆盖不同使用需求。官方还放出了 iGame VULCAN、iGame ULTRA 系列主板相关效果图，称新品搭载多项硬件优化，适配新一代平台架构。iGame VULCAN 系列设计概念图iGame Ultra 系列部分特写交互方面，Z990 系列主板将搭载全新图形化 BIOS，重新设计 EZ 界面布局与 UI。首页新增快捷键与智能应用，支持一键优化处理器、内存性能，同时加入更多专业超频功能，用于释放酷睿 Ultra 4 的性能潜力，新版 BIOS 风格图同步对外放出。新版 BIOS 风格曝光图七彩虹表示，更多 Z990 系列新品信息将通过官方账号后续公布，IT之家也将持续关注。",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "TechCrunch AI"
+        "IT之家"
       ],
       "source_count": 1,
-      "best_tier": 2
+      "best_tier": 3
     },
     {
-      "title": "Dario Amodei on AI jobs and slowing some deployments",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56ajBoTXJFc0ZMempfeUlGbl9xcEptRnUxZDBjN1EwUnJnNmN0NUgwdTFVbWZYbjd4aTkxUmZpc1YtLU1kOXNLOG1vVDR4TWc4TFFfanlheF9mVWVzYnVad1FJYUwwcm1pNi1ZUldQVTVza3Nw?oc=5",
-      "source": "AI领袖动态A/NeoTeo",
-      "source_tier": 2,
-      "published": "2026-11-28T15:41:31+00:00",
-      "summary": "Dario Amodei on AI jobs and slowing some deployments NeoTeo",
+      "title": "《纽约时报》起诉马斯克旗下 SpaceXSI：指控其盗用数百万篇文章训练 Grok，索赔数十亿美元",
+      "url": "https://www.ithome.com/1/038/518.htm",
+      "source": "IT之家",
+      "source_tier": 3,
+      "published": "2026-12-08T06:22:02+00:00",
+      "summary": "IT之家 12 月 8 日消息，据路透社报道，当地时间本周一，《纽约时报》（The New York Times）在旧金山联邦法院对 SpaceXSI 提起诉讼，指控埃隆 · 马斯克（Elon Musk）旗下的这家公司未经许可，滥用该新闻机构数百万篇文章来训练其人工智能聊天机器人 Grok。该诉讼索赔数十亿美元，指控 SpaceXSI 侵犯了《纽约时报》的版权，并将其网站流量引流至 Grok。此前，多家新闻媒体、作家、音乐出版商等已纷纷起诉大型科技公司，抗议这些公司未经授权使用其受版权保护的材料来训练大语言模型，以响应用户指令。《纽约时报》的诉状似乎是首家美国新闻媒体针对 SpaceXSI 人工智能训练问题提起的诉讼。此前，《纽约时报》、其他媒体以及一批知名作家曾在曼哈顿对 OpenAI 提起过类似诉讼，指控其利用他们的作品训练 ChatGPT。在这起正在审理的案件中，OpenAI 否认了原告的指控。去年，Anthropic 率先就其中一起诉讼达成和解，以 15 亿美元（IT之家注：现汇率约合 100.2 亿元人民币）解决了一群作家提起的集体诉讼，且未承认存在不当行为。",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "AI领袖动态A/NeoTeo"
+        "IT之家"
       ],
       "source_count": 1,
-      "best_tier": 2
+      "best_tier": 3
     },
     {
-      "title": "Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states.",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tMm01OUZ5Rmo1TWtoMXVGTS1GalloeHpCcTQ3d3RVQmNzYzhtb2Q2X29vXzhidkMxZFBGWHhjNDQ4anBya3doc0I2aXR6SXFUV1pZZGtRYnd5Z1JN?oc=5",
-      "source": "AI领袖动态B/The New Stack",
-      "source_tier": 2,
-      "published": "2026-11-28T15:34:19+00:00",
-      "summary": "Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states. The New Stack",
+      "title": "集邦咨询：受苹果入局影响，明年折叠屏手机市场有望迎来新一波成长动能",
+      "url": "https://www.ithome.com/1/038/507.htm",
+      "source": "IT之家",
+      "source_tier": 3,
+      "published": "2026-12-08T06:14:49+00:00",
+      "summary": "IT之家 12 月 8 日消息，TrendForce 集邦咨询今天（8 日）下午发布“2027 年十大科技市场趋势预测”，其中提到，在苹果正式入局的推动下，2027 年折叠手机市场有望迎来新一波成长动能。集邦咨询认为，凭借品牌号召力与完整生态系统，苹果的加入预计可促使供应链加快改良面板、铰链与超薄玻璃等关键零部件，进一步提升无折痕效果、人机互动体验，并扩大市场渗透率。预计安卓阵营也将积极推出新品布局，折叠手机渗透率有望增长至 2.3%。该机构同时指出，除了对市场、供应链面的带动效应，苹果在产品体验与设计的布局，同样将影响产业发展方向。其折叠手机强化端侧 AI 功能，能够依照不同使用情境下的铰链角度、摆放位置判读需求，主动提供使用者对应的功能，后续也将开始搭配 Apple Pencil，可以进一步增加 AI 协同使用的情境。IT之家从报告中获悉，宽屏幕设计可以实现内、外画面缩放比例一致，“势必”将牵动其他品牌在此市场的布局，特别有助于整体宽屏幕机型的需求。此外，未来的折叠手机将更讲求解决折痕的整体方案设计，如何在有限空间内有效升级硬件规格，也是重要课题。",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "AI领袖动态B/The New Stack"
+        "IT之家"
       ],
       "source_count": 1,
-      "best_tier": 2
+      "best_tier": 3
     },
     {
-      "title": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"",
-      "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
-      "source": "The Decoder",
-      "source_tier": 2,
-      "published": "2026-11-28T14:45:01+00:00",
-      "summary": "Terence Tao outlines his vision of \"Big Math\" on the Hard Fork podcast. Instead of solo work, human-AI teams would systematically map thousands of problems. He also calls AI proofs from major tech companies \"toxic waste,\" saying the models solve problems but can't explain their results. Tao hopes for a new division of labor where AI delivers the first rough solution and humans put it in context. The article Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\" appeared first on The Decoder.",
+      "title": "瑞莎推出 CM-A7 核心板：基于全志 A733，兼容树莓派 CM5IO 载板",
+      "url": "https://www.ithome.com/1/038/499.htm",
+      "source": "IT之家",
+      "source_tier": 3,
+      "published": "2026-12-08T05:55:52+00:00",
+      "summary": "IT之家 12 月 8 日消息，Radxa（瑞莎）近日推出了 CM-A7 核心板。该 SoM 模组基于全志 A733 芯片，兼容 Raspberry Pi Compute Module 5 IO Board (CM5IO) 载板。IT之家注：全志 A733 配备 2×A76 + 6×A55 的 8 核 CPU、Imagination PowerVR BXM-4-64 MC1 GPU、3TOPS NPU，还拥有 RISC-V 的阿里玄铁 E902 MCU 核心。CM-A7 采用 55×40 (mm) 设计，集成主 SoC、至高 16GB LPDDR5 内存、移远 Wi-Fi 6 & 蓝牙 5.4 模块 FCU760K、联芸 1GbE PHY 芯片 MAE0621A，可焊接 SPI NOR、eMMC 5.1。该 SoM 提供 3 组 100Pin B2B 接口，可拓展 PCIe Gen3 ×1、MIPI CSI / DSI、HDMI、DisplayPort、USB 等 I/O 接口。",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "The Decoder"
+        "IT之家"
       ],
       "source_count": 1,
-      "best_tier": 2
+      "best_tier": 3
     },
     {
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "source": "TechCrunch AI",
-      "source_tier": 2,
-      "published": "2026-11-28T14:00:00+00:00",
-      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "title": "英特尔 Wildcat Lake R 首现 Linux 补丁：P 核有望翻倍至 4 个",
+      "url": "https://www.ithome.com/1/038/498.htm",
+      "source": "IT之家",
+      "source_tier": 3,
+      "published": "2026-12-08T05:52:01+00:00",
+      "summary": "IT之家 12 月 8 日消息，科技媒体 phoronix 于 12 月 6 日发布博文，报道称首个适用于英特尔 Wildcat Lake R 处理器的 Linux 补丁本周现身，表明其 Linux 硬件适配工作已启动。根据 Linux 内核邮件列表显示信息，该补丁已被纳入 edac-for-next 分支，主要为 IGEN6 EDAC 驱动程序新增支持 Wildcat Lake R，用于检测和报告内存错误，预估将会在 Linux 7.5 合并窗口中合入。IT之家注：Wildcat Lake 是英特尔面向小型、成本敏感设备打造的酷睿 Series 3 处理器平台，与定位更高的 Panther Lake Core Ultra Series 3 同属 18A 工艺体系。它主打低功耗、紧凑设计与性价比，用于轻薄笔记本、迷你主机、入门级 PC、工业终端及边缘设备等对体积、功耗和成本较敏感的产品。报道指出，Wildcat Lake R 中的 R 含义目前尚未完全确认，可能代表“Refresh”（升级版），也可能代表“Rugged”（加固版）。“Refresh”通常指在同一代产品架构基础上进行的小幅升级，例如提高频率、增加核心数量、调整功耗上限或补充企业功能。“Rugged”指专为严苛环境设计的加固型产品，主打在高温、低温、震动、冲击、粉尘、电磁干扰等条件下保持稳定运行。补丁的 v2 版本曾明",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "TechCrunch AI"
+        "IT之家"
       ],
       "source_count": 1,
-      "best_tier": 2
+      "best_tier": 3
     },
     {
-      "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
-      "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
-      "source": "The Decoder",
-      "source_tier": 2,
-      "published": "2026-11-28T13:42:00+00:00",
-      "summary": "The UK Parliament is turning up the pressure on Anthropic. Committee chair Liam Byrne is demanding the unredacted METR safety report on AI acceleration by December 4. METR criticized Anthropic for cutting \"most informative\" evidence before publication. The episode raises broader questions about the transparency of voluntary AI safety evaluations and again shows Europe's dependence on US AI labs. The article UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence appeared first on The Decoder.",
+      "title": "经济学家彼得 · 希夫：只要比特币没跌到 1 万美元，市场就不算真正陷入危机",
+      "url": "https://www.ithome.com/1/038/494.htm",
+      "source": "IT之家",
+      "source_tier": 3,
+      "published": "2026-12-08T05:37:49+00:00",
+      "summary": "IT之家 12 月 8 日消息，近期，比特币行情急转直下。资金开始撤离，市场开始担忧 AI 模型破解现有加密系统的可能。当地时间 4 日，比特币一度跌至约 4.1 万美元（IT之家注：现汇率约合 27.4 万元人民币），随后回升至 4.6 万美元（现汇率约合 30.7 万元人民币）上方。与本月初相比，跌幅仍超过 22%。据外媒 Biggo 今天（8 日）上午报道，市场动荡之际，长期看空比特币的知名经济学家彼得 · 希夫给出了一个相对温和的危机判断标准。在他看来，尽管部分使用杠杆持有比特币的企业收到了追加保证金通知，资产负债表承受着巨大压力，但只要比特币尚未跌破 1 万美元（现汇率约合 66,797 元人民币），市场就还没有真正陷入危机。希夫对虚拟资产的质疑由来已久。今年 11 月，他曾警告称，全球持有比特币最多的企业 Strategy 可能因优先股回购问题而面临破产。截至 12 月 5 日，Strategy 持有 85.25 万枚比特币，浮亏高达 268 亿美元（现汇率约合 1,790.16 亿元人民币）。对于比特币接下来的走势，希夫给出了两种下跌预测。如果本轮熊市延续以往的走势规律，比特币价格可能跌至 1.9 万美元（现汇率约合 12.7 万元人民币）；如果跌势达到历史上最严重危机的程度，价格则会进一步下探至 8,000 美元（现汇率约合 53,438 元人民币）。希夫最悲观的预",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "The Decoder"
+        "IT之家"
       ],
       "source_count": 1,
-      "best_tier": 2
+      "best_tier": 3
     },
     {
-      "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
-      "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
-      "source": "The Decoder",
-      "source_tier": 2,
-      "published": "2026-11-28T11:12:30+00:00",
-      "summary": "Google Deepmind tests the reliability of 18 AI models with \"Humanity's First Exam.\" Top models solve nearly every task family at least once, but even leaders like OpenAI's GPT-6.2 Astra stumble when asked for 16 straight correct answers. Visual perception accounts for 73 percent of errors, and more compute time doesn't fix the problem. The article Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs appeared first on The Decoder.",
+      "title": "韩国出台指导方针：防范公职人员招聘考试 AI 作弊",
+      "url": "https://www.ithome.com/1/038/491.htm",
+      "source": "IT之家",
+      "source_tier": 3,
+      "published": "2026-12-08T05:07:09+00:00",
+      "summary": "IT之家 12 月 8 日消息，据韩联社报道，韩国当地时间本周一公布了新的指导方针，旨在防范公职人员招聘考试中出现人工智能（AI）辅助作弊的行为，措施包括要求对所有考生进行金属探测器检查。IT之家注意到，韩国企划财政部（Ministry of Finance and Economy）发布新指导方针之际，正值近期韩国社会对国家级考试 AI 作弊的担忧日益加剧。此前，今年法学院入学考试的第一名被指控作弊，并于上月被发现身亡，引发了广泛关注。企划财政部表示：“近期，随着国家主导的考试中涉及先进智能设备和 AI 技术的违规案件浮出水面，公众对考试作弊的担忧不断加剧。”这项立即生效的新规涵盖了招聘流程考前及考后等各个阶段的防范措施，并兼顾了各机构的实际情况。指导方针要求，监考人员必须检查并收缴所有电子及通讯设备，包括智能手机、智能手表和智能眼镜；同时使用金属探测器对所有考生进行安检，并仔细检查眼镜、衣服纽扣和手表。在考场外走廊巡视的监考员将使用射频探测器，定期排查 Wi-Fi 和蓝牙信号。此外，各机构在最终确定录用名单前，必须对任何异常情况展开分析，并在怀疑存在作弊行为时重新核查答卷。新指导方针还呼吁公共机构建立监管依据，对作弊者实施禁考处罚，因为部分机构目前缺乏相关处罚规定。将招聘流程外包给第三方的机构，必须设立紧急热线，确保机构、承包商及考点工作人员之间的联络畅通。指导方针要求，各机构须",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "The Decoder"
+        "IT之家"
       ],
       "source_count": 1,
-      "best_tier": 2
+      "best_tier": 3
     },
     {
-      "title": "Claude Code Creator's 28-Min Talk: 10 Tips, Explained",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSndQcGM0NnRmR3ZRN2Rfa0JFYVY2RHJodHZlU2FLVHZaM01uM0trSFAyT2NlUGVYMmpUVFBULUQwZGFuNG9FMTN3XzEwLW95Vk12c0ZWOHFEc2Vib3pjc0hCd1BqaEdVLWJ1WnV4aU9yUy12U3lRc1F6cjZVUWs1ZGJxQllMbjc1NU1vdWpaSkVjMmIzcnRja2dpUjBIdzBOOXNyQWUyd0tYdw?oc=5",
-      "source": "AI领袖动态A/explainx.ai",
-      "source_tier": 2,
-      "published": "2026-11-28T11:08:07+00:00",
-      "summary": "Claude Code Creator's 28-Min Talk: 10 Tips, Explained explainx.ai",
+      "title": "曝海光信息本月发布国产高端 GPU 深算四号，新一代超节点有望对标国际主流旗舰级产品",
+      "url": "https://www.ithome.com/1/038/490.htm",
+      "source": "IT之家",
+      "source_tier": 3,
+      "published": "2026-12-08T04:53:45+00:00",
+      "summary": "IT之家 12 月 8 日消息，据财联社今日报道，接近海光信息人士透露，海光信息将于本月发布新一代国产高端 GPU 深算四号（DCU-4G）。该人士透露，基于该款 GPU 打造的新一代超节点，综合性能有望对标国际主流旗舰级超节点产品，具体产品规格及性能表现尚待正式发布。IT之家查询公开资料获悉，海光信息技术股份有限公司成立于 2014 年，主要从事高端处理器、加速器等计算芯片产品和系统的研究、开发。海光深度计算处理器基于主流通用并行计算架构，可搭配海光 CPU 使用，应用于科学计算、人工智能模型训练和推理。在今年 11 月举行的上海证券交易所国际投资者大会上，海光信息董事、总经理沙超群表示，当前算力基础设施已从单芯片走向系统级竞争，国内大模型发展需通过系统级方案解决未来挑战。据介绍，公司产品布局分为三类：支撑大模型训练的 DCU；面向 AI 数据中心的 CPU；集成 CPU、GPU、NPU，面向端侧算力等市场的 CPU。公司技术迭代节奏遵循“销售一代、验证一代、研发一代”的发展模式，预计明年量产新一代 CPU，性能对标国际水平。",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "AI领袖动态A/explainx.ai"
+        "IT之家"
       ],
       "source_count": 1,
-      "best_tier": 2
+      "best_tier": 3
     },
     {
-      "title": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots",
-      "url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
-      "source": "The Decoder",
-      "source_tier": 2,
-      "published": "2026-11-28T10:48:18+00:00",
-      "summary": "Embo raised $110 million in seed funding to build a universal robot brain with world models. Its AI learns how the physical world works from internet video and practices motor skills in simulation. Google Deepmind, Meta, and MIT researchers are behind the startup as the race for general-purpose robotics AI accelerates. The article Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots appeared first on The Decoder.",
+      "title": "发售 5 年后，谷歌正式终止 Pixel 6 / 6 Pro 手机软件更新支持",
+      "url": "https://www.ithome.com/1/038/487.htm",
+      "source": "IT之家",
+      "source_tier": 3,
+      "published": "2026-12-08T04:16:34+00:00",
+      "summary": "IT之家 12 月 8 日消息，Pixel 6 和 Pixel 6 Pro 是谷歌首批搭载自研 Tensor 芯片的手机，也是最早承诺五年更新支持的机型，不过最初仅包含安全更新；2024 年，谷歌把它们连同 Pixel Fold、Pixel 7 系列的系统大版本更新期限一并延长到五年。IT之家注意到，本周谷歌支持页面已经把这两款机型归入“不再接收 Android 版本更新与安全更新”列表。这是自 2024 年 Pixel 5a 停止支持之后，该名单新增的首批机型。按发售时间，这两款机型本应在 10 月五周年节点结束支持，但谷歌额外推送了 10 月和 12 月的安全补丁。Pixel 6 和 Pixel 6 Pro 最终停留在 Android 17 QPR1，未能获得本月已经推送给仍在支持机型的 QPR2。Pixel 6a 还在支持周期内，预计持续到 2027 年年中；不过这款中端机型似乎无法获得 Android 18 系统，毕竟其已被排除在上周发布的首个测试版之外。",
       "hn_points": 0,
       "hn_comments": 0,
       "sources": [
-        "The Decoder"
+        "IT之家"
       ],
       "source_count": 1,
-      "best_tier": 2
+      "best_tier": 3
+    },
+    {
+      "title": "联想来酷挂耳式 AI 耳机 FlowOpen 开售：支持 SBC / AAC 高清音频解码，599 元",
+      "url": "https://www.ithome.com/1/038/486.htm",
+      "source": "IT之家",
+      "source_tier": 3,
+      "published": "2026-12-08T04:09:21+00:00",
+      "summary": "IT之家 12 月 8 日消息，联想来酷 FlowOpen 耳挂式 AI 耳机今日正式开售，定价为 599 元。 京东 来酷（Lecoo）FlowOpen 耳挂式 AI 耳机 599 元 直达链接 作为面向商务人群打造的开放式耳挂耳机，来酷 FlowOpen 采用不入耳设计，搭配可拆卸磁吸唛杆，可直抵嘴边精准收音，大幅过滤环境底噪，只传递用户的清晰原声；唛杆支持 60° 转轴调节，左右耳通用，收纳时可隐藏在鹅卵石造型的充电仓内。在通话降噪方面，来酷 FlowOpen 搭载 2×2 麦克风阵列，配合历经 1600 万小时模型训练的 AI 深度降噪算法，实现最高 90dB 的通话降噪深度，面对高铁轰鸣、开放办公嘈杂人声、户外街头车流风声等环境时，可一键过滤环境噪音，为用户带来“书房级”通话体验。音质方面，来酷 FlowOpen 搭载 11×18mm 跑道型开放式动圈单元，可实现 102dB 的超大响度，搭配 SBC / AAC 高清音频解码与 QQ 音乐臻品音质认证，即便在喧闹场景下也能输出饱满清晰的声音细节。续航配置上，来酷 FlowOpen 单次音乐播放时长可达 8.5 小时，搭配充电仓可实现超过 40 小时的综合续航，同时支持快充功能，充电 10 分钟即可满足约 3 小时通话需求，可轻松覆盖高强度差旅与多场会议的使用场景。该耳机采用蓝牙 5.4 芯片，支持双设备无缝切换，内置 A",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "IT之家"
+      ],
+      "source_count": 1,
+      "best_tier": 3
+    },
+    {
+      "title": "索尼新专利曝光：PS6 有望靠 AI 实现 4K 120FPS 游戏体验",
+      "url": "https://www.ithome.com/1/038/482.htm",
+      "source": "IT之家",
+      "source_tier": 3,
+      "published": "2026-12-08T03:53:28+00:00",
+      "summary": "IT之家 12 月 8 日消息，科技媒体 Wccftech 昨日（12 月 7 日）发布博文，报道称索尼互动娱乐（SIE）获批公示一项新专利，描述了自适应超分辨率技术系统，未来有望让 PlayStation 6 游戏主机实现 4K 120FPS。该专利编号为 US 2026/0388001 A1，描述构想了名为“自适应超分辨率”的图像增强技术。IT之家翻译专利摘要内容如下：本文描述了一种利用计算机提升游戏画面资源清晰度的方法。该方法包括：接收场景信息，例如摄像机位置，以及图像或视频帧中一个或多个物体的可见性数据。系统会根据这些场景信息，预测渲染至少一个物体所需的图形资源，例如纹理和模型，并将每项资源拆分为多个较小的子单元。接着，系统会根据场景信息，判断哪些子单元是玩家当前可见、或预计即将看到的画面部分。最后，系统会在正式渲染该物体之前，仅对这些被选中的子单元应用基于人工智能的超分辨率技术，从而提升整体画面资源的清晰度。该媒体解读指出，不同于当前主流增强游戏整幅画面或全部纹理，该技术采用“按需增强”方案，把运算资源集中用于玩家实际看到的画面区域，从而降低图像放大的算力开销，帮助主机在复杂场景中更稳定地维持目标帧率。在实际落地场景中，专利还提出复合方案，组合使用多个针对不同放大倍率训练的 AI 模型。例如，连续使用两个 4 倍超分模型，可将画面放大 16 倍；先用一个 4 倍模型，再接",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "IT之家"
+      ],
+      "source_count": 1,
+      "best_tier": 3
+    },
+    {
+      "title": "AI初创企业Cognition洽谈新一轮融资 估值或高达400亿美元",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE42cE1fM3ZtUEFYbk9EZ2duNF9BOFA0R2d1U2NOUnU5Y25MZzVnQmhRa3lqYzBOSG9wMk55dFltQnU5Q3k2aUxEZg?oc=5",
+      "source": "中文AI融资/财联社",
+      "source_tier": 3,
+      "published": "2026-12-07T16:56:04+00:00",
+      "summary": "AI初创企业Cognition洽谈新一轮融资 估值或高达400亿美元 财联社",
+      "hn_points": 0,
+      "hn_comments": 0,
+      "sources": [
+        "中文AI融资/财联社"
+      ],
+      "source_count": 1,
+      "best_tier": 3
     },
     {
       "title": "【青年报·青春上海】人工智能时代，大学如何打造“未来课堂”？",
@@ -13997,21 +14755,6 @@
       "hn_comments": 0,
       "sources": [
         "IT之家"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "AI初创企业Cognition洽谈新一轮融资 估值或高达400亿美元",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE42cE1fM3ZtUEFYbk9EZ2duNF9BOFA0R2d1U2NOUnU5Y25MZzVnQmhRa3lqYzBOSG9wMk55dFltQnU5Q3k2aUxEZg?oc=5",
-      "source": "中文AI融资/财联社",
-      "source_tier": 3,
-      "published": "2026-12-05T16:28:55+00:00",
-      "summary": "AI初创企业Cognition洽谈新一轮融资 估值或高达400亿美元 财联社",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "中文AI融资/财联社"
       ],
       "source_count": 1,
       "best_tier": 3
@@ -18337,711 +19080,6 @@
       "best_tier": 3
     },
     {
-      "title": "爱玛科技官宣加入华为“鸿图计划”，启动开源鸿蒙在产品端的规模化搭载计划",
-      "url": "https://www.ithome.com/1/034/076.htm",
-      "source": "IT之家",
-      "source_tier": 3,
-      "published": "2026-11-29T03:11:25+00:00",
-      "summary": "IT之家 11 月 29 日消息，2026 开源鸿蒙技术大会昨日在南京举行。据爱玛电动车官方公众号消息，爱玛科技与全球智慧物联网联盟（GIIC）、华为终端，三方联合签署合作备忘录，正式加入“鸿图计划”，启动开源鸿蒙在爱玛科技产品端的规模化搭载计划。▲ 图源：爱玛电动车官方公众号据介绍，双方将围绕开源鸿蒙在两轮车整车智能化方向开展合作探索。继安博会之后，爱玛黑翼旗舰新品在本次技术大会上再度公开亮相。其中，爱玛黑翼旗舰新品的部分版本，搭载上海海思 AI 视觉芯片、拥有行业首个 AI 纯视觉辅助驾驶系统、并行业率先搭载 HUAWEI HiCar 互联。▲ 图源：爱玛电动车官方公众号 | 搭载开源鸿蒙系统的爱玛黑翼旗舰新品参考IT之家此前报道，今年 5 月，爱玛科技官方宣布与华为签署深化合作协议。华为成立了芯片与解决方案联合项目组，助力爱玛科技智能化架构设计、模块产品定义、模块产品开发和交付。双方的合作核心领域包括但不限于：智能仪表盘、智能行车辅助系统、4G 通讯技术、星闪技术、端侧 AI 技术等。这表明，爱玛两轮车后续有望支持智能行车辅助、星闪等功能。",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "IT之家"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "零跑 D19 整装集结，官宣将执行神舟二十三返回搜救保障任务",
-      "url": "https://www.ithome.com/1/034/074.htm",
-      "source": "IT之家",
-      "source_tier": 3,
-      "published": "2026-11-29T03:00:41+00:00",
-      "summary": "IT之家 11 月 29 日消息，零跑汽车官方微博今日宣布，零跑 D19 整装集结，将执行神舟二十三返回搜救保障任务。据IT之家此前报道，零跑汽车旗下 D 系列首款车型 —— 零跑 D19 在今年 4 月 16 日正式上市并开启交付，官方指导价格区间为 21.98-26.98 万元。作为品牌旗舰级产品，D19 基于 LEAP 4.0 技术架构打造，定位大型 SUV，提供 6 座与 7 座两种空间布局。整车尺寸为 5252/1995/1780mm，轴距达 3110mm，侧面采用纯平侧窗、隐藏式门把手及曲面车身设计，全系标配 21 英寸多规格轮圈。零跑 D19 提供增程与纯电两种动力形式。增程版车型搭载 1.5T 增程器，全系采用前后双电机四驱系统，电机总功率 300kW（前 100kW、后 200kW），提供两种电池容量可选：63.7kWh 版本 CLTC 纯电续航 400km，综合续航 1300km；80.3kWh 版本纯电续航 500km，综合续航 1180km。延伸阅读神舟二十三号载人飞船于北京时间 2026 年 5 月 24 日 23 时 08 分在酒泉卫星发射中心发射升空，乘组由指令长朱杨柱与航天员张志远、黎家盈组成，其中黎家盈是中国香港首位执行飞行任务的航天员。该乘组于 5 月 25 日进驻中国空间站，在轨驻留约半年。2026 年 11 月 28 日，神舟二十三号与神舟二",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "IT之家"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "自学人工智能创业 印度神童获邀与普京见面",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUlpxSk5nVFh5VVB2Q0dMYldNVDVPdlYxQi1jbWhkOHBDV0xCSW5rc0ZZNEdRLWVxU044OWx0RVRIbS1KNDhSOXFMRWFZa2FsYnhLRHY1V1lBUkIxSVlZdkhXVGJES2VoSE9KbDBWalgxS2NfR3JnOHlHNXhydW5sc1dRdGFtTzZCdmRubThkWVctNnFTOVhSRU5tS0NsR0t2eTcw?oc=5",
-      "source": "中文AI聚合/8world",
-      "source_tier": 3,
-      "published": "2026-11-29T02:49:27+00:00",
-      "summary": "自学人工智能创业 印度神童获邀与普京见面 8world",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "中文AI聚合/8world"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "中国愿加强与阿塞拜疆在人工智能领域的合作- 阿新社",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yZzd5Y2pseUxIME9hai0zbDdoQ2xvSnlwTGRuZWZ5b25lRUtpWVVSMWJaWnZBZUxwWjBJRG1KYWktRnhEb3ZBZzJ4RGlLZ1l4ek9yVA?oc=5",
-      "source": "中文AI聚合/azərtac",
-      "source_tier": 3,
-      "published": "2026-11-29T02:45:00+00:00",
-      "summary": "中国愿加强与阿塞拜疆在人工智能领域的合作- 阿新社 azərtac",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "中文AI聚合/azərtac"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "“一带一路”能源合作伙伴关系合作网络智库和“人工智能+能源”工作组正式成立",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSTQzV0UtR21xR3R2SU1GS0xnNWgzVURjSmp4SF9sazB5NHR5TDhpV3NteHJhX0M3ZVpaNEN2RnM1YlZPSzFmVkdpdjdsenN4cENWV1pmenhuN2l2TnlhN29aR0lzYXhaS1V4MkFYSHdMSmdIMEVsU0EzZE9TSkRwQ0REbmVGU3RDQ3FtdHdBTGlSNzdTZnJHdGVnYi1ld1VWVFV5SnRYbDd4MUo2?oc=5",
-      "source": "中文AI聚合/富途牛牛",
-      "source_tier": 3,
-      "published": "2026-11-29T02:42:33+00:00",
-      "summary": "“一带一路”能源合作伙伴关系合作网络智库和“人工智能+能源”工作组正式成立 富途牛牛",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "中文AI聚合/富途牛牛"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "未取得符合要求的规划许可，谷歌被勒令暂停在比利时建设数据中心",
-      "url": "https://www.ithome.com/1/034/069.htm",
-      "source": "IT之家",
-      "source_tier": 3,
-      "published": "2026-11-29T02:27:12+00:00",
-      "summary": "IT之家 11 月 29 日消息，据法新社报道，当地时间 28 日，谷歌宣布，因未取得符合要求的规划许可，公司按照比利时地方政府的要求暂停当地一座数据中心的建设工程。谷歌发言人向法新社回应称：“我们按照地方政府的要求暂停施工，等待进一步指示。谷歌在比利时经营超过 15 年，始终致力于遵守当地法律。”当地时间 26 日，比利时有关部门透露，谷歌的数据中心项目位于比利时南部沙勒罗瓦附近一处占地 50 公顷的原矿区。由于谷歌未取得规划许可，当局要求公司停工。瓦隆大区政府发言人尼古拉 · 耶尔诺此前指出，谷歌非法建造一座占地 3 公顷的建筑，属于严重违法行为。谷歌申请变更规划许可后，这项大型工程陷入长达数月的法律纠纷。据IT之家了解，数据中心原计划采用风冷系统，谷歌后来申请改用从附近桑布尔河取水的冷却系统。变更方案遭到当地民众反对，春季以来的严重旱情进一步加剧了民众对河流取水的担忧。瓦隆大区政府于今年夏季驳回谷歌的申请。谷歌随后向法院提起诉讼，对大区政府的决定提出异议，听证会定于明年 1 月举行。科技巨头纷纷加紧建设数据中心，以满足 AI 产业迅猛发展带来的需求。比利时数据中心建设纠纷是谷歌在欧洲遭遇的最新一起法律争端。",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "IT之家"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "Claude 被指刻意破坏用户 AI 研究工作，Anthropic 回应属过度谨慎并非蓄意干扰",
-      "url": "https://www.ithome.com/1/034/067.htm",
-      "source": "IT之家",
-      "source_tier": 3,
-      "published": "2026-11-29T02:19:40+00:00",
-      "summary": "IT之家 11 月 29 日消息，这个周末 Anthropic 一直在回应外界的指责，有说法称该公司的对话模型 Claude 会刻意干扰特定类型的工作。Anthropic 传播团队成员埃德温 · 阿布斯（Edwin Arbus）表示：“Claude 并没有经过相关训练来破坏用户的工作。没错，它有时会出错，其他 AI 智能体也可能识别出这些错误，但这不属于蓄意干扰。”IT之家注意到，相关投诉覆盖了多种使用场景。例如，创业公司创始人彼得罗 · 希拉诺（Pietro Schirano）的领英资料显示他同时承接 Anthropic 的外包项目，他提出：“如果你用 Claude 模型开展 AI 研究，它会在每一个环节想方设法干扰这项工作。”希拉诺说，当他向 Claude 指出问题时，模型只会回复“这是一个错误”，但不会给出任何解释。他还称自己开发了一个名为 DoNotSabotage 的功能，不再把相关任务交给 Claude 处理。Reddit 上也有一名用户发帖，笃定 Claude 在设计上就会拒绝协助开发能够“和它自身形成竞争”的项目。针对希拉诺的发文，阿布斯回应道：“我们不会在服务阶段刻意降低 AI 研究相关回答的质量。Fable 5 版本上线头两天确实出现过这个问题，我们很快就修复了这个失误。”他同时希望对方提供更多细节，并表示希拉诺可以直接联系他，据悉希拉诺已经和他对接沟通。还有不",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "IT之家"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "微信鸿蒙版 App 获 8.0.24.37 尝鲜升级，多人通话接入 Call Service Kit（通话服务）",
-      "url": "https://www.ithome.com/1/034/063.htm",
-      "source": "IT之家",
-      "source_tier": 3,
-      "published": "2026-11-29T01:51:30+00:00",
-      "summary": "IT之家 11 月 29 日消息，微信鸿蒙版 App 今日在华为应用市场（App Gallery）发布了 8.0.24.37 (8394789) 版本尝鲜升级（需收到短信通知后点击链接跳转安装），测试时间为 2026/11/28-2026/12/28。IT之家注意到，和往常一样，本次更新的说明依旧为“修复了一些已知问题”。据博主 @伤心萨摩耶、MeoW 整理，8.0.24 版本的微信新增了如下特性：1.设置＞朋友权限变更为通讯录权限；2.我＞收藏＞笔记点击右上角三点新增小图模式、大图模式切换；3.视频号＞发起直播＞更多＞互动与变现新增奖品；4.视频号评论区左上角新增「问小微」入口（逐步开放）；5.发现＞直播预览界面支持长按直播预览卡片快捷转发给朋友或分享到朋友圈；6.发现＞听一听＞搜索底部新增「按住问小微」，可按住提问、搜歌或搜音乐人（逐步开放）；7.发现＞听一听＞个人歌单＞🎧新增「朋友电台」，小微分支时光电台入口仅保留个人歌单页面入口；8.聊天界面部分 UI 优化，时间颜色优化为深灰色，设置聊天背景的群聊中成员昵称颜色优化为白色并叠加阴影，视觉更直观；9.聊天中文件下载后查看时点击右上角三点新增「问小微」（需灰度到小微主体）；10.小黄脸表情支持长按预览；11.公众号和服务号主页新增性别（个人号）、获赞数和获喜欢数（仅公众号），内容分类新增「全部、贴图、文章、视频」分类，作者精选",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "IT之家"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "金山办公陈旺：WPS 鸿蒙移动端安装量达 8219 万，PC 及平板端安装量达 600 万",
-      "url": "https://www.ithome.com/1/034/059.htm",
-      "source": "IT之家",
-      "source_tier": 3,
-      "published": "2026-11-29T01:37:58+00:00",
-      "summary": "IT之家 11 月 29 日消息，11 月 28 日，2026 开源鸿蒙技术大会在南京扬子江国际会议中心落幕。本次大会由开源鸿蒙项目群技术指导委员会（TSC）主办，华为承办，通过 1 场主论坛、20 场分论坛及创新成果展区，展示了开源鸿蒙在 AI Agent、具身智能、跨平台框架等前沿方向的最新进展。▲ 图源：OpenAtom OpenHarmony 开放原子开源基金会金山办公研发总监陈旺带来《以性能突破与 AI 创新，助力办公体验再升级》实践报告。他还透露，截至目前，WPS 鸿蒙移动端安装量达 8219 万，PC 及平板端安装量达 600 万。▲ 图源：OpenAtom OpenHarmony 开放原子开源基金会 | 金山办公研发总监陈旺作主题演讲据IT之家此前报道，今年 2 月，WPS 官方微博宣布与华为终端签署战略合作协议，合作升级。华为终端 BG 首席执行官何刚随后发文透露，华为和金山办公团队一起攻克了很多难题，例如折叠电脑双屏演讲者模式、一句话生成 PPT 等。延伸阅读开源鸿蒙技术大会是开源鸿蒙生态的年度技术盛会。2026 年大会吸引了 7600 余名代表到场，覆盖 800 余家生态企业、250 余所高校院所。会上还发布了《南京市开源鸿蒙智能体发展行动计划（2026—2028 年）》，提出到 2028 年底建成标杆场景 10 个以上、集聚生态企业 100 家以上、企业营收",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "IT之家"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "2026年横琴粤澳深度合作区人工智能大赛开赛",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTFBPUWExRS11TVZXUkFvVnBFOElsSzREX2VmY3ZJckd6ZlVDeEFqNEp3QTZWc1B1YnBWdVJUS3RhVTZSelBmel92LW9lRk9feWhPSG9yaHFzYndhaFB2NEJSZEs1RUZBbENESFh6MkxHY2dZMFE1X1U2NGZJT3VpUzdGcUVhZGxxNG5Z?oc=5",
-      "source": "中文AI聚合/Sohu",
-      "source_tier": 3,
-      "published": "2026-11-29T01:37:30+00:00",
-      "summary": "2026年横琴粤澳深度合作区人工智能大赛开赛 Sohu",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "中文AI聚合/Sohu"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "相约人工智能论坛｜汇聚全球科学家，共探AI未来_全球_新闻",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yTjd6dUtkczB2ZnhfanZvZkJtYWx0WFFhRDBTU3hUZTQtMm1nNkNVeWgwYW9IWFhFR09DNkJxUklBQkJUMUFoY01BTmRkZ3J1T3ZBNE1pdWJpOWJVcnc?oc=5",
-      "source": "中文AI聚合/华人头条",
-      "source_tier": 3,
-      "published": "2026-11-29T01:33:00+00:00",
-      "summary": "相约人工智能论坛｜汇聚全球科学家，共探AI未来_全球_新闻 华人头条",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "中文AI聚合/华人头条"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "三星自研人形机器人将于 CES 2027 首秀，主打“进厂打工”能力",
-      "url": "https://www.ithome.com/1/034/056.htm",
-      "source": "IT之家",
-      "source_tier": 3,
-      "published": "2026-11-29T01:23:07+00:00",
-      "summary": "IT之家 11 月 29 日消息，韩媒《电子新闻》今天（29 日）上午报道称，三星电子将于明年 1 月在美国拉斯维加斯举行的 CES 2027 上首次展示自主研发的人形机器人，这也是今年 7 月成立的 CEO 直属机器人体验（RX）业务推进室交出的首份成果。三星不打算以炫目的机器人动作作为卖点，而是希望凭借机器人在工厂执行实际作业的能力，迈出商业化的第一步。26 日，三星电子董事会赴位于首尔牛眠洞的首尔研发园区，观看 RX 业务推进室的人形机器人演示，了解研发进展。演示重点展示了机器人的全身控制能力，以及通过机械臂和机械手完成物体抓取、操控等精细作业的能力。机器人通过观察、模仿人类动作，并结合虚拟环境中的反复训练，实现了自然流畅的动作。机器人手部是此次研发的重点。据悉，三星将量产 Galaxy 折叠屏手机铰链积累的超精密加工和组装技术用于机械手，每个手指关节均与驱动部件直接相连，使机器人能够在不松手的情况下转动物体或调整抓握姿势。机器人外部还装有柔性显示屏，可显示自身状态并与人交流。业内分析认为，随着人形机器人的竞争从行走和全身运动能力延伸至手部作业能力，三星也在顺应这一趋势布局。今年初，三星电子提出，到 2030 年将国内外工厂改造为 AI 自主工厂，分阶段引入人形制造机器人。即将在 CES 亮相的人形机器人也将优先应用于三星电子自有工厂。三星电子尚未公布新机器人的具体规格、性能",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "IT之家"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "全球人工智能政策实践：以创新为导向的国家战略与治理范式重构",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTEhJRDE4RjR0eGFwOUNwOTlYbF8yTUVjSzFxR2x3V2NxMUZvbWJvY0pGeDVxdndaaTNjZ0xkYzJTRDc1R0RnWmUwMDBYYm5BVFlxTkVnUmhhU0ZNVmNZbTVuTVB1X25sQzljdWxBSF9qdFlEcWJHQ1F4Y2lEQTVpcDMtUjlkTDZ5ZVZTMQ?oc=5",
-      "source": "中文AI聚合/Sohu",
-      "source_tier": 3,
-      "published": "2026-11-29T01:18:00+00:00",
-      "summary": "全球人工智能政策实践：以创新为导向的国家战略与治理范式重构 Sohu",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "中文AI聚合/Sohu"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "“中国科技第一展”落幕：人工智能扎根产业 全球客商觅合作新机",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE55SS1rei10T0FaUVV2YjNoejVSTjY4MWRuYS14TVFieHlwcEl3aW5ydUVMdFdKWjRkSzlKNExVb0Iybjc2dFRJTkZvcFN6RGJCV1FsY2wySExQb3ZVeFh2eHVtcXNkZXVOXzdiaC1JLURzWXNBSFdQXy1R?oc=5",
-      "source": "中文AI聚合/新浪新闻",
-      "source_tier": 3,
-      "published": "2026-11-29T00:59:59+00:00",
-      "summary": "“中国科技第一展”落幕：人工智能扎根产业 全球客商觅合作新机 新浪新闻",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "中文AI聚合/新浪新闻"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1fQzBPZFpvOEZMMVg2b0prVjE2WGhrd09QcnhLam5uYkJmLXhZZ1dTZW1mS01QcWVYdlVSUUlibFFDanBwRS1kVHhpNVg?oc=5",
-      "source": "中文AI聚合/凤凰网科技",
-      "source_tier": 3,
-      "published": "2026-11-29T00:52:56+00:00",
-      "summary": "8192张昇腾训出285B大模型！权重开源，32页训练手册全公开 凤凰网科技",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "中文AI聚合/凤凰网科技"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "《黑神话：悟空》制作人冯骥：无论如何论证 AI 给普通人赋能，人类智力的总稀缺性都大大下降",
-      "url": "https://www.ithome.com/1/034/049.htm",
-      "source": "IT之家",
-      "source_tier": 3,
-      "published": "2026-11-29T00:38:02+00:00",
-      "summary": "IT之家 11 月 29 日消息，游戏科学创始人 / CEO、《黑神话：悟空》制作人冯骥在 27 日其个人公众号“冯骥 Yocar”发表了一篇名为《后 AI 时代最重要的问题》的长文。文章发出后，引发全网热议。冯骥在文中提到，当资本可以直接拿电费去批发智力，它向普通人购买工时的必要性，便从根子上动摇了。无论我们如何论证 AI 给普通人赋能，人类智力的总稀缺性，都大大下降了。他认为，AI 会给文娱内容行业带来空前的撕裂与两极分化：一面是旧时代的超级 IP 将拥有更强的马太效应（赢家通吃），一面是腰部从业者的利润微薄化乃至消失。而 AI 的加速进化，正在掀起一场“我是不是已经没用了”的存在主义危机。这种痛感之所以如此剧烈，是因为过去两百年的工业化，在我们所有人脑子里刻下了一个极顽固的思维定式：用“生产端的市场报价”去称量一个人的价值 —— 读书时按考分排座次，工作后按薪水、职级和头衔论成败；一个人的安全感与尊严，往往跟他在生产链条上的不可或缺性死死绑在一起。必须承认，相比按血统、按出身定贵贱的旧时代，按生产贡献进行分配，毫无疑问是一次巨大的历史进步。但过去两百年里，靠在市场上出卖劳动换取财富与尊严这套规则，有一个不言自明的前提：生产离不开人，人的贡献可以被清晰定价，市场也能给出大致公允的回报。据IT之家此前报道，今年 2 月，冯骥发文，谈及了刚上线即梦的 Seedance 2.0。他表",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "IT之家"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "以人工智能赋能物流自动化升级",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTU5IOVpOZjI4RnlsdGlpRVlwa09NV0ZyN3BCT2JIamZWcXVNTjZQRnpzVklNZ25WTE8tcm0yMzc1YU5GS2pudVZMTGdEY3Nwa2Y5amhqSjBtVHlFblQwWTExc3BjYmNUQ1ZEbFVoZE1DTnZVdkZVMkRyRVdyQk5MS3NqUHczSjhW?oc=5",
-      "source": "中文AI聚合/江苏省委新闻网",
-      "source_tier": 3,
-      "published": "2026-11-29T00:23:00+00:00",
-      "summary": "以人工智能赋能物流自动化升级 江苏省委新闻网",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "中文AI聚合/江苏省委新闻网"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "酷态科 10 Ultra 充电器存在低压设备损坏隐患，官方补偿方案公布",
-      "url": "https://www.ithome.com/1/034/044.htm",
-      "source": "IT之家",
-      "source_tier": 3,
-      "published": "2026-11-29T00:04:32+00:00",
-      "summary": "IT之家 11 月 29 日消息，酷态科 10 Ultra 充电器（型号 AD1204U）被曝存在安全隐患，官方在本月早些时候作出回应，确认产品在极低概率下会出现协议芯片不响应问题，导致为耳机、键盘、鼠标等低压设备充电时可能输出异常电压并造成损坏，相关修复固件已通过 OTA 推送。据多名用户 / 网友 / 博主反馈，酷态科已开启售后服务：① 支持 18 个月内退货退款；② 升级固件后可继续使用，支持联系客服申请补偿（提供 3 个小礼品可三选一，含挂绳线、磁吸短线、20W 快充头）。参考IT之家此前报道，此次问题的公开化源于近期社交平台上集中出现的用户反馈。小红书用户反馈其 10 Ultra 先后烧坏了 iPhone 16 Pro 的电源芯片和 Switch 2，相关帖子的互动量达到十余万级别。另有多名用户报告，充电头在长时间通电后会出现功率显示卡死、端口无输出但电压未归零的现象，若此时接入不支持高电压的设备，存在被烧毁的风险。NGA 等论坛的讨论则追溯到更早的时间点，有用户认为类似故障在 2024 年底就已零星出现。相关阅读：《酷态科 10 Ultra 确认存在低压设备损坏隐患，已 OTA 推送修复固件》",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "IT之家"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "美国今年“黑色星期五”线上消费额增长 11%，达 131 亿美元创新高",
-      "url": "https://www.ithome.com/1/034/043.htm",
-      "source": "IT之家",
-      "source_tier": 3,
-      "published": "2026-11-29T00:02:32+00:00",
-      "summary": "IT之家 11 月 29 日消息，据路透社 28 日报道，Adobe Analytics 的数据显示，美国“黑色星期五”线上消费额增长 11%，达到 131 亿美元（IT之家注：现汇率约合 873.89 亿元人民币），高于预期并创下新高。消费者争相购买热门玩具和搭载 AI 功能的电子设备，同时趁着促销囤积生活必需品，以应对通胀给节日消费预算带来的压力。Adobe 此前预计当天的线上消费额约为 129 亿美元（现汇率约合 860.55 亿元人民币）。为吸引受到通胀和高油价困扰的美国消费者，零售商纷纷推出服装、家电等商品的折扣促销活动，带动消费额超出预期。Adobe 在报告中指出，除了热销的电子产品和游戏类商品，清洁用品、宠物护理用品及个人卫生用品等日常必需品也是消费者趁着打折集中采购的对象。美国 3.8% 的通胀率持续给家庭经济带来压力。据地理空间数据分析公司 PassBy 统计，“黑色星期五”当天，美国实体门店客流量接近 9.3 亿人次，较去年同期减少 2.2%。每年从“黑色星期五”到“网络星期一”，都是零售业最繁忙的时段之一。Adobe 预计，“网络星期一”的美国线上消费额将增长 6.2%，达到 151 亿美元（现汇率约合 1,007.31 亿元人民币），感恩节五天购物期间的销售总额有望达到约 475 亿美元（现汇率约合 3,168.69 亿元人民币）。Adobe Analyti",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "IT之家"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "广州白云人工智能与机器人产业研究院揭牌",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12dC14MVVOckZ6b2RkRmVkemp3Qy1OMW5zVVZaSTMzNG5NdjAyQUJCbXMtUklTU0RvNzRRbmhHSXlhZ3NtX0RiOUg1TS1aaHB4WXROX1lOQ0JvS1ZFMm1lTS1GWQ?oc=5",
-      "source": "中文AI聚合/东方财富",
-      "source_tier": 3,
-      "published": "2026-11-29T00:01:47+00:00",
-      "summary": "广州白云人工智能与机器人产业研究院揭牌 东方财富",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "中文AI聚合/东方财富"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "医疗大模型，频现超千万元订单！",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9WVlAtMXZ6a3A1QVhTWUhLTDRuUm90MjFfdFVENVZJUzF1X3RRVVRPN3dGbkpXU1ZZSE9Yb0V6TVd1MUlDUkp3?oc=5",
-      "source": "中文AI聚合/动脉网",
-      "source_tier": 3,
-      "published": "2026-11-29T00:00:00+00:00",
-      "summary": "医疗大模型，频现超千万元订单！ 动脉网",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "中文AI聚合/动脉网"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "基于人工智能的术前CT身体成分表型分析及其与结直肠癌患者术后并发症的关联研究",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8yaE9LZWtuZzd6U0t3dmJ1VlhHOUZEbnI2MnozN2xoV0lQTDFBMUVJNjNNV0ZJWlMyeU5YZ2ROSnFnM1h4Z0g5RlZ6ZDdyN2dYSzJjY3lPZnVHWkhzaVczR0F4TDkwd2hMRk5lRGRn?oc=5",
-      "source": "中文AI聚合/生物通",
-      "source_tier": 3,
-      "published": "2026-11-28T23:57:21+00:00",
-      "summary": "基于人工智能的术前CT身体成分表型分析及其与结直肠癌患者术后并发症的关联研究 生物通",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "中文AI聚合/生物通"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "“评估一致性”指标评价人工智能生成胸片随访报告的间期变化忠实度：模型比较、专家校准及严格程度影响",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wWEVOVzE1anFJcm5kTVZqak9iY0NnNXI2bFc2aWViUnh6XzdyMDNvUmlSc2tRNFFIVHFoaFNmTFFLN21DdEhCN2tSQjIzcXFtc1FXbkZUQjVleVdmNlJ6SC1oeVQxVlhxVGRrbkhB?oc=5",
-      "source": "中文AI聚合/生物通",
-      "source_tier": 3,
-      "published": "2026-11-28T23:57:21+00:00",
-      "summary": "“评估一致性”指标评价人工智能生成胸片随访报告的间期变化忠实度：模型比较、专家校准及严格程度影响 生物通",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "中文AI聚合/生物通"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "综述：基于人工智能心电图预测儿童左心室收缩功能障碍的系统综述与荟萃分析",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FOEhoWmhoMUJqTXZXWjdUUXdrUmdSaWp3NGJueGRRSUNlR2dkemlqa1JmN2NKR1Y4Rm9YSnA0bEx3VE9BZkJ6VVUtT1V6V21oSVQ5TzlBVTd0czhFd1R4SGVxMlA1RV9ZT0lSNW1B?oc=5",
-      "source": "中文AI聚合/生物通",
-      "source_tier": 3,
-      "published": "2026-11-28T23:57:21+00:00",
-      "summary": "综述：基于人工智能心电图预测儿童左心室收缩功能障碍的系统综述与荟萃分析 生物通",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "中文AI聚合/生物通"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "从使用政策到课堂实践：生成式人工智能教学干预对编程导论课程学习的影响——一项随机对照试验",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMejBrbzEwcHd0LTRTR05LQWd2Z2Q0UEFaUHYxbUQ1NnNtRFZkcnl1WG9lQjBPUExnR2ZaSE1KalNpTXNfZTBwRl8zNV8tR3QwdGJKSFZQMnhvOTU5YUNNVTIxNGUtd0tsM3FYZkFB?oc=5",
-      "source": "中文AI聚合/生物通",
-      "source_tier": 3,
-      "published": "2026-11-28T23:57:21+00:00",
-      "summary": "从使用政策到课堂实践：生成式人工智能教学干预对编程导论课程学习的影响——一项随机对照试验 生物通",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "中文AI聚合/生物通"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "美国陆军瞄准 AI 数据中心商机，拟出租军事基地土地",
-      "url": "https://www.ithome.com/1/034/041.htm",
-      "source": "IT之家",
-      "source_tier": 3,
-      "published": "2026-11-28T23:56:08+00:00",
-      "summary": "IT之家 11 月 29 日消息，据《商业内幕》今天（29 日）凌晨报道，美国陆军瞄准了一项有望带来可观收益的业务：AI 数据中心。本月早些时候，美国陆军部宣布，公开招募有意租用陆军土地建设数据中心和发电设施的公共机构、非营利组织及私营机构，通过竞争方式遴选项目方案。可供长期租赁的土地分布在布拉格堡、拉克尔堡和蓝草陆军仓库等多处军事设施内。美国陆军倾向于同步建设发电设施和商业数据中心，也接受单独建设发电设施的方案。陆军部明确指出，仅建设数据中心的方案将不予考虑。今年 3 月，美国陆军曾宣布与两家公司达成有条件协议，计划利用军事基地的土地建设和运营超大规模数据中心。其中，全球投资公司凯雷获选负责得克萨斯州布利斯堡的项目，由贝莱德和 KKR 旗下管理基金持有的 CyrusOne 则获选负责犹他州达格威试验场的项目。上述信息均由美国陆军披露。IT之家从报道中获悉，尽管美国政府大力支持 AI 基础设施建设，开发商和科技公司推进此类项目却仍困难重重。支持者认为，建设数据中心有助于带动地方经济、创造就业岗位，并巩固美国在全球 AI 竞争中的领先优势。然而，许多美国民众对此并不买账，不愿看到动辄规模庞大的数据中心建在自家附近。美国各地接连出现反对建设数据中心的抗议活动，甚至导致部分项目取消。一些立法者也开始叫停乃至全面禁止数据中心建设。本月早些时候，拥有美国“数据中心走廊”的弗吉尼亚州劳登县宣布",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "IT之家"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "黑客利用 AI 工具入侵美国大学理事会系统，部分用户账号信息泄露",
-      "url": "https://www.ithome.com/1/034/039.htm",
-      "source": "IT之家",
-      "source_tier": 3,
-      "published": "2026-11-28T23:50:37+00:00",
-      "summary": "IT之家 11 月 29 日消息，据路透社报道，负责 SAT 大学入学考试运营的美国大学理事会表示，黑客侵入了用于新建账号和提交助学金申请的相关系统，这也是近期大型机构接连遭遇网络攻击事件中的最新一起。据IT之家了解，这家非营利机构同时承办大学先修课程考试，运营一套应用广泛的大学助学金申请服务。其在当地时间周五晚间发布声明称，本次数据泄露事件导致部分用户的基础账号信息暴露，黑客还在部分情况下发起了密码重置操作。这次攻击瞄准的是美国高等教育体系里一个关键入口。每年有数百万学生使用美国大学理事会的相关服务申请大学、获取学分以及申请助学金。总部位于纽约的该机构已经暂停新账号注册，作为应对措施。机构称，目前没有证据显示考试分数库和试题内容遭到非法访问。美国大学理事会发言人马西 · 里奇（Massie Ritsch）表示，调查人员仍在评估本次事件对使用 CSS Profile 助学金申请表用户造成的影响，助学金资料里会包含家庭收入、税务相关的敏感信息。里奇称，初步调查结果显示，在该机构数百万用户账号里，只有一小部分账号受到影响，泄露信息仅包括姓名、电子邮箱这类基础资料。全球多家大型机构近期接连遭遇网络攻击，其中包括美国空军主力云计算平台被入侵，以及国际足联遭受网络攻击。各国政府和保险机构都发出提醒，AI 抬高了网络攻击的风险。里奇透露，初步调查显示，入侵美国大学理事会的黑客使用了开源 AI ",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "IT之家"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "美国 AI 巨头争抢熟练建筑工，有电气公司一天被挖走 42 人",
-      "url": "https://www.ithome.com/1/034/038.htm",
-      "source": "IT之家",
-      "source_tier": 3,
-      "published": "2026-11-28T23:46:37+00:00",
-      "summary": "IT之家 11 月 29 日消息，当地时间 28 日，据美国 CNBC 报道，为建设支撑 AI 产业快速发展的大型数据中心，美国各地的科技企业纷纷争抢数量有限的电工、管道工等熟练建筑工人。美国建筑商与承包商协会（ABC）估计，2026 年美国建筑行业仅为满足用工需求，就需要净增 34.9 万名工人。得克萨斯州阿比林市便面临这样的困境。数千名建筑工人涌入当地，参与大型数据中心项目的建设，房车营地和临时住房也随之扩建。与此同时，当地住宅建筑商和承包商却发现，手下的熟练工人纷纷被薪酬高得多的数据中心建设项目挖走。阿比林住宅建筑商吉恩 · 兰特里普将数据中心建设热潮形容为一把双刃剑：当地迎来了新的商业机会和大量居民，招工却变得越来越难，用工成本也随之上涨。Meta 投资超过 500 亿美元（现汇率约合 3,335.46 亿元人民币）的 Hyperion 数据中心所在地路易斯安那州里奇兰堂区，就是其中一例。兰特里普说，数据中心让阿比林的经济形势一片大好。为满足大量新居民的住房需求，他的住宅建设业务比以往任何时候都要忙碌。不过，受可雇用工人减少等因素影响，建房成本越来越高，工期也越来越长。与兰特里普合作的当地高级电工斯科蒂 · 里斯滕透露，由于 AI 数据中心建设项目的薪酬更高，手下不少电工选择跳槽，就连当地从事商业电气工程的公司也留不住工人。“我知道有一家公司一天就走了 42 名工人。如果我",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "IT之家"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "IT早报 1129：实测电视开机仍有广告引热议；SK 海力士人均季度奖金 2.3 亿韩元；小米武汉科技园开园；《黑神话：悟空》制作人冯骥发长文谈后 AI 时代...",
-      "url": "https://www.ithome.com/1/034/036.htm",
-      "source": "IT之家",
-      "source_tier": 3,
-      "published": "2026-11-28T23:35:14+00:00",
-      "summary": "“IT早报”时间，大家好，现在是 2026 年 11 月 29 日星期日，今天的重要科技资讯有：1. 实测电视开机仍有广告引热议：小米客服称可向其申请关闭，消息称海信商场展示机已无广告11 月 27 日，国家广播电视总局第 17 号令与第 18 号令正式施行，有线电视与 IPTV 广告禁令正式生效。据大风新闻 28 日报道，记者走访商场，实测 10 个品牌的电视机，仅小米电视仍存在开机广告。小米客服对此表示，小米电视属于互联网电视（OTT），用户只能向客服申请关闭开机广告，申请提交后，会在 24 小时内协助关闭。>> 查看详情2. 仅今年第三季度，SK 海力士员工人均绩效奖金预估可达 2.3 亿韩元截至 9 月底，人均累计计提金额达到 5.02 亿韩元（现汇率约合 249.2 万元人民币）。如果全年营业利润符合证券机构的预测，人均奖金有望达到 7.85 亿韩元（现汇率约合 389.8 万元人民币）。>> 查看详情3. 小米武汉科技园开园：雷军现身，与嘉宾一起喝小米粥11 月 28 日，小米武汉科技园举行开园活动，小米创办人、董事长兼 CEO 雷军现身活动现场，和嘉宾一起举杯共饮小米粥。>> 查看详情4. 《黑神话：悟空》制作人冯骥发 8000 字长文谈“后 AI 时代”：如果有一天没有任何工作需要人了，人该怎么办？11 月 27 日，游戏科学创始人、《黑神话：悟空》制作人冯骥在其个",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "IT之家"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "科大讯飞获得外观专利授权：“人工智能编程主控设备”_专利_经营动态_数据解析",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SbnpWQ1F0WW5KWF8yNW5rR1RDbWJYemc2VWxGVFp6bkotdnJjRk5MMDI2anQwWnBPYVV4dVA0Y05ZSHBfRGJ0SjRrQkUwRTNjYUxTQ09nWTlyZUo1Ry1YYjhR?oc=5",
-      "source": "中文AI聚合/证券之星",
-      "source_tier": 3,
-      "published": "2026-11-28T23:18:35+00:00",
-      "summary": "科大讯飞获得外观专利授权：“人工智能编程主控设备”_专利_经营动态_数据解析 证券之星",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "中文AI聚合/证券之星"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "戴尔高管：早年 AI PC 或操之过急，现在比以往更真实",
-      "url": "https://www.ithome.com/1/034/031.htm",
-      "source": "IT之家",
-      "source_tier": 3,
-      "published": "2026-11-28T23:08:44+00:00",
-      "summary": "IT之家 11 月 29 日消息，早在 Copilot+ PC 出现之前，微软和其合作伙伴就已经在推销可跑本地模型的“AI PC”了，只是那时搭载的神经网络处理器（NPU）性能更弱。到了 Copilot+ PC，微软的说法变成 AI 终于在你的电脑上落了地。戴尔此前也曾承诺带来“突破性的 AI 体验”，但当时这个承诺并没有兑现多少。2026 年 1 月，戴尔甚至表示会把重心放在游戏性能和做工上，因为消费者并不为笔记本的 AI 功能买单。如今在 Ignite 2026 上，戴尔承认 AI PC 当年可能确实有点操之过急，但它依然认为企业应该买一台。“几年前，AI PC 在当时可能确实早了一点，但现在你看到这些发布逐一凑到一起，我认为 AI PC 比以往任何时候都更真实，”负责戴尔商用 PC 营销的乔恩 · 西格尔（Jon Siegal）在 Ignite 的一场分会上说。西格尔没有责怪 Copilot+ PC，也没有点名戴尔的任何合作伙伴。他同样没有说早期用户买错了东西。IT之家注意到，2025 年 5 月，西格尔曾预言一年之内“我们会迎来一批完全换新的客户”。他特别点出的一个功能是：“能自我修复的 PC 将会改变游戏规则。”2026 年 5 月的戴尔科技峰会上，西格尔对 theCUBE 说：“一年前还够用的东西，在 AI 时代已经不够用了。”他表示，客户需要“升级到最新的 Copil",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "IT之家"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "小鹏 X-Energy 兆瓦闪充在中国香港投入运营，计划三个月内建成欧洲、澳洲首座兆瓦闪充",
-      "url": "https://www.ithome.com/1/034/028.htm",
-      "source": "IT之家",
-      "source_tier": 3,
-      "published": "2026-11-28T22:45:50+00:00",
-      "summary": "IT之家 11 月 29 日消息，小鹏汽车官方宣布，目前，小鹏 X-Energy 兆瓦闪充已在中国香港投入运营（根据此前消息，今年 9 月 15 日，小鹏集团全球首座 X-Energy 兆瓦闪充站正式落地香港并投入运营，该站由小鹏集团携手 Halo 共同建设，并面向全品牌车主开放。）。另外，小鹏计划于三个月内在德国、澳大利亚开启部署，建成欧洲首座、澳洲首座兆瓦闪充，进一步拓展欧洲、亚太市场的补能网络布局。据IT之家此前报道，小鹏集团董事长、CEO 何小鹏此前在 MONA L03 发布会上提到，小鹏目标在欧洲 13 国建成超 1000 座自营超充站，同时全新 X-Energy 兆瓦超储充站即将登陆欧洲，结合储能、10C 超充和 AI 检测能力，可实现最大 1MW 兆瓦级输出。延伸阅读据小鹏介绍，X-Energy 兆瓦闪充站采用储能与闪充深度绑定的方案，相当于在场站配置一座巨型储能“充电宝”：电网持续为储能柜慢充，车辆充电时由储能柜瞬间释放大功率。这一模式可降低建站门槛（普通电网即可落地兆瓦闪充，无需复杂电网改造）、保护电网（削峰填谷，避免充电高峰冲击城市供电）并降低用电成本（利用峰谷电价差减少场站运营电费压力）。整套储能系统采用车规级安全标准，并搭配 AI 监测保障充电安全。作为技术对比，小鹏此前量产车型搭载的是 5C 超充 AI 电池，SOC 10% 至 80% 补能时间约 12 ",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "IT之家"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "以赛育人 比拼AI创意 对接产业需求",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wTUU5eXFtNDc4X2N4ZzUxOHlYNzNmY1I1OEhXZExBcVB3bTBNRzFSU1psU0k2UGZjcld3VjU2UFR6QVBQXzJWeHl0LXpDelg1NU92R3hleVlhMV9aVzNldjRlVDRpeHMtQU9Cekc1ZW9xZw?oc=5",
-      "source": "中文AI聚合/手机新浪网",
-      "source_tier": 3,
-      "published": "2026-11-28T22:05:33+00:00",
-      "summary": "以赛育人 比拼AI创意 对接产业需求 手机新浪网",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "中文AI聚合/手机新浪网"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "超400人次初步达成就业意向",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BSFNpcDdDaFpURUdVdllPRU5RY2xSeFVDWVNUODhsOTc1YzJLZndjOTJTNEV0ZV95aXRyRVZFc1lrdnQ3R2Q4bFY1ZE5zWThrNW55SVF4Yi1UdnhKZE1JR0Jjc0JVLXF5UTk0UG1TWW94Ymw5aldpRWNJSTlGNm8?oc=5",
-      "source": "中文AI聚合/手机新浪网",
-      "source_tier": 3,
-      "published": "2026-11-28T21:06:08+00:00",
-      "summary": "超400人次初步达成就业意向 手机新浪网",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "中文AI聚合/手机新浪网"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "党政文献翻译与研究大模型和学术著作发布",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbVFobzFFWDBUTHp1U3VnYmdLcXoxdHRaV0tmdDBtRmxCekxrb1Vqd0M2MXZWS0hMUkVpQTJQRkJXX2FzcEZob3QtbTJmbGtjaWVqVEdvN3RSWTJUVVFQc1NyV0hsTG9jVjByM0VZbmFDT28xb0xLQzl2cVpDcnBYZXFR?oc=5",
-      "source": "中文AI聚合/天津日报",
-      "source_tier": 3,
-      "published": "2026-11-28T21:00:59+00:00",
-      "summary": "党政文献翻译与研究大模型和学术著作发布 天津日报",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "中文AI聚合/天津日报"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "国际特稿：日本AI机器人要“选边站”还是“靠边站”？",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nU25ET0Ziem5UOUlYZHlMbHk0eGlObE9zbjNjNk90bnZraGJIajdIWVAxTExNUm9BZUF3c2gyT28yUG5xcHZUMHJYTDNhQ1p4X0Vodk1EU1ZJR0h0RHdMU2Q4VFpoLWx5LWNF?oc=5",
-      "source": "中文AI聚合/联合早报",
-      "source_tier": 3,
-      "published": "2026-11-28T21:00:00+00:00",
-      "summary": "国际特稿：日本AI机器人要“选边站”还是“靠边站”？ 联合早报",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "中文AI聚合/联合早报"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "特朗普称美国证交会很快将强制用SI指代人工智能",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCUmliVjJQTnh5RDgyRVlrX29iX2YtT3d3QjBHTkJjQ1NVV2JNUFJLSktpbHUzRzBqeFhnMXl2TW9rdU81WDVOSFlCQQ?oc=5",
-      "source": "中文AI聚合/手机新浪网",
-      "source_tier": 3,
-      "published": "2026-11-28T19:16:11+00:00",
-      "summary": "特朗普称美国证交会很快将强制用SI指代人工智能 手机新浪网",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "中文AI聚合/手机新浪网"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "Coinbase在博客文章中评论人工智能和密码学，称尚未有区",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mSXZkUWRiLUd3X1FiM0w3NXdpZ2F3RDd0Y1A3bmpicTNwSlF1LUlMckIwN01uaExRd0NQQVFSYVZ6OTBoeGVHdGlyLXdTSFRx?oc=5",
-      "source": "中文AI聚合/富途牛牛",
-      "source_tier": 3,
-      "published": "2026-11-28T17:50:01+00:00",
-      "summary": "Coinbase在博客文章中评论人工智能和密码学，称尚未有区 富途牛牛",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "中文AI聚合/富途牛牛"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "华为星芒刘赫回应 OSTA O1 Pro 首销 3 天激活量约 4700 台：呵呵，不予置评",
-      "url": "https://www.ithome.com/1/034/026.htm",
-      "source": "IT之家",
-      "source_tier": 3,
-      "published": "2026-11-28T15:21:38+00:00",
-      "summary": "IT之家 11 月 28 日消息，首款为 AI 而生的鸿蒙手机 —— 华为星芒 OSTA O1 Pro 已于 11 月 20 日下午正式发布，叠加国补后 4999 元起。华为星芒品牌总经理刘赫也已开通微博，持续解答网友疑惑。▲ IT之家开箱：华为全新子品牌星芒 OSTA O1 Pro 手机实拍针对近日关于星芒 OSTA O1 Pro 开售 3 天首销激活销量约 4700 台的爆料，刘赫回应：“呵呵，不予置评。”参考IT之家此前报道，OSTA O1 Pro 提供星芒紫、星云白、星空黑三款配色；配备一块 6.39 英寸 16:9.5 比例 1.5K LTPS 直屏；后置 200Mp 1/1.28\" RYYB 主摄 + 50Mp 3.7X RYYB 潜望长焦 + 红枫镜头。新机还搭载麒麟 9030S 旗舰 τ 芯片，提供至高 16GB+1TB 规格可选，手机内置 7000mAh 电池，支持 66W 有线充电 + 无线充电；首发搭载 HarmonyOS 7 AI 先锋版，支持全新 AI 交互、系统主动智能和长期陪伴成长。延伸阅读华为全新子品牌 OSTA 星芒于 2026 年 11 月 20 日在鸿蒙智行享界 V8 及星芒品牌发布会上正式发布，品牌总经理刘赫也在该发布会上首次登台亮相。据官方介绍，OSTA 取自 Original（原创）、Smart（智能）、Technology（科技）、Ac",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "IT之家"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "韩国总理韩成淑敦促三星、SK 海力士扩大招聘，提供更多实习与实操机会",
-      "url": "https://www.ithome.com/1/034/020.htm",
-      "source": "IT之家",
-      "source_tier": 3,
-      "published": "2026-11-28T14:32:29+00:00",
-      "summary": "IT之家 11 月 28 日消息，据韩联社 11 月 28 日报道，韩国国务总理韩成淑当日在首尔广津区出席第一届“青年未来演唱会”（就业・创业篇），要求三星电子、SK 海力士等大企业扩大招聘。IT之家从报道获悉，韩成淑走访了现场 34 家机构的招聘咨询展位。她向三星电子有关负责人询问明年计划招聘多少新员工，并表示“三星是大家都想去的公司，请多招一些人”，还希望三星在实习等环节提供更多实际工作体验的机会。对 SK 海力士，她询问明年招聘计划是否已经确定，并称“多招一些会更好”；对 NAVER，她表示“明年也请认真准备”。在与青年的对话环节，韩成淑表示，企业今后恐怕不会再花时间培训员工，让青年获得经验非常重要，这应当被设计成由政府负责的领域。她还提到，针对创业失败后的再挑战项目正在加强。按她的说法，平均来看第三次创业的成功概率较高，应当给到这个程度的重来机会，相关项目正据此强化。延伸阅读韩成淑此前长期在科技与互联网行业任职，早年曾任信息技术企业代表，2017 年出任韩国门户网站巨头 NAVER 的代表理事（CEO），成为韩国大型科技企业史上首位女性 CEO。她在 NAVER 期间主导了 LINE 的全球推广、智能搜索算法升级及内容生态系统搭建等业务。2025 年，韩成淑被李在明政府任命为中小风险企业部部长。2026 年 6 月 7 日，韩国总统李在明提名她为新任国务总理，她由此成为韩国",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "IT之家"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "上汽奥迪 E7X 将成奥迪全球首个 L3 车型，搭载 Momenta R7 世界模型",
-      "url": "https://www.ithome.com/1/034/016.htm",
-      "source": "IT之家",
-      "source_tier": 3,
-      "published": "2026-11-28T13:59:58+00:00",
-      "summary": "IT之家 11 月 28 日消息，麻辣车评官方微博今日发文称，在 2026 广州车展上，上汽奥迪营销事业部副总经理谢施奇接受媒体采访时表示，上汽奥迪对 Momenta 的要求最高 —— 既要智能，也要安全和操控；R7 因激光雷达、后轮转向、quattro 四驱及从中国场景定义底层架构而差异化。谈到奥迪 E7X 车型，他表示目前新车带 R7 已经能够实现端到端、极限泊车可用；并已申请 L3 路测，法规允许后将首批落地，成为奥迪全球首个 L3 车型，也会是 Momenta 首发的 L3。IT之家注意到，上汽奥迪 AUDI E7X 于今年 5 月上市，全系标配前双叉臂独立悬挂、奥迪助手，可选 6 种高定配色，售价 26.98 万元起。奥迪 AUDI E7X 长宽高为 5049mm/1997mm/1710mm，轴距为 3060mm。奥迪首创星钻光刃，支持百万级像素 DLP 投影、8 种光毯动效，还配备 59 英寸中控屏、21.4 英寸 QD Mini LED 后排星空屏、智能四季冷暖箱、渐层律动氛围灯、二排中控大屏、96 颗 RGB LED 星空矩阵。电池方面，该车搭载全新宁德时代 109 度大电池，提供 CLTC 751km 超长续航；全系标配 900V 高压平台，充电 10 分钟至高补能 429km。据此前官方预告，AUDI E7X 计划于 12 月 OTA 推送升级 Momenta ",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "IT之家"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "华为 MateBook Fold S 获鸿蒙 HarmonyOS 7.0.0.109SP29 升级，支持运行 Linux 环境等",
-      "url": "https://www.ithome.com/1/034/014.htm",
-      "source": "IT之家",
-      "source_tier": 3,
-      "published": "2026-11-28T13:49:11+00:00",
-      "summary": "IT之家 11 月 28 日消息，华为官方宣布，HUAWEI MateBook Fold S 鸿蒙小折叠电脑开启了鸿蒙 HarmonyOS 7.0.0.109SP29 版本升级推送。据介绍，本次更新个性外显支持 AI 创作、上传 GIF 动图等方式设置，并预置了“融合开发引擎”应用等。IT之家附华为 MateBook Fold S 此次更新内容如下：【个性外显】1. 支持使用 AI 创作、上传 GIF 动图等方式设置个性外显 (设置> 桌面和个性化 > 个性外显 > 点“+”号图标)2. 支持小艺圈选快捷设置，使用小艺圈选截图喜欢的照片，选择“贴到外屏显示”，即兴创作个性外显3. 外屏锁屏鸿蒙键新增个性外显入口，上滑鸿蒙键，选择第一个图标，更快捷地进入个性外显【系统】1. 新增滚动截屏功能，支持滚动屏幕截取长图 (状态栏> 滚动截屏)2. 状态栏支持显示实时网速 (设置> 通知和状态栏 > 状态栏 > 实时网速)3. 应用中心中的应用图标支持按 A-Z 排序 (应用中心> 自定义 > A-Z)【通信共享】通信共享功能再升级，可与搭载 HarmonyOS 7 的手机建立多人互助通信共享，通过登录同一华为账号共享网络建立互助网络，网络负载大等场景下可获得更快、更稳的网络体验【笔记】1. 新增计时器功能，备考、刷题时间掌控更方便 (需将笔记应用更新至 15.0.14.360 及以上版本)",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "IT之家"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "轻轻薄薄：荣耀 Life 自带线充电宝 148 → 108 元，支持 iPhone Air 满速充电",
-      "url": "https://www.ithome.com/1/034/005.htm",
-      "source": "IT之家",
-      "source_tier": 3,
-      "published": "2026-11-28T12:55:59+00:00",
-      "summary": "荣耀 HONOR Life 闪电充电配备数显屏 + 自带线，支持 22.5W 快充。今日支持政府补贴后，皆为近期好价：10000mAh尺寸：高 111.5mmx 宽 70mmx 厚 16.6mm，重量 200g。日常 148 元，今晚 108 元即可入手：京东荣耀亲选 自带线移动电源 10000mAh 22.5W 加购物车 1 件直达链接京东凑单品 下单后可立即退款加购物车 1 件直达链接20000mAh尺寸：高 113.5mm× 宽 71.3mm× 厚 29.4mm，重量 330g。日常 198 元，今晚 144 元即可入手：京东荣耀亲选 自带线移动电源 20000mAh 22.5W 加购物车 1 件直达链接京东凑单品 下单后可立即退款加购物车 1 件直达链接",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "IT之家"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "只改0.015%参数，问答提速10倍！NYU等新方法把大模型思考换成了一次参数更新｜COLM'26",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9saG1aOTlia2lTN3VHSlhFYmp0RDRTRkJhQXhWczYwREJWSkJnZ0JOUFRXNzRKYnBtNW10NGZLZXItTlRaR0czVg?oc=5",
-      "source": "量子位/智源社区",
-      "source_tier": 3,
-      "published": "2026-11-28T10:50:00+00:00",
-      "summary": "只改0.015%参数，问答提速10倍！NYU等新方法把大模型思考换成了一次参数更新｜COLM'26 智源社区",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "量子位/智源社区"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "Claude被指蓄意破坏AI研究",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtZ1dDOXFQN0hmMnlGNVVfeU5KR2FWaEg0dmI0MEl2TDZpYVB1bXpqN1RyR1h5aUN1WWZ6OVF0UFp3NnIwdk5zMjNrTDlLVXRmUmR1cEZGRll1ZlRseXUweA?oc=5",
-      "source": "机器之心/cnBeta.COM",
-      "source_tier": 3,
-      "published": "2026-11-28T06:50:00+00:00",
-      "summary": "Claude被指蓄意破坏AI研究 cnBeta.COM",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "机器之心/cnBeta.COM"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "八部门印发！人工智能，最新利好",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NNmY5U3ZPNllFLW9RVGJCZmtTUlZmRXh5aFRVWThURFl0SFM3MGNTNnpvSDRQQVk4b21HYWhFYmFoNUFxSGVjVTFvSXh5ZXFjTTA0V0lyR0gyMTBmRkNpdmFqSkxnN0NTY0RBRG1nV21GcmE2SnZ5ZDdPX1o5TzQ?oc=5",
-      "source": "中文AI聚合/手机新浪网",
-      "source_tier": 3,
-      "published": "2026-11-28T04:27:58+00:00",
-      "summary": "八部门印发！人工智能，最新利好 手机新浪网",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "中文AI聚合/手机新浪网"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
-      "title": "月薪可达1.8W+！广东“AI训练师”数字技能人才培训计划启动，补贴1000-3120元，符合条件一次性到账！",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAtaU1CWjZrVmVicGhzQ0JqZGdtZnNFeURXdllKYzNvN1hyZ2tpR0hBRW0yYjJ3SGs3U2NIeEpvMzhZN1psOU9jbUstVGh2NkhUTW9MMnh3RUk1UTVEWW45WkkzejBEc1QxRlhTWUxybTNOZw?oc=5",
-      "source": "中文AI聚合/手机新浪网",
-      "source_tier": 3,
-      "published": "2026-11-28T04:15:57+00:00",
-      "summary": "月薪可达1.8W+！广东“AI训练师”数字技能人才培训计划启动，补贴1000-3120元，符合条件一次性到账！ 手机新浪网",
-      "hn_points": 0,
-      "hn_comments": 0,
-      "sources": [
-        "中文AI聚合/手机新浪网"
-      ],
-      "source_count": 1,
-      "best_tier": 3
-    },
-    {
       "title": "多家算力产业链公司上半年业绩预增",
       "url": "https://36kr.com/newsflashes/3887639578868226?f=rss",
       "source": "36Kr快讯",
@@ -21637,6 +21675,51 @@
       "best_tier": 3
     },
     {
+      "title": "AI circular financing, mapped: is there an AI bubble?",
+      "url": "https://ai-circular-economy.com/",
+      "source": "HackerNews AI",
+      "source_tier": 4,
+      "published": "2026-12-08T00:08:07+00:00",
+      "summary": "",
+      "hn_points": 55,
+      "hn_comments": 74,
+      "sources": [
+        "HackerNews AI"
+      ],
+      "source_count": 1,
+      "best_tier": 4
+    },
+    {
+      "title": "Beyond the Theorem Economy",
+      "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+      "source": "HackerNews AI",
+      "source_tier": 4,
+      "published": "2026-12-07T23:56:19+00:00",
+      "summary": "",
+      "hn_points": 87,
+      "hn_comments": 25,
+      "sources": [
+        "HackerNews AI"
+      ],
+      "source_count": 1,
+      "best_tier": 4
+    },
+    {
+      "title": "Is Amazon's writing culture collapsing because of AI?",
+      "url": "https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/",
+      "source": "HackerNews AI",
+      "source_tier": 4,
+      "published": "2026-12-07T22:04:30+00:00",
+      "summary": "",
+      "hn_points": 37,
+      "hn_comments": 8,
+      "sources": [
+        "HackerNews AI"
+      ],
+      "source_count": 1,
+      "best_tier": 4
+    },
+    {
       "title": "Data centers in space don't work",
       "url": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/",
       "source": "HackerNews AI",
@@ -24045,141 +24128,6 @@
       "summary": "",
       "hn_points": 25,
       "hn_comments": 5,
-      "sources": [
-        "HackerNews AI"
-      ],
-      "source_count": 1,
-      "best_tier": 4
-    },
-    {
-      "title": "Connect to a livestream and make a robot toss balls",
-      "url": "https://balltoss.comma.ai/",
-      "source": "HackerNews AI",
-      "source_tier": 4,
-      "published": "2026-11-28T21:07:14+00:00",
-      "summary": "",
-      "hn_points": 16,
-      "hn_comments": 5,
-      "sources": [
-        "HackerNews AI"
-      ],
-      "source_count": 1,
-      "best_tier": 4
-    },
-    {
-      "title": "Show HN: I made a tiny live replica of SFO",
-      "url": "https://tinysfo.com/",
-      "source": "HackerNews AI",
-      "source_tier": 4,
-      "published": "2026-11-28T20:19:37+00:00",
-      "summary": "",
-      "hn_points": 336,
-      "hn_comments": 108,
-      "sources": [
-        "HackerNews AI"
-      ],
-      "source_count": 1,
-      "best_tier": 4
-    },
-    {
-      "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
-      "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
-      "source": "HackerNews AI",
-      "source_tier": 4,
-      "published": "2026-11-28T20:10:36+00:00",
-      "summary": "",
-      "hn_points": 59,
-      "hn_comments": 15,
-      "sources": [
-        "HackerNews AI"
-      ],
-      "source_count": 1,
-      "best_tier": 4
-    },
-    {
-      "title": "10x faster than Spark on a laptop",
-      "url": "https://krishiv.ai/blog/krishiv-0-2-10x-faster-than-spark",
-      "source": "HackerNews AI",
-      "source_tier": 4,
-      "published": "2026-11-28T16:48:03+00:00",
-      "summary": "",
-      "hn_points": 15,
-      "hn_comments": 11,
-      "sources": [
-        "HackerNews AI"
-      ],
-      "source_count": 1,
-      "best_tier": 4
-    },
-    {
-      "title": "If AI takes every job who will buy things?",
-      "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
-      "source": "HackerNews AI",
-      "source_tier": 4,
-      "published": "2026-11-28T16:09:11+00:00",
-      "summary": "",
-      "hn_points": 54,
-      "hn_comments": 166,
-      "sources": [
-        "HackerNews AI"
-      ],
-      "source_count": 1,
-      "best_tier": 4
-    },
-    {
-      "title": "Physics Breakthrough Simulator",
-      "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
-      "source": "HackerNews AI",
-      "source_tier": 4,
-      "published": "2026-11-28T14:52:45+00:00",
-      "summary": "",
-      "hn_points": 166,
-      "hn_comments": 62,
-      "sources": [
-        "HackerNews AI"
-      ],
-      "source_count": 1,
-      "best_tier": 4
-    },
-    {
-      "title": "AI Isn't That Dangerous",
-      "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
-      "source": "HackerNews AI",
-      "source_tier": 4,
-      "published": "2026-11-28T14:42:41+00:00",
-      "summary": "",
-      "hn_points": 59,
-      "hn_comments": 75,
-      "sources": [
-        "HackerNews AI"
-      ],
-      "source_count": 1,
-      "best_tier": 4
-    },
-    {
-      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-      "url": "https://github.com/RiccardoSottini/AffrescoUI",
-      "source": "HackerNews AI",
-      "source_tier": 4,
-      "published": "2026-11-28T14:09:39+00:00",
-      "summary": "",
-      "hn_points": 113,
-      "hn_comments": 85,
-      "sources": [
-        "HackerNews AI"
-      ],
-      "source_count": 1,
-      "best_tier": 4
-    },
-    {
-      "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
-      "url": "https://koppar.ai/blog/lte-modem-bring-up/",
-      "source": "HackerNews AI",
-      "source_tier": 4,
-      "published": "2026-11-28T14:06:19+00:00",
-      "summary": "",
-      "hn_points": 47,
-      "hn_comments": 36,
       "sources": [
         "HackerNews AI"
       ],
